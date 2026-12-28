@@ -81,9 +81,11 @@
     var lines = h("ol", { class: "lines" });
     var dlgCtx = h("p", { class: "muted dlg-ctx" });
     var btnPlay = h("button", { type: "button", class: "btn primary play-big", "aria-label": "Reproducir", onclick: function () { P.toggle(); } });
+    var tools = h("span", { class: "np-tools" });
     var card = h("section", { class: "card np" },
-      h("div", { class: "np-top" }, counter, phase),
+      h("div", { class: "np-top" }, counter),
       h("div", { class: "np-text" }, npPt, npPron, npEs),
+      h("div", { class: "np-mid" }, phase, tools),
       dlgCtx, lines, npMsg,
       h("div", { class: "np-ctl" },
         h("button", { type: "button", class: "btn icon-only ctl", "aria-label": "Anterior", onclick: function () { P.prev(); } }, icon("prev")),
@@ -132,7 +134,14 @@
         : MODES[mode];
       counter.textContent = st.queue.length ? (st.idx + 1) + " / " + st.queue.length + (st.title ? " · " + st.title : "") : "Lista vacía";
       var key = st.source + "#" + st.idx + "#" + st.queue.length;
-      if (key !== shownKey) { shownKey = key; buildLines(item); }
+      if (key !== shownKey) {
+        shownKey = key; buildLines(item);
+        App.clear(tools);
+        if (item && item.kind === "p") {
+          tools.appendChild(App.UI.favBtn(item.p.id));
+          tools.appendChild(App.UI.showBtn(item.p.pt, item.p.es, item.p.id));
+        }
+      }
       card.classList.toggle("hide-text", !!hide);
       card.classList.toggle("is-dialog", !!item && item.kind === "d");
       if (item && item.kind === "p") {
@@ -163,9 +172,7 @@
         var on = st.line === i && (st.playing || P.isAlive());
         if (on !== li.classList.contains("on")) {
           li.classList.toggle("on", on);
-          if (on && st.playing && li.scrollIntoView) {
-            try { li.scrollIntoView({ block: "nearest", behavior: "auto" }); } catch (e) { /* nada */ }
-          }
+          if (on && st.playing) lines.scrollTop = Math.max(0, li.offsetTop - (lines.clientHeight - li.offsetHeight) / 2);
         }
       });
       if (sel.value !== st.source && st.source) sel.value = st.source;

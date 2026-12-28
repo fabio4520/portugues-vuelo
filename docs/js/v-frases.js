@@ -53,7 +53,7 @@
     root.appendChild(h("div", { class: "cat-head" },
       desc ? h("p", { class: "muted", text: desc }) : null,
       h("div", { class: "cat-actions" },
-        h("a", { class: "btn", href: "#/oido?src=" + encodeURIComponent(src) }, icon("headphones"), h("span", { text: "Escuchar todo" })),
+        h("a", { class: "btn", href: "#/oido?src=" + encodeURIComponent(src) }, icon("headphones"), h("span", { text: "Escuchar" })),
         h("a", { class: "btn", href: "#/repaso?cat=" + encodeURIComponent(key) }, icon("repeat"), h("span", { text: "Repasar" })))));
 
     var cur = filters[key] || "todas";

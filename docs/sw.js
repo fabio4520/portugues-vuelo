@@ -1,6 +1,6 @@
 /* Service worker: núcleo en caché al instalar, cache-first con respaldo a red, navegación offline -> index.html.
    La descarga completa (packs de audio incluidos) la hace la página (js/offline.js) en la caché "ptoff-all-<versión>". */
-const VERSION = "dev";
+const VERSION = "20261228-0451";
 const PREFIX = "ptoff-";
 const CORE = PREFIX + "core-" + VERSION;
 

@@ -34,7 +34,7 @@
   }
 
   async function fetchManifest() {
-    try {
+    if (navigator.onLine !== false) try {
       var r = await fetch("precache-manifest.json?nocache=" + Date.now(), { cache: "no-store" });
       if (r.ok) {
         var m = await r.json();
@@ -162,7 +162,8 @@
     App.Store.set("offline", { done: true, version: version, bytes: state.total, files: files.length, ts: Date.now() });
     try {
       var names = await window.caches.keys();
-      await Promise.all(names.filter(function (n) { return n.indexOf(PREFIX) === 0 && n !== ALL + version; })
+      /* se conserva el núcleo del service worker de esta misma versión como respaldo */
+      await Promise.all(names.filter(function (n) { return n.indexOf(PREFIX) === 0 && n !== ALL + version && n !== PREFIX + "core-" + version; })
         .map(function (n) { return window.caches.delete(n); }));
     } catch (e) { /* nada */ }
     if (wasOther || (force && missing.length)) state.updated = wasOther;
@@ -184,6 +185,9 @@
     init: function () {
       var self = this;
       if (!supported()) { set(App.Data.embed ? "embed" : "unsupported"); return; }
+      if (navigator.storage && navigator.storage.persist) {
+        try { navigator.storage.persist().catch(function () {}); } catch (e) { /* opcional */ }
+      }
       var prev = saved();
       if (prev && prev.done) {
         state.version = prev.version; state.total = state.loaded = prev.bytes || 1; state.files = prev.files || 0;

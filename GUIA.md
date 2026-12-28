@@ -2,7 +2,7 @@
 
 ## Instala la app y pruébala sin conexión
 
-1. Conéctate a una red Wi-Fi y abre `{{URL}}` en Chrome para Android.
+1. Conéctate a una red Wi-Fi y abre `https://fabio4520.github.io/portugues-vuelo/` en Chrome para Android.
 2. Toca el menú ⋮ y elige «Instalar app» o «Añadir a pantalla de inicio».
 3. Abre la app desde su icono. Espera hasta ver **«Descarga offline: 100 %»** (unos 50 MB). Si la descarga se detiene antes, toca el botón de reintentar.
 4. Cierra la app, activa el **modo avión** y comprueba que el Wi-Fi esté apagado. Vuelve a abrirla y reproduce una frase. Si la escuchas, ya puedes practicar sin datos.

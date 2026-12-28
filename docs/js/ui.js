@@ -82,6 +82,10 @@
       });
       wrap.appendChild(b);
     });
+    setTimeout(function () {
+      var on = wrap.querySelector('[aria-pressed="true"]');
+      if (on && on.offsetLeft + on.offsetWidth > wrap.clientWidth) wrap.scrollLeft = on.offsetLeft - 24;
+    }, 0);
     return wrap;
   };
 

@@ -12,6 +12,8 @@
   };
   var gen = 0, alive = false, curTrack = null, trackCache = {}, fails = 0, wake = null;
   var segIdx = 0, segInTts = false;
+  /* Chrome solo muestra notificación y mantiene en segundo plano el audio de 5 s o más. */
+  var MIN_TRACK = 5.3;
 
   function S() { return App.Store.settings; }
   function emit() { App.emit("player", st); syncWake(); syncSession(); }
@@ -129,6 +131,12 @@
       cues.push({ t0: t, t1: t + dur, cue: p.cue, line: p.line });
       t += dur;
     }
+    if (t < MIN_TRACK) {
+      var extra = Mp3.silence(ref, MIN_TRACK - t);
+      chunks.push(extra.bytes);
+      cues.push({ t0: t, t1: t + extra.dur, cue: "pause", line: parts[parts.length - 1].line });
+      t += extra.dur;
+    }
     return { blob: new Blob(chunks, { type: "audio/mpeg" }), cues: cues, dur: t };
   }
 
@@ -245,7 +253,7 @@
         title: item.kind === "p" ? (hide ? "Frase " + (st.idx + 1) : item.p.pt) : item.d.titulo,
         artist: item.kind === "p" ? (hide ? "" : item.p.es) : "Diálogo",
         album: st.title + " · " + (st.idx + 1) + "/" + st.queue.length,
-        artwork: [
+        artwork: App.Data.embed ? [] : [
           { src: "icons/icon-192.png", sizes: "192x192", type: "image/png" },
           { src: "icons/icon-512.png", sizes: "512x512", type: "image/png" }
         ]
@@ -405,7 +413,7 @@
             var el = A.el;
             var onMeta = function () {
               el.removeEventListener("loadedmetadata", onMeta);
-              if (my === gen) { try { el.currentTime = c0.t0 + 0.01; } catch (e) { /* nada */ } }
+              if (my === gen) { try { el.currentTime = c0.t0 + 0.01; setCue(c0.cue, c0.line); } catch (e) { /* nada */ } }
             };
             el.addEventListener("loadedmetadata", onMeta);
           }
