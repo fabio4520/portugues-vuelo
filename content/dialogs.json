@@ -1,0 +1,1528 @@
+[
+  {
+    "id": "dlg-01",
+    "titulo": "En migración",
+    "contexto": "Acabas de aterrizar en Río y pasas por el control de pasaportes. A es el agente y B eres tú.",
+    "lineas": [
+      {
+        "quien": "A",
+        "pt": "Boa tarde. Passaporte, por favor.",
+        "es": "Buenas tardes. Pasaporte, por favor.",
+        "pron": "BO-a TAR-dyi. pa-sa-POR-chi, por fa-VOR"
+      },
+      {
+        "quien": "B",
+        "pt": "Boa tarde. Aqui está.",
+        "es": "Buenas tardes. Aquí está.",
+        "pron": "BO-a TAR-dyi. a-KI es-TA"
+      },
+      {
+        "quien": "A",
+        "pt": "Qual o motivo da viagem?",
+        "es": "¿Cuál es el motivo del viaje?",
+        "pron": "KUAU u mo-CHI-vu da vi-A-zhein?"
+      },
+      {
+        "quien": "B",
+        "pt": "Turismo. Vou visitar uns amigos também.",
+        "es": "Turismo. También voy a visitar a unos amigos.",
+        "pron": "tu-RIZ-mu. vou vi-zi-TAR uns a-MI-gus tan-BEIN"
+      },
+      {
+        "quien": "A",
+        "pt": "Quanto tempo vai ficar no Brasil?",
+        "es": "¿Cuánto tiempo te vas a quedar en Brasil?",
+        "pron": "KUAN-tu TEN-pu vai fi-KAR nu bra-ZIU?"
+      },
+      {
+        "quien": "B",
+        "pt": "Dez dias.",
+        "es": "Diez días.",
+        "pron": "DES DYI-as"
+      },
+      {
+        "quien": "A",
+        "pt": "Vai ficar onde?",
+        "es": "¿Dónde te vas a quedar?",
+        "pron": "vai fi-KAR ON-dyi?"
+      },
+      {
+        "quien": "B",
+        "pt": "Num hotel em Copacabana.",
+        "es": "En un hotel en Copacabana.",
+        "pron": "nun o-TEU ein ko-pa-ka-BA-na"
+      },
+      {
+        "quien": "A",
+        "pt": "Tudo certo. Bem-vindo ao Brasil!",
+        "es": "Todo en orden. ¡Bienvenido a Brasil!",
+        "pron": "TU-du SER-tu. bein-VIN-du au bra-ZIU!"
+      },
+      {
+        "quien": "B",
+        "pt": "Obrigado!",
+        "es": "¡Gracias!",
+        "pron": "o-bri-GA-du!"
+      }
+    ]
+  },
+  {
+    "id": "dlg-02",
+    "titulo": "Desayuno en la padaria",
+    "contexto": "Es de mañana y entras a una padaria a desayunar. A es quien atiende en el mostrador y B eres tú.",
+    "lineas": [
+      {
+        "quien": "A",
+        "pt": "Bom dia! O que vai ser?",
+        "es": "¡Buenos días! ¿Qué va a ser?",
+        "pron": "bon DYI-a! u ki vai SER?"
+      },
+      {
+        "quien": "B",
+        "pt": "Bom dia! Um café com leite e um pão de queijo.",
+        "es": "¡Buenos días! Un café con leche y un pan de queso.",
+        "pron": "bon DYI-a! un ka-FE kon LEI-chi i un PAUN dyi KEI-zhu"
+      },
+      {
+        "quien": "A",
+        "pt": "Pra viagem ou pra comer aqui?",
+        "es": "¿Para llevar o para comer aquí?",
+        "pron": "pra vi-A-zhein ou pra ko-MER a-KI?"
+      },
+      {
+        "quien": "B",
+        "pt": "Pra comer aqui.",
+        "es": "Para comer aquí.",
+        "pron": "pra ko-MER a-KI"
+      },
+      {
+        "quien": "A",
+        "pt": "Açúcar ou adoçante?",
+        "es": "¿Azúcar o edulcorante?",
+        "pron": "a-SU-kar ou a-do-SAN-chi?"
+      },
+      {
+        "quien": "B",
+        "pt": "Açúcar, por favor. Quanto é o suco de laranja?",
+        "es": "Azúcar, por favor. ¿Cuánto cuesta el jugo de naranja?",
+        "pron": "a-SU-kar, por fa-VOR. KUAN-tu e u SU-ku dyi la-RAN-zha?"
+      },
+      {
+        "quien": "A",
+        "pt": "Oito reais. É feito na hora.",
+        "es": "Ocho reales. Se hace al momento.",
+        "pron": "OI-tu je-AIS. e FEI-tu na O-ra"
+      },
+      {
+        "quien": "B",
+        "pt": "Então quero um também.",
+        "es": "Entonces quiero uno también.",
+        "pron": "en-TAUN KE-ru un tan-BEIN"
+      },
+      {
+        "quien": "A",
+        "pt": "Mais alguma coisa?",
+        "es": "¿Algo más?",
+        "pron": "mais au-GU-ma KOI-za?"
+      },
+      {
+        "quien": "B",
+        "pt": "Só isso. Quanto deu?",
+        "es": "Solo eso. ¿Cuánto es?",
+        "pron": "SO I-su. KUAN-tu deu?"
+      },
+      {
+        "quien": "A",
+        "pt": "Vinte e dois reais. Paga no caixa, tá?",
+        "es": "Veintidós reales. Pagas en la caja, ¿ya?",
+        "pron": "VIN-chi i DOIS je-AIS. PA-ga nu KAI-sha, ta?"
+      },
+      {
+        "quien": "B",
+        "pt": "Tá bom, obrigado.",
+        "es": "Está bien, gracias.",
+        "pron": "ta BON, o-bri-GA-du"
+      }
+    ]
+  },
+  {
+    "id": "dlg-03",
+    "titulo": "Uber desde el aeropuerto",
+    "contexto": "Sales del aeropuerto y llega el carro que pediste por la aplicación. A es el conductor y B eres tú.",
+    "lineas": [
+      {
+        "quien": "A",
+        "pt": "Boa noite! Qual o seu nome?",
+        "es": "¡Buenas noches! ¿Cuál es tu nombre?",
+        "pron": "BO-a NOI-chi! KUAU u seu NO-mi?"
+      },
+      {
+        "quien": "B",
+        "pt": "Diego. Você é o João?",
+        "es": "Diego. ¿Tú eres João?",
+        "pron": "dyi-E-gu. vo-SE e u zho-AUN?"
+      },
+      {
+        "quien": "A",
+        "pt": "Isso! Quer colocar a mala no porta-malas?",
+        "es": "¡Así es! ¿Quieres poner la maleta en la maletera?",
+        "pron": "I-su! KER ko-lo-KAR a MA-la nu POR-ta-MA-las?"
+      },
+      {
+        "quien": "B",
+        "pt": "Quero, obrigado.",
+        "es": "Sí, gracias.",
+        "pron": "KE-ru, o-bri-GA-du"
+      },
+      {
+        "quien": "A",
+        "pt": "Vai pra Copacabana, né?",
+        "es": "Vas a Copacabana, ¿no?",
+        "pron": "vai pra ko-pa-ka-BA-na, ne?"
+      },
+      {
+        "quien": "B",
+        "pt": "Isso. Demora muito?",
+        "es": "Así es. ¿Demora mucho?",
+        "pron": "I-su. de-MO-ra MUIN-tu?"
+      },
+      {
+        "quien": "A",
+        "pt": "Uns quarenta minutos, depende do trânsito.",
+        "es": "Unos cuarenta minutos, depende del tráfico.",
+        "pron": "uns kua-REN-ta mi-NU-tus, de-PEN-dyi du TRAN-zi-tu"
+      },
+      {
+        "quien": "B",
+        "pt": "Tudo bem.",
+        "es": "Está bien.",
+        "pron": "TU-du bein"
+      },
+      {
+        "quien": "A",
+        "pt": "O ar tá bom assim?",
+        "es": "¿El aire está bien así?",
+        "pron": "u ar ta BON a-SIN?"
+      },
+      {
+        "quien": "B",
+        "pt": "Tá ótimo, obrigado.",
+        "es": "Está perfecto, gracias.",
+        "pron": "ta O-chi-mu, o-bri-GA-du"
+      },
+      {
+        "quien": "A",
+        "pt": "É a sua primeira vez no Rio?",
+        "es": "¿Es tu primera vez en Río?",
+        "pron": "e a SU-a pri-MEI-ra ves nu JI-u?"
+      },
+      {
+        "quien": "B",
+        "pt": "É, sim. Tô muito animado.",
+        "es": "Sí. Estoy muy emocionado.",
+        "pron": "e, sin. to MUIN-tu a-ni-MA-du"
+      }
+    ]
+  },
+  {
+    "id": "dlg-04",
+    "titulo": "Check-in en el hotel",
+    "contexto": "Llegas a la recepción de tu hotel en Copacabana. A es la recepcionista y B eres tú.",
+    "lineas": [
+      {
+        "quien": "A",
+        "pt": "Boa tarde! Tem reserva?",
+        "es": "¡Buenas tardes! ¿Tienes reserva?",
+        "pron": "BO-a TAR-dyi! tein je-ZER-va?"
+      },
+      {
+        "quien": "B",
+        "pt": "Tenho, sim. Tá no nome de Diego.",
+        "es": "Sí, tengo. Está a nombre de Diego.",
+        "pron": "TE-ñu, sin. ta nu NO-mi dyi dyi-E-gu"
+      },
+      {
+        "quien": "A",
+        "pt": "Achei. Posso ver seu documento?",
+        "es": "La encontré. ¿Puedo ver tu documento?",
+        "pron": "a-SHEI. PO-su ver seu do-ku-MEN-tu?"
+      },
+      {
+        "quien": "B",
+        "pt": "Claro. Aqui está o passaporte.",
+        "es": "Claro. Aquí está el pasaporte.",
+        "pron": "KLA-ru. a-KI es-TA u pa-sa-POR-chi"
+      },
+      {
+        "quien": "A",
+        "pt": "São três noites, né? Quarto quinhentos e dois, quinto andar.",
+        "es": "Son tres noches, ¿no? Habitación quinientos dos, quinto piso.",
+        "pron": "saun TRES NOI-chis, ne? KUAR-tu ki-ÑEN-tus i DOIS, KIN-tu an-DAR"
+      },
+      {
+        "quien": "B",
+        "pt": "Isso. Que horas é o café da manhã?",
+        "es": "Así es. ¿A qué hora es el desayuno?",
+        "pron": "I-su. ki O-ras e u ka-FE da ma-ÑAN?"
+      },
+      {
+        "quien": "A",
+        "pt": "Das seis às dez, no térreo.",
+        "es": "De seis a diez, en la planta baja.",
+        "pron": "das SEIS as DES, nu TE-je-u"
+      },
+      {
+        "quien": "B",
+        "pt": "E qual é a senha do wi-fi?",
+        "es": "¿Y cuál es la clave del wifi?",
+        "pron": "i KUAU e a SE-ña du uai-FAI?"
+      },
+      {
+        "quien": "A",
+        "pt": "Tá aqui no cartão. E essa é a chave.",
+        "es": "Está aquí en la tarjeta. Y esta es la llave.",
+        "pron": "ta a-KI nu kar-TAUN. i E-sa e a SHA-vi"
+      },
+      {
+        "quien": "B",
+        "pt": "Muito obrigado!",
+        "es": "¡Muchas gracias!",
+        "pron": "MUIN-tu o-bri-GA-du!"
+      }
+    ]
+  },
+  {
+    "id": "dlg-05",
+    "titulo": "Comprar ropa y pagar",
+    "contexto": "Entras a una tienda de ropa y te animas a comprar una camiseta. A es la vendedora y B eres tú.",
+    "lineas": [
+      {
+        "quien": "A",
+        "pt": "Oi! Posso ajudar?",
+        "es": "¡Hola! ¿Te puedo ayudar?",
+        "pron": "oi! PO-su a-zhu-DAR?"
+      },
+      {
+        "quien": "B",
+        "pt": "Oi! Quanto custa essa camiseta?",
+        "es": "¡Hola! ¿Cuánto cuesta esta camiseta?",
+        "pron": "oi! KUAN-tu KUS-ta E-sa ka-mi-ZE-ta?"
+      },
+      {
+        "quien": "A",
+        "pt": "Sessenta reais. Qual o seu tamanho?",
+        "es": "Sesenta reales. ¿Cuál es tu talla?",
+        "pron": "se-SEN-ta je-AIS. KUAU u seu ta-MA-ñu?"
+      },
+      {
+        "quien": "B",
+        "pt": "Médio. Posso experimentar?",
+        "es": "Mediana. ¿Me la puedo probar?",
+        "pron": "ME-dyi-u. PO-su es-pe-ri-men-TAR?"
+      },
+      {
+        "quien": "A",
+        "pt": "Claro! O provador fica ali no fundo.",
+        "es": "¡Claro! El probador queda allá al fondo.",
+        "pron": "KLA-ru! u pro-va-DOR FI-ka a-LI nu FUN-du"
+      },
+      {
+        "quien": "B",
+        "pt": "Ficou boa. Vou levar.",
+        "es": "Me quedó bien. Me la llevo.",
+        "pron": "fi-KOU BO-a. vou le-VAR"
+      },
+      {
+        "quien": "A",
+        "pt": "Crédito ou débito?",
+        "es": "¿Crédito o débito?",
+        "pron": "KRE-dyi-tu ou DE-bi-tu?"
+      },
+      {
+        "quien": "B",
+        "pt": "Crédito.",
+        "es": "Crédito.",
+        "pron": "KRE-dyi-tu"
+      },
+      {
+        "quien": "A",
+        "pt": "Aproxima ou insere?",
+        "es": "¿La acercas o la insertas?",
+        "pron": "a-pro-SI-ma ou in-SE-ri?"
+      },
+      {
+        "quien": "B",
+        "pt": "Por aproximação.",
+        "es": "Sin contacto.",
+        "pron": "por a-pro-si-ma-SAUN."
+      },
+      {
+        "quien": "A",
+        "pt": "CPF na nota? Quer sacola?",
+        "es": "¿CPF en el comprobante? ¿Quieres bolsa?",
+        "pron": "se-pe-E-fi na NO-ta? KER sa-KO-la?"
+      },
+      {
+        "quien": "B",
+        "pt": "Sem CPF. Sacola sim, por favor.",
+        "es": "Sin CPF. Bolsa sí, por favor.",
+        "pron": "sein se-pe-E-fi. sa-KO-la SIN, por fa-VOR"
+      }
+    ]
+  },
+  {
+    "id": "dlg-06",
+    "titulo": "Restaurante por kilo",
+    "contexto": "Entras a almorzar a un restaurante por kilo en São Paulo y no sabes cómo funciona. A eres tú y B es el empleado.",
+    "lineas": [
+      {
+        "quien": "A",
+        "pt": "Boa tarde! Como funciona aqui?",
+        "es": "¡Buenas tardes! ¿Cómo funciona aquí?",
+        "pron": "BO-a TAR-dyi! KO-mu fun-si-O-na a-KI?"
+      },
+      {
+        "quien": "B",
+        "pt": "É por quilo. Você se serve e pesa o prato ali.",
+        "es": "Es por kilo. Te sirves y pesas el plato allá.",
+        "pron": "e por KI-lu. vo-SE si SER-vi i PE-za u PRA-tu a-LI"
+      },
+      {
+        "quien": "A",
+        "pt": "Quanto custa o quilo?",
+        "es": "¿Cuánto cuesta el kilo?",
+        "pron": "KUAN-tu KUS-ta u KI-lu?"
+      },
+      {
+        "quien": "B",
+        "pt": "Setenta e nove e noventa. A bebida é à parte.",
+        "es": "Setenta y nueve con noventa. La bebida va aparte.",
+        "pron": "se-TEN-ta i NO-vi i no-VEN-ta. a be-BI-da e a PAR-chi"
+      },
+      {
+        "quien": "A",
+        "pt": "Entendi. Onde eu pago?",
+        "es": "Entendí. ¿Dónde pago?",
+        "pron": "en-ten-DYI. ON-dyi eu PA-gu?"
+      },
+      {
+        "quien": "B",
+        "pt": "Na saída. Leva essa comanda com você.",
+        "es": "En la salida. Lleva esta tarjeta de consumo contigo.",
+        "pron": "na sa-I-da. LE-va E-sa ko-MAN-da kon vo-SE"
+      },
+      {
+        "quien": "A",
+        "pt": "Tá bom. Posso pesar agora?",
+        "es": "Está bien. ¿Puedo pesar ahora?",
+        "pron": "ta BON. PO-su pe-ZAR a-GO-ra?"
+      },
+      {
+        "quien": "B",
+        "pt": "Pode colocar o prato aqui. Vai beber o quê?",
+        "es": "Puedes poner el plato aquí. ¿Qué vas a tomar?",
+        "pron": "PO-dyi ko-lo-KAR u PRA-tu a-KI. vai be-BER u KE?"
+      },
+      {
+        "quien": "A",
+        "pt": "Um guaraná, por favor.",
+        "es": "Un guaraná, por favor.",
+        "pron": "un gua-ra-NA, por fa-VOR"
+      },
+      {
+        "quien": "B",
+        "pt": "Com gelo e limão?",
+        "es": "¿Con hielo y limón?",
+        "pron": "kon ZHE-lu i li-MAUN?"
+      },
+      {
+        "quien": "A",
+        "pt": "Só gelo. Obrigado!",
+        "es": "Solo hielo. ¡Gracias!",
+        "pron": "SO ZHE-lu. o-bri-GA-du!"
+      }
+    ]
+  },
+  {
+    "id": "dlg-07",
+    "titulo": "En la farmacia",
+    "contexto": "Amaneciste con dolor de cabeza y vas a una farmacia. A es la farmacéutica y B eres tú.",
+    "lineas": [
+      {
+        "quien": "A",
+        "pt": "Boa tarde! Posso ajudar?",
+        "es": "¡Buenas tardes! ¿Te puedo ayudar?",
+        "pron": "BO-a TAR-dyi! PO-su a-zhu-DAR?"
+      },
+      {
+        "quien": "B",
+        "pt": "Boa tarde! Tô com dor de cabeça.",
+        "es": "¡Buenas tardes! Tengo dolor de cabeza.",
+        "pron": "BO-a TAR-dyi! to kon DOR dyi ka-BE-sa"
+      },
+      {
+        "quien": "A",
+        "pt": "Desde quando? Tem febre?",
+        "es": "¿Desde cuándo? ¿Tienes fiebre?",
+        "pron": "DES-dyi KUAN-du? tein FE-bri?"
+      },
+      {
+        "quien": "B",
+        "pt": "Desde ontem. Febre não.",
+        "es": "Desde ayer. Fiebre no.",
+        "pron": "DES-dyi ON-tein. FE-bri NAUN"
+      },
+      {
+        "quien": "A",
+        "pt": "Você tem alergia a algum remédio?",
+        "es": "¿Tienes alergia a algún remedio?",
+        "pron": "vo-SE tein a-ler-ZHI-a a au-GUN je-ME-dyi-u?"
+      },
+      {
+        "quien": "B",
+        "pt": "Não, nenhuma.",
+        "es": "No, ninguna.",
+        "pron": "naun, ne-ÑU-ma"
+      },
+      {
+        "quien": "A",
+        "pt": "Então leva esse. Um comprimido de oito em oito horas.",
+        "es": "Entonces lleva este. Una pastilla cada ocho horas.",
+        "pron": "en-TAUN LE-va E-si. un kon-pri-MI-du dyi OI-tu ein OI-tu O-ras"
+      },
+      {
+        "quien": "B",
+        "pt": "Tá. Tem protetor solar também?",
+        "es": "Ya. ¿Tienes bloqueador solar también?",
+        "pron": "ta. tein pro-te-TOR so-LAR tan-BEIN?"
+      },
+      {
+        "quien": "A",
+        "pt": "Tem, tá aqui. Mais alguma coisa?",
+        "es": "Sí, aquí está. ¿Algo más?",
+        "pron": "tein, ta a-KI. mais au-GU-ma KOI-za?"
+      },
+      {
+        "quien": "B",
+        "pt": "Só isso. Quanto deu?",
+        "es": "Solo eso. ¿Cuánto es?",
+        "pron": "SO I-su. KUAN-tu deu?"
+      },
+      {
+        "quien": "A",
+        "pt": "Quarenta e cinco reais. CPF na nota?",
+        "es": "Cuarenta y cinco reales. ¿CPF en el comprobante?",
+        "pron": "kua-REN-ta i SIN-ku je-AIS. se-pe-E-fi na NO-ta?"
+      },
+      {
+        "quien": "B",
+        "pt": "Não, obrigado.",
+        "es": "No, gracias.",
+        "pron": "naun, o-bri-GA-du"
+      }
+    ]
+  },
+  {
+    "id": "dlg-08",
+    "titulo": "Preguntar cómo llegar",
+    "contexto": "Buscas la estación de metro y paras a alguien en la calle. A eres tú y B es la persona que pasa.",
+    "lineas": [
+      {
+        "quien": "A",
+        "pt": "Com licença, você sabe onde fica o metrô?",
+        "es": "Disculpa, ¿sabes dónde queda el metro?",
+        "pron": "kon li-SEN-sa, vo-SE SA-bi ON-dyi FI-ka u me-TRO?"
+      },
+      {
+        "quien": "B",
+        "pt": "Sei, sim. É pertinho.",
+        "es": "Sí sé. Está cerquita.",
+        "pron": "sei, sin. e per-CHI-ñu"
+      },
+      {
+        "quien": "A",
+        "pt": "Dá pra ir a pé?",
+        "es": "¿Se puede ir a pie?",
+        "pron": "DA pra ir a PE?"
+      },
+      {
+        "quien": "B",
+        "pt": "Dá. Segue reto e vira à esquerda no sinal.",
+        "es": "Sí. Sigue derecho y dobla a la izquierda en el semáforo.",
+        "pron": "DA. SE-gui JE-tu i VI-ra a es-KER-da nu si-NAU"
+      },
+      {
+        "quien": "A",
+        "pt": "Reto e depois à esquerda?",
+        "es": "¿Derecho y después a la izquierda?",
+        "pron": "JE-tu i de-POIS a es-KER-da?"
+      },
+      {
+        "quien": "B",
+        "pt": "Isso. O metrô fica do lado de uma farmácia.",
+        "es": "Así es. El metro queda al lado de una farmacia.",
+        "pron": "I-su. u me-TRO FI-ka du LA-du dyi U-ma far-MA-si-a"
+      },
+      {
+        "quien": "A",
+        "pt": "Quanto tempo mais ou menos?",
+        "es": "¿Cuánto tiempo más o menos?",
+        "pron": "KUAN-tu TEN-pu mais ou ME-nus?"
+      },
+      {
+        "quien": "B",
+        "pt": "Uns cinco minutinhos. Não tem erro.",
+        "es": "Unos cinco minutitos. No tiene pierde.",
+        "pron": "uns SIN-ku mi-nu-CHI-ñus. naun tein E-ju"
+      },
+      {
+        "quien": "A",
+        "pt": "Muito obrigado!",
+        "es": "¡Muchas gracias!",
+        "pron": "MUIN-tu o-bri-GA-du!"
+      },
+      {
+        "quien": "B",
+        "pt": "Imagina! Boa viagem.",
+        "es": "¡De nada! Buen viaje.",
+        "pron": "i-ma-ZHI-na! BO-a vi-A-zhein"
+      }
+    ]
+  },
+  {
+    "id": "dlg-09",
+    "titulo": "Comprar un chip de celular",
+    "contexto": "Necesitas internet en el celular y entras a la tienda de una operadora. A es el vendedor y B eres tú.",
+    "lineas": [
+      {
+        "quien": "A",
+        "pt": "Oi, tudo bem? Posso ajudar?",
+        "es": "Hola, ¿todo bien? ¿Te puedo ayudar?",
+        "pron": "oi, TU-du bein? PO-su a-zhu-DAR?"
+      },
+      {
+        "quien": "B",
+        "pt": "Oi! Quero um chip pré-pago com internet.",
+        "es": "¡Hola! Quiero un chip prepago con internet.",
+        "pron": "oi! KE-ru un SHI-pi pre-PA-gu kon in-ter-NE-chi"
+      },
+      {
+        "quien": "A",
+        "pt": "Tem. É pra quantos dias?",
+        "es": "Hay. ¿Para cuántos días es?",
+        "pron": "tein. e pra KUAN-tus DYI-as?"
+      },
+      {
+        "quien": "B",
+        "pt": "Dez dias. Sou turista.",
+        "es": "Diez días. Soy turista.",
+        "pron": "DES DYI-as. sou tu-RIS-ta"
+      },
+      {
+        "quien": "A",
+        "pt": "Tem esse plano de quinze dias, com dez gigas.",
+        "es": "Hay este plan de quince días, con diez gigas.",
+        "pron": "tein E-si PLA-nu dyi KIN-zi DYI-as, kon DES ZHI-gas"
+      },
+      {
+        "quien": "B",
+        "pt": "Quanto custa?",
+        "es": "¿Cuánto cuesta?",
+        "pron": "KUAN-tu KUS-ta?"
+      },
+      {
+        "quien": "A",
+        "pt": "Quarenta reais. Preciso do seu passaporte pra cadastrar.",
+        "es": "Cuarenta reales. Necesito tu pasaporte para registrarte.",
+        "pron": "kua-REN-ta je-AIS. pre-SI-zu du seu pa-sa-POR-chi pra ka-das-TRAR"
+      },
+      {
+        "quien": "B",
+        "pt": "Aqui está. Você pode ativar pra mim?",
+        "es": "Aquí está. ¿Me lo puedes activar?",
+        "pron": "a-KI es-TA. vo-SE PO-dyi a-chi-VAR pra MIN?"
+      },
+      {
+        "quien": "A",
+        "pt": "Claro. Me empresta o celular um minutinho?",
+        "es": "Claro. ¿Me prestas el celular un minutito?",
+        "pron": "KLA-ru. mi en-PRES-ta u se-lu-LAR un mi-nu-CHI-ñu?"
+      },
+      {
+        "quien": "B",
+        "pt": "Toma. O WhatsApp funciona normal?",
+        "es": "Toma. ¿El WhatsApp funciona normal?",
+        "pron": "TO-ma. u uo-chi-ZA-pi fun-si-O-na nor-MAU?"
+      },
+      {
+        "quien": "A",
+        "pt": "Funciona. Pronto, já tá ativado!",
+        "es": "Sí funciona. ¡Listo, ya está activado!",
+        "pron": "fun-si-O-na. PRON-tu, zha ta a-chi-VA-du!"
+      },
+      {
+        "quien": "B",
+        "pt": "Valeu!",
+        "es": "¡Gracias!",
+        "pron": "va-LEU!"
+      }
+    ]
+  },
+  {
+    "id": "dlg-10",
+    "titulo": "Pedir en un bar",
+    "contexto": "Es de noche y llegas con un amigo a un bar con mesas en la vereda. A es el mozo y B eres tú.",
+    "lineas": [
+      {
+        "quien": "A",
+        "pt": "Boa noite! Mesa pra quantos?",
+        "es": "¡Buenas noches! ¿Mesa para cuántos?",
+        "pron": "BO-a NOI-chi! ME-za pra KUAN-tus?"
+      },
+      {
+        "quien": "B",
+        "pt": "Pra dois. Pode ser lá fora?",
+        "es": "Para dos. ¿Puede ser allá afuera?",
+        "pron": "pra DOIS. PO-dyi ser la FO-ra?"
+      },
+      {
+        "quien": "A",
+        "pt": "Pode. Vão beber o quê?",
+        "es": "Sí. ¿Qué van a tomar?",
+        "pron": "PO-dyi. vaun be-BER u KE?"
+      },
+      {
+        "quien": "B",
+        "pt": "Uma cerveja bem gelada e uma caipirinha.",
+        "es": "Una cerveza bien helada y una caipirinha.",
+        "pron": "U-ma ser-VE-zha bein zhe-LA-da i U-ma kai-pi-RI-ña"
+      },
+      {
+        "quien": "A",
+        "pt": "A caipirinha é de limão mesmo?",
+        "es": "¿La caipirinha es de limón, la clásica?",
+        "pron": "a kai-pi-RI-ña e dyi li-MAUN MEZ-mu?"
+      },
+      {
+        "quien": "B",
+        "pt": "De limão. O que você recomenda pra petiscar?",
+        "es": "De limón. ¿Qué recomiendas para picar?",
+        "pron": "dyi li-MAUN. u ki vo-SE je-ko-MEN-da pra pe-chis-KAR?"
+      },
+      {
+        "quien": "A",
+        "pt": "A porção de bolinho de bacalhau sai muito.",
+        "es": "Piden mucho la porción de bolitas de bacalao.",
+        "pron": "a por-SAUN dyi bo-LI-ñu dyi ba-ka-LYAU sai MUIN-tu"
+      },
+      {
+        "quien": "B",
+        "pt": "Então traz uma, por favor.",
+        "es": "Entonces trae una, por favor.",
+        "pron": "en-TAUN tras U-ma, por fa-VOR"
+      },
+      {
+        "quien": "A",
+        "pt": "Mais uma cerveja?",
+        "es": "¿Otra cerveza?",
+        "pron": "mais U-ma ser-VE-zha?"
+      },
+      {
+        "quien": "B",
+        "pt": "Não, obrigado. Fecha a conta, por favor.",
+        "es": "No, gracias. Cierra la cuenta, por favor.",
+        "pron": "naun, o-bri-GA-du. FE-sha a KON-ta, por fa-VOR"
+      },
+      {
+        "quien": "A",
+        "pt": "Posso incluir os dez por cento?",
+        "es": "¿Puedo incluir el diez por ciento?",
+        "pron": "PO-su in-klu-IR us DES por SEN-tu?"
+      },
+      {
+        "quien": "B",
+        "pt": "Pode. Vou pagar no cartão.",
+        "es": "Sí. Voy a pagar con tarjeta.",
+        "pron": "PO-dyi. vou pa-GAR nu kar-TAUN"
+      }
+    ]
+  },
+  {
+    "id": "dlg-11",
+    "titulo": "Un día de playa",
+    "contexto": "Llegas a la playa de Ipanema y se te acerca el encargado de un puesto. A es el del puesto y B eres tú.",
+    "lineas": [
+      {
+        "quien": "A",
+        "pt": "Bom dia! Vai querer cadeira e guarda-sol?",
+        "es": "¡Buenos días! ¿Vas a querer silla y sombrilla?",
+        "pron": "bon DYI-a! vai ke-RER ka-DEI-ra i guar-da-SOU?"
+      },
+      {
+        "quien": "B",
+        "pt": "Bom dia! Quanto custa?",
+        "es": "¡Buenos días! ¿Cuánto cuesta?",
+        "pron": "bon DYI-a! KUAN-tu KUS-ta?"
+      },
+      {
+        "quien": "A",
+        "pt": "Duas cadeiras e o guarda-sol, quarenta reais o dia todo.",
+        "es": "Dos sillas y la sombrilla, cuarenta reales todo el día.",
+        "pron": "DU-as ka-DEI-ras i u guar-da-SOU, kua-REN-ta je-AIS u DYI-a TO-du"
+      },
+      {
+        "quien": "B",
+        "pt": "Faz por trinta?",
+        "es": "¿Lo dejas en treinta?",
+        "pron": "fas por TRIN-ta?"
+      },
+      {
+        "quien": "A",
+        "pt": "Trinta e cinco e fechou.",
+        "es": "Treinta y cinco y trato hecho.",
+        "pron": "TRIN-ta i SIN-ku i fe-SHOU"
+      },
+      {
+        "quien": "B",
+        "pt": "Fechado. Você aceita cartão?",
+        "es": "Trato hecho. ¿Aceptas tarjeta?",
+        "pron": "fe-SHA-du. vo-SE a-SEI-ta kar-TAUN?"
+      },
+      {
+        "quien": "A",
+        "pt": "Aceito. Quer uma água de coco bem gelada?",
+        "es": "Sí acepto. ¿Quieres un agua de coco bien helada?",
+        "pron": "a-SEI-tu. KER U-ma A-gua dyi KO-ku bein zhe-LA-da?"
+      },
+      {
+        "quien": "B",
+        "pt": "Quero uma. Você pode olhar minhas coisas um pouquinho?",
+        "es": "Quiero una. ¿Puedes cuidar mis cosas un ratito?",
+        "pron": "KE-ru U-ma. vo-SE PO-dyi o-LYAR MI-ñas KOI-zas un pou-KI-ñu?"
+      },
+      {
+        "quien": "A",
+        "pt": "Pode deixar, eu olho.",
+        "es": "Tranquilo, yo las cuido.",
+        "pron": "PO-dyi dei-SHAR, eu O-lyu"
+      },
+      {
+        "quien": "B",
+        "pt": "Valeu! O mar tá calmo hoje?",
+        "es": "¡Gracias! ¿El mar está tranquilo hoy?",
+        "pron": "va-LEU! u MAR ta KAU-mu O-zhi?"
+      },
+      {
+        "quien": "A",
+        "pt": "Tá, mas cuidado com a correnteza ali.",
+        "es": "Sí, pero cuidado con la corriente allá.",
+        "pron": "ta, mas kui-DA-du kon a ko-jen-TE-za a-LI"
+      },
+      {
+        "quien": "B",
+        "pt": "Beleza, obrigado!",
+        "es": "¡Listo, gracias!",
+        "pron": "be-LE-za, o-bri-GA-du!"
+      }
+    ]
+  },
+  {
+    "id": "dlg-12",
+    "titulo": "Conocer a alguien en una fiesta",
+    "contexto": "Estás en una fiesta en casa de un amigo y una invitada se acerca a conversar. A es Ana y B eres tú.",
+    "lineas": [
+      {
+        "quien": "A",
+        "pt": "Oi! Acho que a gente não se conhece. Eu sou a Ana.",
+        "es": "¡Hola! Creo que no nos conocemos. Yo soy Ana.",
+        "pron": "oi! A-shu ki a ZHEN-chi naun si ko-ÑE-si. eu sou a A-na"
+      },
+      {
+        "quien": "B",
+        "pt": "Oi, Ana! Prazer, Diego.",
+        "es": "¡Hola, Ana! Mucho gusto, soy Diego.",
+        "pron": "oi, A-na! pra-ZER, dyi-E-gu"
+      },
+      {
+        "quien": "A",
+        "pt": "Você não é daqui, né? De onde você é?",
+        "es": "No eres de aquí, ¿no? ¿De dónde eres?",
+        "pron": "vo-SE naun e da-KI, ne? dyi ON-dyi vo-SE e?"
+      },
+      {
+        "quien": "B",
+        "pt": "Sou do Peru, de Lima.",
+        "es": "Soy de Perú, de Lima.",
+        "pron": "sou du pe-RU, dyi LI-ma"
+      },
+      {
+        "quien": "A",
+        "pt": "Que legal! E tá fazendo o quê no Brasil?",
+        "es": "¡Qué chévere! ¿Y qué estás haciendo en Brasil?",
+        "pron": "ki le-GAU! i ta fa-ZEN-du u KE nu bra-ZIU?"
+      },
+      {
+        "quien": "B",
+        "pt": "Tô de férias. Vim visitar um amigo.",
+        "es": "Estoy de vacaciones. Vine a visitar a un amigo.",
+        "pron": "to dyi FE-ri-as. vin vi-zi-TAR un a-MI-gu"
+      },
+      {
+        "quien": "A",
+        "pt": "E tá gostando?",
+        "es": "¿Y te está gustando?",
+        "pron": "i ta gos-TAN-du?"
+      },
+      {
+        "quien": "B",
+        "pt": "Tô adorando! As pessoas são muito simpáticas.",
+        "es": "¡Me está encantando! La gente es muy simpática.",
+        "pron": "to a-do-RAN-du! as pe-SO-as saun MUIN-tu sin-PA-chi-kas"
+      },
+      {
+        "quien": "A",
+        "pt": "Seu português tá ótimo, viu?",
+        "es": "Tu portugués está buenísimo, ¿eh?",
+        "pron": "seu por-tu-GUES ta O-chi-mu, viu?"
+      },
+      {
+        "quien": "B",
+        "pt": "Obrigado! Ainda tô aprendendo. E você, faz o quê?",
+        "es": "¡Gracias! Todavía estoy aprendiendo. Y tú, ¿a qué te dedicas?",
+        "pron": "o-bri-GA-du! a-IN-da to a-pren-DEN-du. i vo-SE, fas u KE?"
+      },
+      {
+        "quien": "A",
+        "pt": "Sou professora. Vem, vou te apresentar meus amigos!",
+        "es": "Soy profesora. ¡Ven, te voy a presentar a mis amigos!",
+        "pron": "sou pro-fe-SO-ra. vein, vou chi a-pre-zen-TAR meus a-MI-gus!"
+      },
+      {
+        "quien": "B",
+        "pt": "Bora!",
+        "es": "¡Vamos!",
+        "pron": "BO-ra!"
+      }
+    ]
+  },
+  {
+    "id": "dlg-13",
+    "titulo": "Con la mamá de tu amigo",
+    "contexto": "Tu amigo te lleva a su casa y su mamá, doña Márcia, te recibe en la puerta. A es doña Márcia y B eres tú.",
+    "lineas": [
+      {
+        "quien": "A",
+        "pt": "Então você é o Diego! Entra, fica à vontade.",
+        "es": "¡Así que tú eres Diego! Pasa, siéntete como en casa.",
+        "pron": "en-TAUN vo-SE e u dyi-E-gu! EN-tra, FI-ka a von-TA-dyi"
+      },
+      {
+        "quien": "B",
+        "pt": "Muito prazer, dona Márcia. Com licença.",
+        "es": "Mucho gusto, doña Márcia. Con permiso.",
+        "pron": "MUIN-tu pra-ZER, DO-na MAR-si-a. kon li-SEN-sa"
+      },
+      {
+        "quien": "A",
+        "pt": "Fez boa viagem? Tá cansado?",
+        "es": "¿Tuviste buen viaje? ¿Estás cansado?",
+        "pron": "fes BO-a vi-A-zhein? ta kan-SA-du?"
+      },
+      {
+        "quien": "B",
+        "pt": "Fiz, sim. Só um pouco cansado.",
+        "es": "Sí. Solo un poco cansado.",
+        "pron": "fis, sin. SO un POU-ku kan-SA-du"
+      },
+      {
+        "quien": "A",
+        "pt": "Aceita um cafezinho? Acabei de passar.",
+        "es": "¿Aceptas un cafecito? Acabo de prepararlo.",
+        "pron": "a-SEI-ta un ka-fe-ZI-ñu? a-ka-BEI dyi pa-SAR"
+      },
+      {
+        "quien": "B",
+        "pt": "Aceito, obrigado. A casa da senhora é linda.",
+        "es": "Sí, gracias. Su casa es linda.",
+        "pron": "a-SEI-tu, o-bri-GA-du. a KA-za da se-ÑO-ra e LIN-da"
+      },
+      {
+        "quien": "A",
+        "pt": "Obrigada, querido! E a sua família, mora em Lima?",
+        "es": "¡Gracias, querido! ¿Y tu familia vive en Lima?",
+        "pron": "o-bri-GA-da, ke-RI-du! i a SU-a fa-MI-li-a, MO-ra ein LI-ma?"
+      },
+      {
+        "quien": "B",
+        "pt": "Mora. Meus pais e minha irmã.",
+        "es": "Sí. Mis papás y mi hermana.",
+        "pron": "MO-ra. meus PAIS i MI-ña ir-MAN"
+      },
+      {
+        "quien": "A",
+        "pt": "Que bom. Você come de tudo? Fiz feijoada.",
+        "es": "Qué bueno. ¿Comes de todo? Hice feijoada.",
+        "pron": "ki BON. vo-SE KO-mi dyi TU-du? fis fei-zho-A-da"
+      },
+      {
+        "quien": "B",
+        "pt": "Como de tudo! Tá com um cheiro ótimo.",
+        "es": "¡Como de todo! Huele riquísimo.",
+        "pron": "KO-mu dyi TU-du! ta kon un SHEI-ru O-chi-mu"
+      },
+      {
+        "quien": "A",
+        "pt": "Então come bastante, hein? Não faz cerimônia.",
+        "es": "Entonces come bastante, ¿eh? Con confianza.",
+        "pron": "en-TAUN KO-mi bas-TAN-chi, ein? naun fas se-ri-MO-ni-a"
+      },
+      {
+        "quien": "B",
+        "pt": "Pode deixar!",
+        "es": "¡Cuenta con eso!",
+        "pron": "PO-dyi dei-SHAR!"
+      }
+    ]
+  },
+  {
+    "id": "dlg-14",
+    "titulo": "Quedar por WhatsApp",
+    "contexto": "Tu amigo Lucas te escribe por WhatsApp para salir; son mensajes leídos en voz alta. A es Lucas y B eres tú.",
+    "lineas": [
+      {
+        "quien": "A",
+        "pt": "E aí, Diego! Bora sair hoje à noite?",
+        "es": "¡Qué tal, Diego! ¿Salimos hoy en la noche?",
+        "pron": "i a-I, dyi-E-gu! BO-ra sa-IR O-zhi a NOI-chi?"
+      },
+      {
+        "quien": "B",
+        "pt": "Bora! Que horas e onde?",
+        "es": "¡Vamos! ¿A qué hora y dónde?",
+        "pron": "BO-ra! ki O-ras i ON-dyi?"
+      },
+      {
+        "quien": "A",
+        "pt": "Umas oito, num barzinho na Lapa. Te mando a localização.",
+        "es": "Como a las ocho, en un barcito en Lapa. Te mando la ubicación.",
+        "pron": "U-mas OI-tu, nun bar-ZI-ñu na LA-pa. chi MAN-du a lo-ka-li-za-SAUN"
+      },
+      {
+        "quien": "B",
+        "pt": "Beleza. Vou de Uber.",
+        "es": "Listo. Voy en Uber.",
+        "pron": "be-LE-za. vou dyi U-ber"
+      },
+      {
+        "quien": "A",
+        "pt": "Fechou. A galera toda vai.",
+        "es": "Hecho. Va toda la gente.",
+        "pron": "fe-SHOU. a ga-LE-ra TO-da vai"
+      },
+      {
+        "quien": "B",
+        "pt": "Legal! Preciso levar alguma coisa?",
+        "es": "¡Chévere! ¿Tengo que llevar algo?",
+        "pron": "le-GAU! pre-SI-zu le-VAR au-GU-ma KOI-za?"
+      },
+      {
+        "quien": "A",
+        "pt": "Nada, só animação.",
+        "es": "Nada, solo ganas.",
+        "pron": "NA-da, SO a-ni-ma-SAUN"
+      },
+      {
+        "quien": "B",
+        "pt": "Tô saindo agora. Chego em vinte minutos.",
+        "es": "Estoy saliendo ahora. Llego en veinte minutos.",
+        "pron": "to sa-IN-du a-GO-ra. SHE-gu ein VIN-chi mi-NU-tus"
+      },
+      {
+        "quien": "A",
+        "pt": "Tranquilo. Já tô aqui, na mesa do fundo.",
+        "es": "Tranquilo. Ya estoy aquí, en la mesa del fondo.",
+        "pron": "tran-KUI-lu. zha to a-KI, na ME-za du FUN-du"
+      },
+      {
+        "quien": "B",
+        "pt": "Cheguei! Cadê você?",
+        "es": "¡Llegué! ¿Dónde estás?",
+        "pron": "she-GUEI! ka-DE vo-SE?"
+      },
+      {
+        "quien": "A",
+        "pt": "Tô te vendo! Olha pra esquerda.",
+        "es": "¡Te estoy viendo! Mira a la izquierda.",
+        "pron": "to chi VEN-du! O-lya pra es-KER-da"
+      }
+    ]
+  },
+  {
+    "id": "dlg-15",
+    "titulo": "Una cita en un café",
+    "contexto": "Quedaste con Júlia, a quien conociste hace unos días, en un café. A es Júlia y B eres tú.",
+    "lineas": [
+      {
+        "quien": "A",
+        "pt": "Oi! Desculpa o atraso, o trânsito tava horrível.",
+        "es": "¡Hola! Perdón por la tardanza, el tráfico estaba horrible.",
+        "pron": "oi! des-KUU-pa u a-TRA-zu, u TRAN-zi-tu TA-va o-JI-veu"
+      },
+      {
+        "quien": "B",
+        "pt": "Imagina! Acabei de chegar também.",
+        "es": "¡No te preocupes! Yo también acabo de llegar.",
+        "pron": "i-ma-ZHI-na! a-ka-BEI dyi she-GAR tan-BEIN"
+      },
+      {
+        "quien": "A",
+        "pt": "Você já pediu alguma coisa?",
+        "es": "¿Ya pediste algo?",
+        "pron": "vo-SE zha pe-DYIU au-GU-ma KOI-za?"
+      },
+      {
+        "quien": "B",
+        "pt": "Ainda não. O que você vai querer?",
+        "es": "Todavía no. ¿Qué vas a querer?",
+        "pron": "a-IN-da NAUN. u ki vo-SE vai ke-RER?"
+      },
+      {
+        "quien": "A",
+        "pt": "Um cappuccino. E você tem que provar o brigadeiro daqui.",
+        "es": "Un capuchino. Y tienes que probar el brigadeiro de aquí.",
+        "pron": "un ka-pu-CHI-nu. i vo-SE tein ki pro-VAR u bri-ga-DEI-ru da-KI"
+      },
+      {
+        "quien": "B",
+        "pt": "Então vamos dividir um. Hoje eu pago.",
+        "es": "Entonces compartamos uno. Hoy pago yo.",
+        "pron": "en-TAUN VA-mus dyi-vi-DYIR un. O-zhi eu PA-gu"
+      },
+      {
+        "quien": "A",
+        "pt": "Ah, que fofo! Da próxima vez sou eu.",
+        "es": "Ay, ¡qué lindo! La próxima me toca a mí.",
+        "pron": "a, ki FO-fu! da PRO-si-ma ves sou EU"
+      },
+      {
+        "quien": "B",
+        "pt": "Combinado. Gostei muito de te conhecer.",
+        "es": "Trato hecho. Me gustó mucho conocerte.",
+        "pron": "kon-bi-NA-du. gos-TEI MUIN-tu dyi chi ko-ñe-SER"
+      },
+      {
+        "quien": "A",
+        "pt": "Eu também. Você fica até quando no Rio?",
+        "es": "A mí también. ¿Hasta cuándo te quedas en Río?",
+        "pron": "eu tan-BEIN. vo-SE FI-ka a-TE KUAN-du nu JI-u?"
+      },
+      {
+        "quien": "B",
+        "pt": "Até domingo. Quer jantar comigo amanhã?",
+        "es": "Hasta el domingo. ¿Quieres cenar conmigo mañana?",
+        "pron": "a-TE do-MIN-gu. KER zhan-TAR ko-MI-gu a-ma-ÑAN?"
+      },
+      {
+        "quien": "A",
+        "pt": "Quero! Me chama no WhatsApp e a gente combina.",
+        "es": "¡Sí quiero! Escríbeme por WhatsApp y coordinamos.",
+        "pron": "KE-ru! mi SHA-ma nu uo-chi-ZA-pi i a ZHEN-chi kon-BI-na"
+      },
+      {
+        "quien": "B",
+        "pt": "Pode deixar. Você tá linda hoje.",
+        "es": "Cuenta con eso. Estás linda hoy.",
+        "pron": "PO-dyi dei-SHAR. vo-SE ta LIN-da O-zhi"
+      }
+    ]
+  },
+  {
+    "id": "dlg-16",
+    "titulo": "Un problema en el hotel",
+    "contexto": "Vuelves de noche a tu habitación y nada funciona; bajas a la recepción. A eres tú y B es el recepcionista.",
+    "lineas": [
+      {
+        "quien": "A",
+        "pt": "Boa noite. Tô com um problema no quarto quinhentos e dois.",
+        "es": "Buenas noches. Tengo un problema en la habitación quinientos dos.",
+        "pron": "BO-a NOI-chi. to kon un pro-BLE-ma nu KUAR-tu ki-ÑEN-tus i DOIS"
+      },
+      {
+        "quien": "B",
+        "pt": "Boa noite! O que aconteceu?",
+        "es": "¡Buenas noches! ¿Qué pasó?",
+        "pron": "BO-a NOI-chi! u ki a-kon-te-SEU?"
+      },
+      {
+        "quien": "A",
+        "pt": "O ar-condicionado não tá funcionando. E não tem água quente.",
+        "es": "El aire acondicionado no está funcionando. Y no hay agua caliente.",
+        "pron": "u ar-kon-dyi-si-o-NA-du naun ta fun-si-o-NAN-du. i naun tein A-gua KEN-chi"
+      },
+      {
+        "quien": "B",
+        "pt": "Nossa, desculpa o transtorno. Você já tentou ligar pelo controle?",
+        "es": "Uy, perdón por la molestia. ¿Ya intentaste prenderlo con el control?",
+        "pron": "NO-sa, des-KUU-pa u trans-TOR-nu. vo-SE zha ten-TOU li-GAR PE-lu kon-TRO-li?"
+      },
+      {
+        "quien": "A",
+        "pt": "Já tentei. Não liga.",
+        "es": "Ya intenté. No prende.",
+        "pron": "zha ten-TEI. naun LI-ga"
+      },
+      {
+        "quien": "B",
+        "pt": "Vou mandar alguém da manutenção agora mesmo.",
+        "es": "Voy a mandar a alguien de mantenimiento ahora mismo.",
+        "pron": "vou man-DAR au-GUEIN da ma-nu-ten-SAUN a-GO-ra MEZ-mu"
+      },
+      {
+        "quien": "A",
+        "pt": "Demora muito? Tá muito calor.",
+        "es": "¿Demora mucho? Hace mucho calor.",
+        "pron": "de-MO-ra MUIN-tu? ta MUIN-tu ka-LOR"
+      },
+      {
+        "quien": "B",
+        "pt": "Uns dez minutinhos. Se não resolver, a gente troca de quarto.",
+        "es": "Unos diez minutitos. Si no se arregla, te cambiamos de habitación.",
+        "pron": "uns DES mi-nu-CHI-ñus. si naun je-zou-VER, a ZHEN-chi TRO-ka dyi KUAR-tu"
+      },
+      {
+        "quien": "A",
+        "pt": "Prefiro trocar, se tiver outro quarto.",
+        "es": "Prefiero cambiar, si hay otra habitación.",
+        "pron": "pre-FI-ru tro-KAR, si chi-VER OU-tru KUAR-tu"
+      },
+      {
+        "quien": "B",
+        "pt": "Tem o seiscentos e oito, com vista pro mar. Pode ser?",
+        "es": "Está la seiscientos ocho, con vista al mar. ¿Puede ser?",
+        "pron": "tein u sei-SEN-tus i OI-tu, kon VIS-ta pru MAR. PO-dyi ser?"
+      },
+      {
+        "quien": "A",
+        "pt": "Pode, ótimo! Muito obrigado pela ajuda.",
+        "es": "Sí, ¡perfecto! Muchas gracias por la ayuda.",
+        "pron": "PO-dyi, O-chi-mu! MUIN-tu o-bri-GA-du PE-la a-ZHU-da"
+      },
+      {
+        "quien": "B",
+        "pt": "Imagina! Já mando alguém pra ajudar com as malas.",
+        "es": "¡De nada! Ya mando a alguien para ayudar con las maletas.",
+        "pron": "i-ma-ZHI-na! zha MAN-du au-GUEIN pra a-zhu-DAR kon as MA-las"
+      }
+    ]
+  },
+  {
+    "id": "dlg-17",
+    "titulo": "Perdiste la mochila",
+    "contexto": "Te das cuenta de que dejaste tu mochila en el restaurante donde almorzaste y vuelves. A eres tú y B es el mozo.",
+    "lineas": [
+      {
+        "quien": "A",
+        "pt": "Oi, por favor, você pode me ajudar?",
+        "es": "Hola, por favor, ¿me puedes ayudar?",
+        "pron": "oi, por fa-VOR, vo-SE PO-dyi mi a-zhu-DAR?"
+      },
+      {
+        "quien": "B",
+        "pt": "Claro! O que houve?",
+        "es": "¡Claro! ¿Qué pasó?",
+        "pron": "KLA-ru! u ki OU-vi?"
+      },
+      {
+        "quien": "A",
+        "pt": "Acho que esqueci minha mochila aqui na hora do almoço.",
+        "es": "Creo que olvidé mi mochila aquí a la hora del almuerzo.",
+        "pron": "A-shu ki es-ke-SI MI-ña mo-SHI-la a-KI na O-ra du au-MO-su"
+      },
+      {
+        "quien": "B",
+        "pt": "Como ela é?",
+        "es": "¿Cómo es?",
+        "pron": "KO-mu E-la e?"
+      },
+      {
+        "quien": "A",
+        "pt": "É preta, pequena. Tem meu passaporte dentro.",
+        "es": "Es negra, pequeña. Tiene mi pasaporte adentro.",
+        "pron": "e PRE-ta, pe-KE-na. tein meu pa-sa-POR-chi DEN-tru"
+      },
+      {
+        "quien": "B",
+        "pt": "Você lembra em que mesa estava sentado?",
+        "es": "¿Te acuerdas en qué mesa estabas sentado?",
+        "pron": "vo-SE LEN-bra ein ki ME-za es-TA-va sen-TA-du?"
+      },
+      {
+        "quien": "A",
+        "pt": "Naquela ali, perto da janela.",
+        "es": "En aquella de allá, cerca de la ventana.",
+        "pron": "na-KE-la a-LI, PER-tu da zha-NE-la"
+      },
+      {
+        "quien": "B",
+        "pt": "Peraí, vou ver com o gerente.",
+        "es": "Espera, voy a ver con el gerente.",
+        "pron": "pe-ra-I, vou ver kon u zhe-REN-chi"
+      },
+      {
+        "quien": "A",
+        "pt": "Tá bom. Tomara que esteja aqui.",
+        "es": "Está bien. Ojalá esté aquí.",
+        "pron": "ta BON. to-MA-ra ki es-TE-zha a-KI"
+      },
+      {
+        "quien": "B",
+        "pt": "Achei! Tava guardada no caixa. É essa aqui?",
+        "es": "¡La encontré! Estaba guardada en la caja. ¿Es esta?",
+        "pron": "a-SHEI! TA-va guar-DA-da nu KAI-sha. e E-sa a-KI?"
+      },
+      {
+        "quien": "A",
+        "pt": "É essa! Nossa, que alívio. Muito obrigado mesmo!",
+        "es": "¡Es esa! Uf, qué alivio. ¡Muchísimas gracias de verdad!",
+        "pron": "e E-sa! NO-sa, ki a-LI-vi-u. MUIN-tu o-bri-GA-du MEZ-mu!"
+      },
+      {
+        "quien": "B",
+        "pt": "De nada! Confere se tá tudo aí dentro.",
+        "es": "¡De nada! Revisa si está todo ahí adentro.",
+        "pron": "dyi NA-da! kon-FE-ri si ta TU-du a-I DEN-tru"
+      }
+    ]
+  },
+  {
+    "id": "dlg-18",
+    "titulo": "Planear el fin de semana",
+    "contexto": "Estás con tus amigos brasileños decidiendo qué hacer el sábado y el domingo en Río. A es tu amigo Lucas y B eres tú.",
+    "lineas": [
+      {
+        "quien": "A",
+        "pt": "E aí, o que a gente faz no fim de semana?",
+        "es": "A ver, ¿qué hacemos el fin de semana?",
+        "pron": "i a-I, u ki a ZHEN-chi fas nu fin dyi se-MA-na?"
+      },
+      {
+        "quien": "B",
+        "pt": "Não sei. O que vocês recomendam?",
+        "es": "No sé. ¿Qué recomiendan ustedes?",
+        "pron": "naun SEI. u ki vo-SES je-ko-MEN-daun?"
+      },
+      {
+        "quien": "A",
+        "pt": "Sábado dá praia, vai fazer sol. Depois um churrasco lá em casa.",
+        "es": "El sábado podemos ir a la playa, va a hacer sol. Después, una parrillada en mi casa.",
+        "pron": "SA-ba-du da PRAI-a, vai fa-ZER SOU. de-POIS un shu-JAS-ku la ein KA-za"
+      },
+      {
+        "quien": "B",
+        "pt": "Adorei a ideia! E no domingo?",
+        "es": "¡Me encantó la idea! ¿Y el domingo?",
+        "pron": "a-do-REI a i-DEI-a! i nu do-MIN-gu?"
+      },
+      {
+        "quien": "A",
+        "pt": "Domingo a gente podia subir o Pão de Açúcar.",
+        "es": "El domingo podríamos subir al Pan de Azúcar.",
+        "pron": "do-MIN-gu a ZHEN-chi po-DYI-a su-BIR u PAUN dyi a-SU-kar"
+      },
+      {
+        "quien": "B",
+        "pt": "Precisa comprar ingresso antes?",
+        "es": "¿Hay que comprar la entrada antes?",
+        "pron": "pre-SI-za kon-PRAR in-GRE-su AN-chis?"
+      },
+      {
+        "quien": "A",
+        "pt": "É melhor, senão a fila fica enorme.",
+        "es": "Es mejor, si no la cola se pone enorme.",
+        "pron": "e me-LYOR, se-NAUN a FI-la FI-ka e-NOR-mi"
+      },
+      {
+        "quien": "B",
+        "pt": "Eu compro pela internet. Que horas a gente se encontra?",
+        "es": "Yo compro por internet. ¿A qué hora nos encontramos?",
+        "pron": "eu KON-pru PE-la in-ter-NE-chi. ki O-ras a ZHEN-chi si en-KON-tra?"
+      },
+      {
+        "quien": "A",
+        "pt": "Umas nove no sábado. Eu passo aí pra te buscar.",
+        "es": "Como a las nueve el sábado. Yo paso por ahí a recogerte.",
+        "pron": "U-mas NO-vi nu SA-ba-du. eu PA-su a-I pra chi bus-KAR"
+      },
+      {
+        "quien": "B",
+        "pt": "Combinado. Levo alguma coisa pro churrasco?",
+        "es": "Trato hecho. ¿Llevo algo para la parrillada?",
+        "pron": "kon-bi-NA-du. LE-vu au-GU-ma KOI-za pru shu-JAS-ku?"
+      },
+      {
+        "quien": "A",
+        "pt": "Traz uma bebida, se quiser. O resto deixa com a gente.",
+        "es": "Trae una bebida, si quieres. El resto déjanoslo a nosotros.",
+        "pron": "tras U-ma be-BI-da, si ki-ZER. u JES-tu DEI-sha kon a ZHEN-chi"
+      },
+      {
+        "quien": "B",
+        "pt": "Fechou! Tô animado.",
+        "es": "¡Hecho! Estoy emocionado.",
+        "pron": "fe-SHOU! to a-ni-MA-du"
+      }
+    ]
+  },
+  {
+    "id": "dlg-19",
+    "titulo": "Comida peruana y brasileña",
+    "contexto": "En la sobremesa, una amiga brasileña te pregunta por la comida de tu país. A es tu amiga y B eres tú.",
+    "lineas": [
+      {
+        "quien": "A",
+        "pt": "Você já provou feijoada?",
+        "es": "¿Ya probaste la feijoada?",
+        "pron": "vo-SE zha pro-VOU fei-zho-A-da?"
+      },
+      {
+        "quien": "B",
+        "pt": "Já! Achei uma delícia, mas é bem pesada.",
+        "es": "¡Ya! Me pareció una delicia, pero es bien pesada.",
+        "pron": "zha! a-SHEI U-ma de-LI-si-a, mas e bein pe-ZA-da"
+      },
+      {
+        "quien": "A",
+        "pt": "É mesmo, dá um sono depois! E a comida do Peru, como é?",
+        "es": "Es verdad, ¡da un sueño después! Y la comida de Perú, ¿cómo es?",
+        "pron": "e MEZ-mu, da un SO-nu de-POIS! i a ko-MI-da du pe-RU, KO-mu e?"
+      },
+      {
+        "quien": "B",
+        "pt": "É muito variada. O prato mais famoso é o ceviche.",
+        "es": "Es muy variada. El plato más famoso es el ceviche.",
+        "pron": "e MUIN-tu va-ri-A-da. u PRA-tu mais fa-MO-zu e u se-VI-shi"
+      },
+      {
+        "quien": "A",
+        "pt": "Aquele de peixe cru com limão? Sempre quis provar!",
+        "es": "¿Ese de pescado crudo con limón? ¡Siempre quise probarlo!",
+        "pron": "a-KE-li dyi PEI-shi KRU kon li-MAUN? SEN-pri kis pro-VAR!"
+      },
+      {
+        "quien": "B",
+        "pt": "Esse mesmo. Leva peixe, limão, cebola e pimenta.",
+        "es": "Ese mismo. Lleva pescado, limón, cebolla y ají.",
+        "pron": "E-si MEZ-mu. LE-va PEI-shi, li-MAUN, se-BO-la i pi-MEN-ta"
+      },
+      {
+        "quien": "A",
+        "pt": "É muito apimentado? Eu não como pimenta.",
+        "es": "¿Es muy picante? Yo no como ají.",
+        "pron": "e MUIN-tu a-pi-men-TA-du? eu naun KO-mu pi-MEN-ta"
+      },
+      {
+        "quien": "B",
+        "pt": "Um pouco. Mas dá pra pedir sem pimenta.",
+        "es": "Un poco. Pero se puede pedir sin ají.",
+        "pron": "un POU-ku. mas DA pra pe-DYIR sein pi-MEN-ta"
+      },
+      {
+        "quien": "A",
+        "pt": "E o que você mais gostou daqui até agora?",
+        "es": "¿Y qué es lo que más te gustó de aquí hasta ahora?",
+        "pron": "i u ki vo-SE mais gos-TOU da-KI a-TE a-GO-ra?"
+      },
+      {
+        "quien": "B",
+        "pt": "Pão de queijo e açaí. Como todo dia!",
+        "es": "Pan de queso y açaí. ¡Como todos los días!",
+        "pron": "PAUN dyi KEI-zhu i a-sa-I. KO-mu TO-du DYI-a!"
+      },
+      {
+        "quien": "A",
+        "pt": "Um dia você cozinha um prato peruano pra gente?",
+        "es": "¿Un día nos cocinas un plato peruano?",
+        "pron": "un DYI-a vo-SE ko-ZI-ña un PRA-tu pe-ru-A-nu pra ZHEN-chi?"
+      },
+      {
+        "quien": "B",
+        "pt": "Com prazer! Faço um lomo saltado pra vocês.",
+        "es": "¡Con gusto! Les hago un lomo saltado.",
+        "pron": "kon pra-ZER! FA-su un LO-mu sau-TA-du pra vo-SES"
+      }
+    ]
+  },
+  {
+    "id": "dlg-20",
+    "titulo": "Despedida en el aeropuerto",
+    "contexto": "Se acabó el viaje: tu amigo te lleva al aeropuerto y se despiden antes del control de seguridad. A es tu amigo y B eres tú.",
+    "lineas": [
+      {
+        "quien": "A",
+        "pt": "Chegamos. Você tá com o passaporte e a passagem?",
+        "es": "Llegamos. ¿Tienes el pasaporte y el pasaje?",
+        "pron": "she-GA-mus. vo-SE ta kon u pa-sa-POR-chi i a pa-SA-zhein?"
+      },
+      {
+        "quien": "B",
+        "pt": "Tô. Tá tudo aqui na mochila.",
+        "es": "Sí. Está todo aquí en la mochila.",
+        "pron": "to. ta TU-du a-KI na mo-SHI-la"
+      },
+      {
+        "quien": "A",
+        "pt": "Que pena que você já vai embora. Passou voando!",
+        "es": "Qué pena que ya te vas. ¡Se pasó volando!",
+        "pron": "ki PE-na ki vo-SE zha vai en-BO-ra. pa-SOU vo-AN-du!"
+      },
+      {
+        "quien": "B",
+        "pt": "Passou mesmo. Obrigado por tudo, de verdade.",
+        "es": "De verdad que sí. Gracias por todo, en serio.",
+        "pron": "pa-SOU MEZ-mu. o-bri-GA-du por TU-du, dyi ver-DA-dyi"
+      },
+      {
+        "quien": "A",
+        "pt": "Imagina! A casa é sua, volta quando quiser.",
+        "es": "¡No hay de qué! La casa es tuya, vuelve cuando quieras.",
+        "pron": "i-ma-ZHI-na! a KA-za e SU-a, VOU-ta KUAN-du ki-ZER"
+      },
+      {
+        "quien": "B",
+        "pt": "Vou voltar, com certeza. E vocês têm que ir pro Peru!",
+        "es": "Voy a volver, seguro. ¡Y ustedes tienen que ir a Perú!",
+        "pron": "vou vou-TAR, kon ser-TE-za. i vo-SES tein ki ir pru pe-RU!"
+      },
+      {
+        "quien": "A",
+        "pt": "Pode esperar que a gente vai. Manda mensagem quando chegar, tá?",
+        "es": "Cuenta con que iremos. Manda un mensaje cuando llegues, ¿ya?",
+        "pron": "PO-dyi es-pe-RAR ki a ZHEN-chi vai. MAN-da men-SA-zhein KUAN-du she-GAR, ta?"
+      },
+      {
+        "quien": "B",
+        "pt": "Mando, sim. Vou morrer de saudade de vocês.",
+        "es": "Sí, mando. Los voy a extrañar muchísimo.",
+        "pron": "MAN-du, sin. vou mo-JER dyi sau-DA-dyi dyi vo-SES"
+      },
+      {
+        "quien": "A",
+        "pt": "A gente também. Dá um abraço aqui!",
+        "es": "Nosotros también. ¡Dame un abrazo!",
+        "pron": "a ZHEN-chi tan-BEIN. DA un a-BRA-su a-KI!"
+      },
+      {
+        "quien": "B",
+        "pt": "Tchau, se cuida! Até a próxima.",
+        "es": "¡Chau, cuídate! Hasta la próxima.",
+        "pron": "chau, si KUI-da! a-TE a PRO-si-ma"
+      },
+      {
+        "quien": "A",
+        "pt": "Boa viagem! Vai com Deus.",
+        "es": "¡Buen viaje! Ve con Dios.",
+        "pron": "BO-a vi-A-zhein! vai kon DEUS"
+      }
+    ]
+  }
+]

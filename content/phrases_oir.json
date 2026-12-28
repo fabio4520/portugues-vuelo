@@ -1,0 +1,556 @@
+[
+  {
+    "id": "oir-001",
+    "cat": "oir",
+    "pt": "Crédito ou débito?",
+    "es": "¿Crédito o débito?",
+    "pron": "KRE-dyi-tu ou DE-bi-tu?",
+    "nota": "Te preguntan cómo pagas con tarjeta. Responde «Crédito» o «Débito». Las tarjetas extranjeras suelen pasar como crédito.",
+    "tags": [
+      "oir"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-002",
+    "cat": "oir",
+    "pt": "Aproxima ou insere?",
+    "es": "¿La acercas o la insertas?",
+    "pron": "a-pro-SI-ma ou in-SE-ri?",
+    "nota": "Hablan de la tarjeta: «Aproxima» es pago sin contacto; «Insere» es meter el chip en la máquina. Responde con una de las dos.",
+    "tags": [
+      "oir"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-003",
+    "cat": "oir",
+    "pt": "Pode digitar a senha.",
+    "es": "Puedes digitar la clave.",
+    "pron": "PO-dyi dyi-zhi-TAR a SE-ña",
+    "nota": "Te pasan la máquina para que pongas el PIN. Aquí «senha» es clave. No hay que responder nada.",
+    "tags": [
+      "oir"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-004",
+    "cat": "oir",
+    "pt": "CPF na nota?",
+    "es": "¿CPF en el comprobante?",
+    "pron": "se-pe-E-fi na NO-ta?",
+    "nota": "El CPF es el número de identificación fiscal de Brasil. Si no tienes uno o prefieres omitirlo, di «Não, obrigado» (si eres mujer, «obrigada»).",
+    "tags": [
+      "oir"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-005",
+    "cat": "oir",
+    "pt": "Quer sacola?",
+    "es": "¿Quieres bolsa?",
+    "pron": "KER sa-KO-la?",
+    "nota": "A veces la cobran. Responde «Quero, sim» o «Não precisa».",
+    "tags": [
+      "oir"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-006",
+    "cat": "oir",
+    "pt": "Mais alguma coisa?",
+    "es": "¿Algo más?",
+    "pron": "mais au-GU-ma KOI-za?",
+    "nota": "Quieren saber si vas a pedir o llevar otra cosa. Para cerrar: «Só isso, obrigado».",
+    "tags": [
+      "oir"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-007",
+    "cat": "oir",
+    "pt": "Dinheiro, cartão ou Pix?",
+    "es": "¿Efectivo, tarjeta o Pix?",
+    "pron": "dyi-ÑEI-ru, kar-TAUN ou piks?",
+    "nota": "Pix permite hacer transferencias instantáneas. Si no lo usas, responde «Cartão» o «Dinheiro».",
+    "tags": [
+      "oir"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-008",
+    "cat": "oir",
+    "pt": "Quer a sua via?",
+    "es": "¿Quieres tu copia?",
+    "pron": "KER a SU-a VI-a?",
+    "nota": "Es la copia impresa del comprobante de la tarjeta. Responde «Não precisa» o «Quero, sim».",
+    "tags": [
+      "oir"
+    ],
+    "pri": 2
+  },
+  {
+    "id": "oir-009",
+    "cat": "oir",
+    "pt": "Parcelado ou à vista?",
+    "es": "¿En cuotas o al contado?",
+    "pron": "par-se-LA-du ou a VIS-ta?",
+    "nota": "En Brasil casi todo se puede pagar en cuotas. Con tarjeta extranjera responde «À vista» (un solo pago).",
+    "tags": [
+      "oir"
+    ],
+    "pri": 2
+  },
+  {
+    "id": "oir-010",
+    "cat": "oir",
+    "pt": "Você tem trocado?",
+    "es": "¿Tienes sencillo?",
+    "pron": "vo-SE tein tro-KA-du?",
+    "nota": "Te piden billetes chicos o monedas porque no tienen vuelto. Responde «Tenho» o «Não tenho, desculpa».",
+    "tags": [
+      "oir"
+    ],
+    "pri": 2
+  },
+  {
+    "id": "oir-011",
+    "cat": "oir",
+    "pt": "Próximo!",
+    "es": "¡Siguiente!",
+    "pron": "PRO-si-mu!",
+    "nota": "Llaman al siguiente de la fila. Si te toca, acércate a la caja.",
+    "tags": [
+      "oir"
+    ],
+    "pri": 2
+  },
+  {
+    "id": "oir-012",
+    "cat": "oir",
+    "pt": "Posso ajudar?",
+    "es": "¿Te puedo ayudar?",
+    "pron": "PO-su a-zhu-DAR?",
+    "nota": "Lo dice el vendedor apenas entras. Si solo miras: «Só tô olhando, obrigado». Si buscas algo: «Eu procuro...».",
+    "tags": [
+      "oir"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-013",
+    "cat": "oir",
+    "pt": "Mesa pra quantos?",
+    "es": "¿Mesa para cuántos?",
+    "pron": "ME-za pra KUAN-tus?",
+    "nota": "Quieren saber cuántas personas son. Responde «Pra dois», «Pra quatro» o «Só eu».",
+    "tags": [
+      "oir"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-014",
+    "cat": "oir",
+    "pt": "Pra viagem ou pra comer aqui?",
+    "es": "¿Para llevar o para comer aquí?",
+    "pron": "pra vi-A-zhein ou pra ko-MER a-KI?",
+    "nota": "«Pra viagem» es para llevar, no tiene que ver con viajar. Responde «Pra viagem» o «Pra comer aqui».",
+    "tags": [
+      "oir"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-015",
+    "cat": "oir",
+    "pt": "Vai querer beber o quê?",
+    "es": "¿Qué vas a querer tomar?",
+    "pron": "vai ke-RER be-BER u KE?",
+    "nota": "Piden la bebida primero. Responde «Uma água sem gás», «Um suco de laranja» o «Uma cerveja».",
+    "tags": [
+      "oir"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-016",
+    "cat": "oir",
+    "pt": "Pode ser Pepsi?",
+    "es": "¿Puede ser Pepsi?",
+    "pron": "PO-dyi ser PEP-si?",
+    "nota": "No tienen la marca que pediste y te ofrecen otra. Responde «Pode» o «Não, então uma água».",
+    "tags": [
+      "oir"
+    ],
+    "pri": 2
+  },
+  {
+    "id": "oir-017",
+    "cat": "oir",
+    "pt": "Com gelo e limão?",
+    "es": "¿Con hielo y limón?",
+    "pron": "kon ZHE-lu i li-MAUN?",
+    "nota": "Te lo preguntan con casi cualquier gaseosa. Responde «Com gelo e limão», «Só gelo» o «Sem gelo».",
+    "tags": [
+      "oir"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-018",
+    "cat": "oir",
+    "pt": "Açúcar ou adoçante?",
+    "es": "¿Azúcar o edulcorante?",
+    "pron": "a-SU-kar ou a-do-SAN-chi?",
+    "nota": "Lo preguntan con el café y los jugos. Responde «Açúcar», «Adoçante» o «Sem nada».",
+    "tags": [
+      "oir"
+    ],
+    "pri": 2
+  },
+  {
+    "id": "oir-019",
+    "cat": "oir",
+    "pt": "Já escolheram?",
+    "es": "¿Ya eligieron?",
+    "pron": "zha es-ko-LYE-raun?",
+    "nota": "El mozo quiere tomar el pedido. Responde «Ainda não, um minutinho» o «Já, eu quero...».",
+    "tags": [
+      "oir"
+    ],
+    "pri": 2
+  },
+  {
+    "id": "oir-020",
+    "cat": "oir",
+    "pt": "Posso incluir os dez por cento?",
+    "es": "¿Puedo incluir el diez por ciento?",
+    "pron": "PO-su in-klu-IR us DES por SEN-tu?",
+    "nota": "Es la propina de servicio. Responde «Pode» para aceptarla o «Não, obrigado» para rechazarla.",
+    "tags": [
+      "oir"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-021",
+    "cat": "oir",
+    "pt": "Senha quarenta e dois!",
+    "es": "¡Número cuarenta y dos!",
+    "pron": "SE-ña kua-REN-ta i DOIS!",
+    "nota": "Aquí «senha» es el número de tu pedido o turno: lo gritan cuando está listo. Mira el número en tu ticket.",
+    "tags": [
+      "oir"
+    ],
+    "pri": 2
+  },
+  {
+    "id": "oir-022",
+    "cat": "oir",
+    "pt": "Tá servido?",
+    "es": "¿Gustas?",
+    "pron": "ta ser-VI-du?",
+    "nota": "Lo dice por cortesía quien está comiendo o bebiendo. Lo normal es agradecer: «Não, obrigado. Bom apetite!». A una mujer le dicen «Tá servida?».",
+    "tags": [
+      "oir",
+      "informal"
+    ],
+    "pri": 2
+  },
+  {
+    "id": "oir-023",
+    "cat": "oir",
+    "pt": "Tem reserva?",
+    "es": "¿Tienes reserva?",
+    "pron": "tein je-ZER-va?",
+    "nota": "Primera pregunta en la recepción. Responde «Tenho, em nome de...» y tu nombre, o «Não tenho».",
+    "tags": [
+      "oir"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-024",
+    "cat": "oir",
+    "pt": "Posso ver seu documento?",
+    "es": "¿Puedo ver tu documento?",
+    "pron": "PO-su ver seu do-ku-MEN-tu?",
+    "nota": "Te piden el pasaporte. Responde «Claro, aqui está».",
+    "tags": [
+      "oir"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-025",
+    "cat": "oir",
+    "pt": "O café da manhã é das seis às dez.",
+    "es": "El desayuno es de seis a diez.",
+    "pron": "u ka-FE da ma-ÑAN e das SEIS as DES",
+    "nota": "«Café da manhã» es el desayuno completo, no solo café. Fíjate en las horas: «das... às...».",
+    "tags": [
+      "oir"
+    ],
+    "pri": 2
+  },
+  {
+    "id": "oir-026",
+    "cat": "oir",
+    "pt": "Fica à vontade.",
+    "es": "Siéntete como en casa.",
+    "pron": "FI-ka a von-TA-dyi",
+    "nota": "Te invitan a ponerte cómodo o a tomarte tu tiempo, en una casa, tienda u hotel. Basta con «Obrigado».",
+    "tags": [
+      "oir",
+      "informal"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-027",
+    "cat": "oir",
+    "pt": "Qual o seu nome?",
+    "es": "¿Cuál es tu nombre?",
+    "pron": "KUAU u seu NO-mi?",
+    "nota": "El conductor del Uber confirma que eres su pasajero. Di tu nombre y, si quieres, pregunta el suyo: «E o seu?».",
+    "tags": [
+      "oir"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-028",
+    "cat": "oir",
+    "pt": "Vai pra onde?",
+    "es": "¿A dónde vas?",
+    "pron": "vai pra ON-dyi?",
+    "nota": "Quieren saber tu destino. Responde «Pra Copacabana», «Pro aeroporto» o «Pro centro».",
+    "tags": [
+      "oir"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-029",
+    "cat": "oir",
+    "pt": "Posso seguir o GPS?",
+    "es": "¿Puedo seguir el GPS?",
+    "pron": "PO-su se-GUIR u zhe-pe-E-si?",
+    "nota": "El conductor pregunta si va por la ruta de la aplicación. Responde «Pode».",
+    "tags": [
+      "oir"
+    ],
+    "pri": 2
+  },
+  {
+    "id": "oir-030",
+    "cat": "oir",
+    "pt": "Pode ser aqui?",
+    "es": "¿Puede ser aquí?",
+    "pron": "PO-dyi ser a-KI?",
+    "nota": "El conductor pregunta si te deja en ese punto. Responde «Pode» o «Um pouco mais pra frente».",
+    "tags": [
+      "oir"
+    ],
+    "pri": 2
+  },
+  {
+    "id": "oir-031",
+    "cat": "oir",
+    "pt": "Quer uma carona?",
+    "es": "¿Quieres que te lleve?",
+    "pron": "KER U-ma ka-RO-na?",
+    "nota": "«Carona» es que te lleven gratis en su carro. Responde «Quero, obrigado» o «Não precisa, vou de Uber».",
+    "tags": [
+      "oir",
+      "informal"
+    ],
+    "pri": 2
+  },
+  {
+    "id": "oir-032",
+    "cat": "oir",
+    "pt": "Qual o motivo da viagem?",
+    "es": "¿Cuál es el motivo del viaje?",
+    "pron": "KUAU u mo-CHI-vu da vi-A-zhein?",
+    "nota": "Pregunta típica de migración. Responde «Turismo» o «Visitar amigos».",
+    "tags": [
+      "oir",
+      "formal"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-033",
+    "cat": "oir",
+    "pt": "Quanto tempo vai ficar no Brasil?",
+    "es": "¿Cuánto tiempo te vas a quedar en Brasil?",
+    "pron": "KUAN-tu TEN-pu vai fi-KAR nu bra-ZIU?",
+    "nota": "Quieren el número de días. Responde «Dez dias» o «Duas semanas».",
+    "tags": [
+      "oir",
+      "formal"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-034",
+    "cat": "oir",
+    "pt": "Vai ficar onde?",
+    "es": "¿Dónde te vas a quedar?",
+    "pron": "vai fi-KAR ON-dyi?",
+    "nota": "Piden tu alojamiento. Responde «Num hotel em Copacabana» o «Na casa de amigos».",
+    "tags": [
+      "oir",
+      "formal"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-035",
+    "cat": "oir",
+    "pt": "É pra dor de quê?",
+    "es": "¿Para qué tipo de dolor es?",
+    "pron": "e pra DOR dyi KE?",
+    "nota": "Quieren saber qué te duele. Responde «De cabeça», «De garganta» o «De barriga».",
+    "tags": [
+      "oir"
+    ],
+    "pri": 2
+  },
+  {
+    "id": "oir-036",
+    "cat": "oir",
+    "pt": "Tem receita?",
+    "es": "¿Tienes receta?",
+    "pron": "tein je-SEI-ta?",
+    "nota": "Algunos remedios solo se venden con receta médica. Responde «Não tenho» y pregunta «Tem algum sem receita?».",
+    "tags": [
+      "oir"
+    ],
+    "pri": 2
+  },
+  {
+    "id": "oir-037",
+    "cat": "oir",
+    "pt": "Você é de onde?",
+    "es": "¿De dónde eres?",
+    "pron": "vo-SE e dyi ON-dyi?",
+    "nota": "Te lo va a preguntar todo el mundo al oír tu acento. Responde «Sou do Peru».",
+    "tags": [
+      "oir",
+      "informal"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-038",
+    "cat": "oir",
+    "pt": "Precisa de ajuda?",
+    "es": "¿Necesitas ayuda?",
+    "pron": "pre-SI-za dyi a-ZHU-da?",
+    "nota": "Te ven perdido y se ofrecen a ayudar. Responde «Sim, por favor» o «Não, obrigado, tá tudo bem».",
+    "tags": [
+      "oir"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-039",
+    "cat": "oir",
+    "pt": "Com licença!",
+    "es": "¡Permiso!",
+    "pron": "kon li-SEN-sa!",
+    "nota": "Quieren pasar: hazte a un lado. Tú también lo dices para pasar o para entrar a una casa.",
+    "tags": [
+      "oir"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-040",
+    "cat": "oir",
+    "pt": "Cuidado com o celular!",
+    "es": "¡Cuidado con el celular!",
+    "pron": "kui-DA-du kon u se-lu-LAR!",
+    "nota": "Aviso amable en la calle: guarda el teléfono porque lo pueden arrebatar. Responde «Valeu!».",
+    "tags": [
+      "oir",
+      "informal"
+    ],
+    "pri": 2
+  },
+  {
+    "id": "oir-041",
+    "cat": "oir",
+    "pt": "Imagina!",
+    "es": "¡De nada!",
+    "pron": "i-ma-ZHI-na!",
+    "nota": "Respuesta muy común a «obrigado»: significa «no hay de qué». No te están pidiendo que imagines nada.",
+    "tags": [
+      "oir",
+      "informal"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-042",
+    "cat": "oir",
+    "pt": "Tá gostando do Brasil?",
+    "es": "¿Te está gustando Brasil?",
+    "pron": "ta gos-TAN-du du bra-ZIU?",
+    "nota": "Pregunta infaltable de amigos y familia. Responde «Tô adorando!» o «Tô gostando muito».",
+    "tags": [
+      "oir",
+      "informal"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-043",
+    "cat": "oir",
+    "pt": "Entendeu?",
+    "es": "¿Entendiste?",
+    "pron": "en-ten-DEU?",
+    "nota": "Comprueban si los seguiste. Responde «Entendi» o «Não entendi. Pode repetir mais devagar?».",
+    "tags": [
+      "oir",
+      "informal"
+    ],
+    "pri": 1
+  },
+  {
+    "id": "oir-044",
+    "cat": "oir",
+    "pt": "Bora?",
+    "es": "¿Vamos?",
+    "pron": "BO-ra?",
+    "nota": "Forma corta de «vamos embora»: proponen salir o empezar ya. Responde «Bora!».",
+    "tags": [
+      "oir",
+      "informal",
+      "jerga"
+    ],
+    "pri": 2
+  },
+  {
+    "id": "oir-045",
+    "cat": "oir",
+    "pt": "Aceita um cafezinho?",
+    "es": "¿Aceptas un cafecito?",
+    "pron": "a-SEI-ta un ka-fe-ZI-ñu?",
+    "nota": "Es común que te ofrezcan café en casa. Puedes decir «Aceito, obrigado» o «Não, obrigado».",
+    "tags": [
+      "oir",
+      "informal"
+    ],
+    "pri": 2
+  }
+]

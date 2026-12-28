@@ -1,0 +1,2462 @@
+[
+ {
+  "id": "restaurante-001",
+  "cat": "restaurante",
+  "pt": "Uma mesa para dois, por favor.",
+  "es": "Una mesa para dos, por favor.",
+  "pron": "U-ma ME-za PA-ra dois, por fa-VOR",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "restaurante-002",
+  "cat": "restaurante",
+  "pt": "Mesa para quantos?",
+  "es": "¿Mesa para cuántos?",
+  "pron": "ME-za PA-ra KUAN-tus?",
+  "nota": "",
+  "tags": [
+   "oir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "restaurante-003",
+  "cat": "restaurante",
+  "pt": "Moço, por favor!",
+  "es": "¡Joven, por favor!",
+  "pron": "MO-su, por fa-VOR!",
+  "nota": "Para llamar al mesero. A una mesera: «moça». También se dice «garçom».",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "restaurante-004",
+  "cat": "restaurante",
+  "pt": "O cardápio, por favor.",
+  "es": "La carta, por favor.",
+  "pron": "u kar-DA-piu, por fa-VOR",
+  "nota": "«Cardápio» = carta o menú.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "restaurante-005",
+  "cat": "restaurante",
+  "pt": "O que você recomenda?",
+  "es": "¿Qué me recomiendas?",
+  "pron": "u ki vo-SE je-ko-MEN-da?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "restaurante-006",
+  "cat": "restaurante",
+  "pt": "Eu vou querer o frango grelhado.",
+  "es": "Voy a querer el pollo a la plancha.",
+  "pron": "eu vou ke-RER u FRAN-gu gre-LYA-du",
+  "nota": "«Vou querer...» es la forma más natural de pedir.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "restaurante-007",
+  "cat": "restaurante",
+  "pt": "Vão querer beber alguma coisa?",
+  "es": "¿Van a querer tomar algo?",
+  "pron": "vaun ke-RER be-BER au-GU-ma KOI-za?",
+  "nota": "",
+  "tags": [
+   "oir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "restaurante-008",
+  "cat": "restaurante",
+  "pt": "Uma cerveja bem gelada, por favor.",
+  "es": "Una cerveza bien helada, por favor.",
+  "pron": "U-ma ser-VE-zha bein zhe-LA-da, por fa-VOR",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "restaurante-009",
+  "cat": "restaurante",
+  "pt": "Mais uma, por favor.",
+  "es": "Una más, por favor.",
+  "pron": "mais U-ma, por fa-VOR",
+  "nota": "Para repetir la misma bebida.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "restaurante-010",
+  "cat": "restaurante",
+  "pt": "Uma caipirinha de limão.",
+  "es": "Una caipirinha de limón.",
+  "pron": "U-ma kai-pi-RI-ña dyi li-MAUN",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "restaurante-011",
+  "cat": "restaurante",
+  "pt": "Uma água sem gás.",
+  "es": "Un agua sin gas.",
+  "pron": "U-ma A-gua sein gas",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "restaurante-012",
+  "cat": "restaurante",
+  "pt": "Eu sou alérgico a camarão.",
+  "es": "Soy alérgico a los camarones.",
+  "pron": "eu sou a-LER-zhi-ku a ka-ma-RAUN",
+  "nota": "Si habla una mujer: alérgica. Camarão = langostino, camarón.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "restaurante-013",
+  "cat": "restaurante",
+  "pt": "A conta, por favor.",
+  "es": "La cuenta, por favor.",
+  "pron": "a KON-ta, por fa-VOR",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "restaurante-014",
+  "cat": "restaurante",
+  "pt": "O serviço está incluído?",
+  "es": "¿El servicio está incluido?",
+  "pron": "u ser-VI-su es-TA in-klu-I-du?",
+  "nota": "El ?servi?o? es una propina opcional que suele aparecer en la cuenta. El porcentaje puede variar.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "restaurante-015",
+  "cat": "restaurante",
+  "pt": "É pra comer aqui ou pra viagem?",
+  "es": "¿Es para comer aquí o para llevar?",
+  "pron": "e pra ko-MER a-KI ou pra vi-A-zhein?",
+  "nota": "",
+  "tags": [
+   "oir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "restaurante-016",
+  "cat": "restaurante",
+  "pt": "Mais alguma coisa?",
+  "es": "¿Algo más?",
+  "pron": "mais au-GU-ma KOI-za?",
+  "nota": "",
+  "tags": [
+   "oir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "restaurante-017",
+  "cat": "restaurante",
+  "pt": "Só isso, obrigado.",
+  "es": "Solo eso, gracias.",
+  "pron": "so I-su, o-bri-GA-du",
+  "nota": "Si habla una mujer: obrigada.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "restaurante-018",
+  "cat": "restaurante",
+  "pt": "Um cafezinho, por favor.",
+  "es": "Un cafecito, por favor.",
+  "pron": "un ka-fe-ZI-ñu, por fa-VOR",
+  "nota": "Café negro pequeño. Con leche: «café com leite».",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "restaurante-019",
+  "cat": "restaurante",
+  "pt": "É apimentado?",
+  "es": "¿Es picante?",
+  "pron": "e a-pi-men-TA-du?",
+  "nota": "«Pimenta» = ají; «apimentado» = picante.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "restaurante-020",
+  "cat": "restaurante",
+  "pt": "Sem pimenta, por favor.",
+  "es": "Sin ají, por favor.",
+  "pron": "sein pi-MEN-ta, por fa-VOR",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "restaurante-021",
+  "cat": "restaurante",
+  "pt": "É pra viagem.",
+  "es": "Es para llevar.",
+  "pron": "e pra vi-A-zhein",
+  "nota": "«Pra viagem» = para llevar.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "restaurante-022",
+  "cat": "restaurante",
+  "pt": "Qual é o prato do dia?",
+  "es": "¿Cuál es el plato del día?",
+  "pron": "kuau e u PRA-tu du DYI-a?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "restaurante-023",
+  "cat": "restaurante",
+  "pt": "Pra mim, uma feijoada.",
+  "es": "Para mí, una feijoada.",
+  "pron": "pra min, U-ma fei-zho-A-da",
+  "nota": "Feijoada: guiso de frijoles negros con carne de cerdo.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "restaurante-024",
+  "cat": "restaurante",
+  "pt": "Já escolheram?",
+  "es": "¿Ya eligieron?",
+  "pron": "zha es-ko-LYE-raun?",
+  "nota": "",
+  "tags": [
+   "oir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "restaurante-025",
+  "cat": "restaurante",
+  "pt": "Um chope, por favor.",
+  "es": "Una cerveza de barril, por favor.",
+  "pron": "un SHO-pi, por fa-VOR",
+  "nota": "«Chope» = cerveza de barril, servida en vaso.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "restaurante-026",
+  "cat": "restaurante",
+  "pt": "Uma água com gás.",
+  "es": "Un agua con gas.",
+  "pron": "U-ma A-gua kon gas",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "restaurante-027",
+  "cat": "restaurante",
+  "pt": "Um suco de laranja sem açúcar.",
+  "es": "Un jugo de naranja sin azúcar.",
+  "pron": "un SU-ku dyi la-RAN-zha sein a-SU-kar",
+  "nota": "«Suco» = jugo.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "restaurante-028",
+  "cat": "restaurante",
+  "pt": "Um pão de queijo e um café com leite.",
+  "es": "Un pan de queso y un café con leche.",
+  "pron": "un paun dyi KEI-zhu i un ka-FE kon LEI-chi",
+  "nota": "Pedido típico en una «padaria» (panadería y cafetería).",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "restaurante-029",
+  "cat": "restaurante",
+  "pt": "Isso tem amendoim?",
+  "es": "¿Esto tiene maní?",
+  "pron": "I-su tein a-men-do-IN?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "restaurante-030",
+  "cat": "restaurante",
+  "pt": "Eu não como carne.",
+  "es": "No como carne.",
+  "pron": "eu naun KO-mu KAR-ni",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "restaurante-031",
+  "cat": "restaurante",
+  "pt": "Tem alguma opção vegetariana?",
+  "es": "¿Hay alguna opción vegetariana?",
+  "pron": "tein au-GU-ma op-SAUN ve-zhe-ta-ri-A-na?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "restaurante-032",
+  "cat": "restaurante",
+  "pt": "Sem cebola, por favor.",
+  "es": "Sin cebolla, por favor.",
+  "pron": "sein se-BO-la, por fa-VOR",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "restaurante-033",
+  "cat": "restaurante",
+  "pt": "A carne ao ponto, por favor.",
+  "es": "La carne a término medio, por favor.",
+  "pron": "a KAR-ni au PON-tu, por fa-VOR",
+  "nota": "Puntos: «malpassada» (poco cocida), «ao ponto» (término medio), «bem passada» (bien cocida).",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "restaurante-034",
+  "cat": "restaurante",
+  "pt": "Qual é o ponto da carne?",
+  "es": "¿En qué término quieres la carne?",
+  "pron": "kuau e u PON-tu da KAR-ni?",
+  "nota": "",
+  "tags": [
+   "oir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "restaurante-035",
+  "cat": "restaurante",
+  "pt": "Posso incluir o serviço?",
+  "es": "¿Puedo incluir el servicio?",
+  "pron": "PO-su in-klu-IR u ser-VI-su?",
+  "nota": "Te preguntan si aceptas la propina sugerida. Para aceptar, di ?Pode, sim?.",
+  "tags": [
+   "oir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "restaurante-036",
+  "cat": "restaurante",
+  "pt": "Pode dividir a conta?",
+  "es": "¿Puedes dividir la cuenta?",
+  "pron": "PO-dyi dyi-vi-DYIR a KON-ta?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "restaurante-037",
+  "cat": "restaurante",
+  "pt": "Como funciona o restaurante por quilo?",
+  "es": "¿Cómo funciona el restaurante por kilo?",
+  "pron": "KO-mu fun-si-O-na u jes-tau-RAN-chi por KI-lu?",
+  "nota": "Te sirves tú mismo, pesan el plato y pagas según el peso.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "restaurante-038",
+  "cat": "restaurante",
+  "pt": "Quanto é o quilo?",
+  "es": "¿Cuánto está el kilo?",
+  "pron": "KUAN-tu e u KI-lu?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "restaurante-039",
+  "cat": "restaurante",
+  "pt": "Quanto é o rodízio por pessoa?",
+  "es": "?Cu?nto cuesta el rod?zio por persona?",
+  "pron": "KUAN-tu e u jo-DYI-ziu por pe-SO-a?",
+  "nota": "«Rodízio»: precio fijo y te sirven todo lo que quieras (carnes, pizza, sushi).",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "restaurante-040",
+  "cat": "restaurante",
+  "pt": "Pode embrulhar pra viagem?",
+  "es": "¿Me lo puedes envolver para llevar?",
+  "pron": "PO-dyi en-bru-LYAR pra vi-A-zhein?",
+  "nota": "Para llevarte lo que sobró.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "restaurante-041",
+  "cat": "restaurante",
+  "pt": "Estava uma delícia!",
+  "es": "¡Estaba delicioso!",
+  "pron": "es-TA-va U-ma de-LI-sia!",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "restaurante-042",
+  "cat": "restaurante",
+  "pt": "Eu não pedi isso.",
+  "es": "Yo no pedí esto.",
+  "pron": "eu naun pe-DYI I-su",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "restaurante-043",
+  "cat": "restaurante",
+  "pt": "Tem cardápio em espanhol?",
+  "es": "¿Tienen la carta en español?",
+  "pron": "tein kar-DA-piu ein es-pa-ÑOU?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 3
+ },
+ {
+  "id": "restaurante-044",
+  "cat": "restaurante",
+  "pt": "Sem gelo, por favor.",
+  "es": "Sin hielo, por favor.",
+  "pron": "sein ZHE-lu, por fa-VOR",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 3
+ },
+ {
+  "id": "restaurante-045",
+  "cat": "restaurante",
+  "pt": "Bem passada, por favor.",
+  "es": "Bien cocida, por favor.",
+  "pron": "bein pa-SA-da, por fa-VOR",
+  "nota": "Hablando de la carne.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 3
+ },
+ {
+  "id": "restaurante-046",
+  "cat": "restaurante",
+  "pt": "Onde eu peso o prato?",
+  "es": "¿Dónde peso el plato?",
+  "pron": "ON-dyi eu PE-zu u PRA-tu?",
+  "nota": "En el restaurante por kilo.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 3
+ },
+ {
+  "id": "restaurante-047",
+  "cat": "restaurante",
+  "pt": "As bebidas estão incluídas?",
+  "es": "¿Las bebidas están incluidas?",
+  "pron": "as be-BI-das es-TAUN in-klu-I-das?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 3
+ },
+ {
+  "id": "restaurante-048",
+  "cat": "restaurante",
+  "pt": "Um misto-quente e uma coxinha, por favor.",
+  "es": "Un sándwich caliente de jamón y queso y una coxinha, por favor.",
+  "pron": "un MIS-tu KEN-chi i U-ma ko-SHI-ña, por fa-VOR",
+  "nota": "Clásicos de «lanchonete». Coxinha: croqueta de pollo.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 3
+ },
+ {
+  "id": "restaurante-049",
+  "cat": "restaurante",
+  "pt": "Uma porção de batata frita pra dividir.",
+  "es": "Una porción de papas fritas para compartir.",
+  "pron": "U-ma por-SAUN dyi ba-TA-ta FRI-ta pra dyi-vi-DYIR",
+  "nota": "En los bares se piden «porções» para picar entre todos.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 3
+ },
+ {
+  "id": "restaurante-050",
+  "cat": "restaurante",
+  "pt": "Tem prato feito?",
+  "es": "?Tienen plato combinado?",
+  "pron": "tein PRA-tu FEI-tu?",
+  "nota": "El ?prato feito? o ?PF? suele llevar arroz, frijoles, carne y ensalada en un solo plato.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 3
+ },
+ {
+  "id": "compras-001",
+  "cat": "compras",
+  "pt": "Quanto custa esse aqui?",
+  "es": "¿Cuánto cuesta este?",
+  "pron": "KUAN-tu KUS-ta E-si a-KI?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "compras-002",
+  "cat": "compras",
+  "pt": "Tá muito caro.",
+  "es": "Está muy caro.",
+  "pron": "ta MUIN-tu KA-ru",
+  "nota": "«Tá» es la forma hablada de «está».",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "compras-003",
+  "cat": "compras",
+  "pt": "Faz um desconto?",
+  "es": "¿Me haces un descuento?",
+  "pron": "fas un dyis-KON-tu?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "compras-004",
+  "cat": "compras",
+  "pt": "Só estou olhando, obrigado.",
+  "es": "Solo estoy mirando, gracias.",
+  "pron": "so es-TOU o-LYAN-du, o-bri-GA-du",
+  "nota": "Si habla una mujer: obrigada.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "compras-005",
+  "cat": "compras",
+  "pt": "Posso experimentar?",
+  "es": "¿Me lo puedo probar?",
+  "pron": "PO-su es-pe-ri-men-TAR?",
+  "nota": "«Experimentar» o «provar» = probarse ropa.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "compras-006",
+  "cat": "compras",
+  "pt": "Vou levar esse.",
+  "es": "Me llevo este.",
+  "pron": "vou le-VAR E-si",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "compras-007",
+  "cat": "compras",
+  "pt": "Vocês aceitam cartão?",
+  "es": "¿Aceptan tarjeta?",
+  "pron": "vo-SES a-SEI-taun kar-TAUN?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "compras-008",
+  "cat": "compras",
+  "pt": "Débito ou crédito?",
+  "es": "¿Débito o crédito?",
+  "pron": "DE-bi-tu ou KRE-dyi-tu?",
+  "nota": "",
+  "tags": [
+   "oir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "compras-009",
+  "cat": "compras",
+  "pt": "No crédito, por favor.",
+  "es": "Con crédito, por favor.",
+  "pron": "nu KRE-dyi-tu, por fa-VOR",
+  "nota": "Con débito: «no débito».",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "compras-010",
+  "cat": "compras",
+  "pt": "Pode ser por aproximação?",
+  "es": "¿Puede ser sin contacto?",
+  "pron": "PO-dyi ser por a-pro-si-ma-SAUN?",
+  "nota": "Pago acercando la tarjeta o el celular.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "compras-011",
+  "cat": "compras",
+  "pt": "Vou pagar em dinheiro.",
+  "es": "Voy a pagar en efectivo.",
+  "pron": "vou pa-GAR ein dyi-ÑEI-ru",
+  "nota": "«Dinheiro» = dinero y también efectivo.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "compras-012",
+  "cat": "compras",
+  "pt": "Não tenho Pix, sou estrangeiro.",
+  "es": "No tengo Pix, soy extranjero.",
+  "pron": "naun TE-ñu piks, sou es-tran-ZHEI-ru",
+  "nota": "Si habla una mujer: estrangeira. Pix es un sistema brasile?o de pagos instant?neos. Si no lo usas, ofrece tarjeta o efectivo.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "compras-013",
+  "cat": "compras",
+  "pt": "CPF na nota?",
+  "es": "¿Quieres tu CPF en la boleta?",
+  "pron": "se-pe-E-fi na NO-ta?",
+  "nota": "Lo preguntan en casi todas las cajas. El CPF es el número fiscal brasileño; responde que no tienes.",
+  "tags": [
+   "oir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "compras-014",
+  "cat": "compras",
+  "pt": "Onde tem um caixa eletrônico?",
+  "es": "¿Dónde hay un cajero automático?",
+  "pron": "ON-dyi tein un KAI-sha e-le-TRO-ni-ku?",
+  "nota": "En los cajeros ?Banco24Horas?, verifica si aceptan la red de tu tarjeta.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "compras-015",
+  "cat": "compras",
+  "pt": "Posso ajudar?",
+  "es": "¿Te puedo ayudar?",
+  "pron": "PO-su a-zhu-DAR?",
+  "nota": "",
+  "tags": [
+   "oir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "compras-016",
+  "cat": "compras",
+  "pt": "Quanto fica tudo?",
+  "es": "¿Cuánto es todo?",
+  "pron": "KUAN-tu FI-ka TU-du?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "compras-017",
+  "cat": "compras",
+  "pt": "Tem um mais barato?",
+  "es": "¿Tienes uno más barato?",
+  "pron": "tein un mais ba-RA-tu?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "compras-018",
+  "cat": "compras",
+  "pt": "Tem desconto à vista?",
+  "es": "¿Hay descuento al contado?",
+  "pron": "tein dyis-KON-tu a VIS-ta?",
+  "nota": "«À vista» = en un solo pago. Pagando en efectivo suelen rebajar.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "compras-019",
+  "cat": "compras",
+  "pt": "Tem no tamanho médio?",
+  "es": "¿Lo tienes en talla mediana?",
+  "pron": "tein nu ta-MA-ñu ME-dyiu?",
+  "nota": "Tallas en portugu?s: P (pequeno), M (m?dio), G (grande), GG (extragrande).",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "compras-020",
+  "cat": "compras",
+  "pt": "Tem um tamanho maior?",
+  "es": "¿Tienes una talla más grande?",
+  "pron": "tein un ta-MA-?u ma-IOR?",
+  "nota": "Más pequeña: «menor».",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "compras-021",
+  "cat": "compras",
+  "pt": "Onde fica o provador?",
+  "es": "¿Dónde está el probador?",
+  "pron": "ON-dyi FI-ka u pro-va-DOR?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "compras-022",
+  "cat": "compras",
+  "pt": "Ficou apertado.",
+  "es": "Me quedó apretado.",
+  "pron": "fi-KOU a-per-TA-du",
+  "nota": "Con una prenda femenina, como ?a camisa?, di ?ficou apertada?. Si te qued? grande, di ?ficou grande?.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "compras-023",
+  "cat": "compras",
+  "pt": "Tem em outra cor?",
+  "es": "¿Lo tienes en otro color?",
+  "pron": "tein ein OU-tra kor?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "compras-024",
+  "cat": "compras",
+  "pt": "Aproxima ou insere?",
+  "es": "¿Acercas o insertas la tarjeta?",
+  "pron": "a-pro-SI-ma ou in-SE-ri?",
+  "nota": "",
+  "tags": [
+   "oir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "compras-025",
+  "cat": "compras",
+  "pt": "À vista ou parcelado?",
+  "es": "¿En un pago o en cuotas?",
+  "pron": "a VIS-ta ou par-se-LA-du?",
+  "nota": "Con tarjeta extranjera responde «à vista».",
+  "tags": [
+   "oir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "compras-026",
+  "cat": "compras",
+  "pt": "À vista, por favor.",
+  "es": "En un solo pago, por favor.",
+  "pron": "a VIS-ta, por fa-VOR",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "compras-027",
+  "cat": "compras",
+  "pt": "A senha, por favor.",
+  "es": "La clave, por favor.",
+  "pron": "a SE-ña, por fa-VOR",
+  "nota": "«Senha» = clave o PIN.",
+  "tags": [
+   "oir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "compras-028",
+  "cat": "compras",
+  "pt": "O cartão não passou.",
+  "es": "La tarjeta no pasó.",
+  "pron": "u kar-TAUN naun pa-SOU",
+  "nota": "",
+  "tags": [
+   "oir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "compras-029",
+  "cat": "compras",
+  "pt": "Pode tentar de novo?",
+  "es": "¿Puedes intentar de nuevo?",
+  "pron": "PO-dyi ten-TAR dyi NO-vu?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "compras-030",
+  "cat": "compras",
+  "pt": "Você tem troco para cem?",
+  "es": "?Tienes vuelto para un billete de cien?",
+  "pron": "vo-SE tein TRO-ku PA-ra sein?",
+  "nota": "«Troco» = vuelto.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "compras-031",
+  "cat": "compras",
+  "pt": "Vai pagar no Pix?",
+  "es": "¿Vas a pagar con Pix?",
+  "pron": "vai pa-GAR nu piks?",
+  "nota": "",
+  "tags": [
+   "oir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "compras-032",
+  "cat": "compras",
+  "pt": "Só aceitamos Pix ou dinheiro.",
+  "es": "Solo aceptamos Pix o efectivo.",
+  "pron": "so a-sei-TA-mus piks ou dyi-ÑEI-ru",
+  "nota": "Común en puestos de playa y ferias: lleva siempre algo de efectivo.",
+  "tags": [
+   "oir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "compras-033",
+  "cat": "compras",
+  "pt": "Precisa de sacola?",
+  "es": "¿Necesitas bolsa?",
+  "pron": "pre-SI-za dyi sa-KO-la?",
+  "nota": "En muchos supermercados la bolsa se cobra.",
+  "tags": [
+   "oir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "compras-034",
+  "cat": "compras",
+  "pt": "Não tenho CPF.",
+  "es": "No tengo CPF.",
+  "pron": "naun TE-ñu se-pe-E-fi",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "compras-035",
+  "cat": "compras",
+  "pt": "Pode me dar a nota fiscal?",
+  "es": "¿Me puedes dar la boleta?",
+  "pron": "PO-dyi mi dar a NO-ta fis-KAU?",
+  "nota": "«Nota fiscal» = boleta o comprobante de compra.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "compras-036",
+  "cat": "compras",
+  "pt": "Onde posso trocar dinheiro?",
+  "es": "¿Dónde puedo cambiar dinero?",
+  "pron": "ON-dyi PO-su tro-KAR dyi-ÑEI-ru?",
+  "nota": "Casa de cambio: «casa de câmbio».",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "compras-037",
+  "cat": "compras",
+  "pt": "Tem um supermercado aqui perto?",
+  "es": "¿Hay un supermercado cerca de aquí?",
+  "pron": "tein un su-per-mer-KA-du a-KI PER-tu?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "compras-038",
+  "cat": "compras",
+  "pt": "Onde fica o caixa?",
+  "es": "¿Dónde está la caja?",
+  "pron": "ON-dyi FI-ka u KAI-sha?",
+  "nota": "«O caixa» es la caja donde pagas.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "compras-039",
+  "cat": "compras",
+  "pt": "Meu cartão é internacional.",
+  "es": "Mi tarjeta es internacional.",
+  "pron": "meu kar-TAUN e in-ter-na-sio-NAU",
+  "nota": "Útil si la máquina no la reconoce a la primera.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 3
+ },
+ {
+  "id": "compras-040",
+  "cat": "compras",
+  "pt": "Pode me dar uma sacola?",
+  "es": "¿Me puedes dar una bolsa?",
+  "pron": "PO-dyi mi dar U-ma sa-KO-la?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 3
+ },
+ {
+  "id": "playa-001",
+  "cat": "playa",
+  "pt": "Quero alugar uma cadeira e um guarda-sol.",
+  "es": "Quiero alquilar una silla y una sombrilla.",
+  "pron": "KE-ru a-lu-GAR U-ma ka-DEI-ra i un guar-da-SOU",
+  "nota": "Se alquilan en las «barracas» (puestos) de la playa.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "playa-002",
+  "cat": "playa",
+  "pt": "Uma água de coco, por favor.",
+  "es": "Un agua de coco, por favor.",
+  "pron": "U-ma A-gua dyi KO-ku, por fa-VOR",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "playa-003",
+  "cat": "playa",
+  "pt": "Hoje não, obrigado.",
+  "es": "Hoy no, gracias.",
+  "pron": "O-zhi naun, o-bri-GA-du",
+  "nota": "Forma amable de rechazar a un vendedor ambulante. Si habla una mujer: obrigada.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "playa-004",
+  "cat": "playa",
+  "pt": "Você pode olhar as minhas coisas?",
+  "es": "¿Puedes cuidar mis cosas?",
+  "pron": "vo-SE PO-dyi o-LYAR as MI-ñas KOI-zas?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "playa-005",
+  "cat": "playa",
+  "pt": "O mar está perigoso hoje?",
+  "es": "¿El mar está peligroso hoy?",
+  "pron": "u mar es-TA pe-ri-GO-zu O-zhi?",
+  "nota": "Bandera roja («bandeira vermelha») = no entrar al agua.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "playa-006",
+  "cat": "playa",
+  "pt": "Você pode tirar uma foto da gente?",
+  "es": "¿Nos puedes tomar una foto?",
+  "pron": "vo-SE PO-dyi chi-RAR U-ma FO-tu da ZHEN-chi?",
+  "nota": "Si estás solo: «uma foto minha».",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "playa-007",
+  "cat": "playa",
+  "pt": "Quanto custa o passeio de barco?",
+  "es": "¿Cuánto cuesta el paseo en barco?",
+  "pron": "KUAN-tu KUS-ta u pa-SEI-u dyi BAR-ku?",
+  "nota": "«Passeio» = paseo, tour.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "playa-008",
+  "cat": "playa",
+  "pt": "Até que horas fica aberto?",
+  "es": "¿Hasta qué hora está abierto?",
+  "pron": "a-TE ki O-ras FI-ka a-BER-tu?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "playa-009",
+  "cat": "playa",
+  "pt": "Quanto é o guarda-sol com duas cadeiras?",
+  "es": "¿Cuánto cuesta la sombrilla con dos sillas?",
+  "pron": "KUAN-tu e u guar-da-SOU kon DU-as ka-DEI-ras?",
+  "nota": "Pregunta el precio antes de sentarte.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "playa-010",
+  "cat": "playa",
+  "pt": "É seguro deixar as coisas aqui?",
+  "es": "¿Es seguro dejar las cosas aquí?",
+  "pron": "e se-GU-ru dei-SHAR as KOI-zas a-KI?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "playa-011",
+  "cat": "playa",
+  "pt": "Dá pra nadar aqui?",
+  "es": "¿Se puede nadar aquí?",
+  "pron": "da pra na-DAR a-KI?",
+  "nota": "«Dá pra...?» = ¿se puede...?",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "playa-012",
+  "cat": "playa",
+  "pt": "Tem correnteza?",
+  "es": "¿Hay corriente?",
+  "pron": "tein ko-jen-TE-za?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "playa-013",
+  "cat": "playa",
+  "pt": "Cuidado, o mar está puxando!",
+  "es": "¡Cuidado, el mar está jalando!",
+  "pron": "kui-DA-du, u mar es-TA pu-SHAN-du!",
+  "nota": "Aviso de corriente de resaca.",
+  "tags": [
+   "oir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "playa-014",
+  "cat": "playa",
+  "pt": "Tem banheiro por aqui?",
+  "es": "¿Hay un baño por aquí?",
+  "pron": "tein ba-ÑEI-ru por a-KI?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "playa-015",
+  "cat": "playa",
+  "pt": "O que está incluído no passeio?",
+  "es": "¿Qué está incluido en el tour?",
+  "pron": "u ki es-TA in-klu-I-du nu pa-SEI-u?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "playa-016",
+  "cat": "playa",
+  "pt": "Que horas sai o passeio?",
+  "es": "¿A qué hora sale el tour?",
+  "pron": "ki O-ras sai u pa-SEI-u?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "playa-017",
+  "cat": "playa",
+  "pt": "Quanto tempo dura?",
+  "es": "¿Cuánto tiempo dura?",
+  "pron": "KUAN-tu TEN-pu DU-ra?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "playa-018",
+  "cat": "playa",
+  "pt": "Dois ingressos, por favor.",
+  "es": "Dos entradas, por favor.",
+  "pron": "dois in-GRE-sus, por fa-VOR",
+  "nota": "«Ingresso» = entrada, boleto.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "playa-019",
+  "cat": "playa",
+  "pt": "Onde eu compro o ingresso?",
+  "es": "¿Dónde compro la entrada?",
+  "pron": "ON-dyi eu KON-pru u in-GRE-su?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "playa-020",
+  "cat": "playa",
+  "pt": "Precisa reservar antes?",
+  "es": "¿Hay que reservar antes?",
+  "pron": "pre-SI-za je-zer-VAR AN-chis?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "playa-021",
+  "cat": "playa",
+  "pt": "Qual é a praia mais bonita daqui?",
+  "es": "¿Cuál es la playa más bonita de aquí?",
+  "pron": "kuau e a PRAI-a mais bo-NI-ta da-KI?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "playa-022",
+  "cat": "playa",
+  "pt": "Olha a água, a cerveja, o refrigerante!",
+  "es": "¡Agua, cerveza, gaseosa!",
+  "pron": "O-lya a A-gua, a ser-VE-zha, u je-fri-zhe-RAN-chi!",
+  "nota": "Pregón típico de los vendedores ambulantes. «Refrigerante» = gaseosa.",
+  "tags": [
+   "oir"
+  ],
+  "pri": 3
+ },
+ {
+  "id": "playa-023",
+  "cat": "playa",
+  "pt": "Vou dar um mergulho.",
+  "es": "Voy a darme un chapuzón.",
+  "pron": "vou dar un mer-GU-lyu",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 3
+ },
+ {
+  "id": "playa-024",
+  "cat": "playa",
+  "pt": "Quanto é o queijo coalho?",
+  "es": "?Cu?nto cuesta el queso coalho?",
+  "pron": "KUAN-tu e u KEI-zhu ko-A-lyu?",
+  "nota": "El ?queijo coalho? es un tipo de queso que en la playa suelen asar en un palito.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 3
+ },
+ {
+  "id": "playa-025",
+  "cat": "playa",
+  "pt": "Tem guia em espanhol?",
+  "es": "¿Hay guía en español?",
+  "pron": "tein GUI-a ein es-pa-ÑOU?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 3
+ },
+ {
+  "id": "salud-001",
+  "cat": "salud",
+  "pt": "Tem uma farmácia aqui perto?",
+  "es": "¿Hay una farmacia cerca de aquí?",
+  "pron": "tein U-ma far-MA-sia a-KI PER-tu?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "salud-002",
+  "cat": "salud",
+  "pt": "Não estou me sentindo bem.",
+  "es": "No me siento bien.",
+  "pron": "naun es-TOU mi sen-CHIN-du bein",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "salud-003",
+  "cat": "salud",
+  "pt": "Estou com dor de cabeça.",
+  "es": "Tengo dolor de cabeza.",
+  "pron": "es-TOU kon dor dyi ka-BE-sa",
+  "nota": "Los síntomas se dicen con «estou com...» (literalmente «estoy con»).",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "salud-004",
+  "cat": "salud",
+  "pt": "Estou com febre.",
+  "es": "Tengo fiebre.",
+  "pron": "es-TOU kon FE-bri",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "salud-005",
+  "cat": "salud",
+  "pt": "Dói aqui.",
+  "es": "Me duele aquí.",
+  "pron": "doi a-KI",
+  "nota": "Dilo señalando el lugar.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "salud-006",
+  "cat": "salud",
+  "pt": "Você tem alguma coisa para dor?",
+  "es": "¿Tienes algo para el dolor?",
+  "pron": "vo-SE tein au-GU-ma KOI-za PA-ra dor?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "salud-007",
+  "cat": "salud",
+  "pt": "Um protetor solar fator cinquenta.",
+  "es": "Un protector solar factor cincuenta.",
+  "pron": "un pro-te-TOR so-LAR fa-TOR sin-KUEN-ta",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "salud-008",
+  "cat": "salud",
+  "pt": "Preciso de um médico.",
+  "es": "Necesito un médico.",
+  "pron": "pre-SI-zu dyi un ME-dyi-ku",
+  "nota": "Para decir que necesitas algo, usa ?precisar de? seguido del sustantivo.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "salud-009",
+  "cat": "salud",
+  "pt": "É uma emergência!",
+  "es": "¡Es una emergencia!",
+  "pron": "e U-ma e-mer-ZHEN-sia!",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "salud-010",
+  "cat": "salud",
+  "pt": "Chama uma ambulância, por favor!",
+  "es": "¡Llama una ambulancia, por favor!",
+  "pron": "SHA-ma U-ma an-bu-LAN-sia, por fa-VOR!",
+  "nota": "Teléfonos: ambulancia (SAMU) 192, policía 190, bomberos 193.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "salud-011",
+  "cat": "salud",
+  "pt": "O que você está sentindo?",
+  "es": "¿Qué sientes?",
+  "pron": "u ki vo-SE es-TA sen-CHIN-du?",
+  "nota": "",
+  "tags": [
+   "oir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "salud-012",
+  "cat": "salud",
+  "pt": "Tem repelente de mosquito?",
+  "es": "¿Tienen repelente de mosquitos?",
+  "pron": "tein je-pe-LEN-chi dyi mos-KI-tu?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "salud-013",
+  "cat": "salud",
+  "pt": "Sou alérgico a penicilina.",
+  "es": "Soy alérgico a la penicilina.",
+  "pron": "sou a-LER-zhi-ku a pe-ni-si-LI-na",
+  "nota": "Si habla una mujer: alérgica.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "salud-014",
+  "cat": "salud",
+  "pt": "Onde fica o hospital mais próximo?",
+  "es": "¿Dónde queda el hospital más cercano?",
+  "pron": "ON-dyi FI-ka u os-pi-TAU mais PRO-si-mu?",
+  "nota": "Una «UPA» es un centro público de urgencias, gratuito también para turistas.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "salud-015",
+  "cat": "salud",
+  "pt": "Estou com dor de estômago.",
+  "es": "Tengo dolor de estómago.",
+  "pron": "es-TOU kon dor dyi es-TO-ma-gu",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "salud-016",
+  "cat": "salud",
+  "pt": "Estou com diarreia.",
+  "es": "Tengo diarrea.",
+  "pron": "es-TOU kon dyi-a-JEI-a",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "salud-017",
+  "cat": "salud",
+  "pt": "Estou enjoado.",
+  "es": "Tengo náuseas.",
+  "pron": "es-TOU en-zho-A-du",
+  "nota": "Si habla una mujer: enjoada.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "salud-018",
+  "cat": "salud",
+  "pt": "Está doendo muito.",
+  "es": "Me está doliendo mucho.",
+  "pron": "es-TA do-EN-du MUIN-tu",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "salud-019",
+  "cat": "salud",
+  "pt": "Preciso de um remédio para gripe.",
+  "es": "Necesito un remedio para la gripe.",
+  "pron": "pre-SI-zu dyi un je-ME-dyiu PA-ra GRI-pi",
+  "nota": "«Remédio» = medicamento.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "salud-020",
+  "cat": "salud",
+  "pt": "Precisa de receita?",
+  "es": "¿Se necesita receta?",
+  "pron": "pre-SI-za dyi je-SEI-ta?",
+  "nota": "«Receita» = receta médica (y también receta de cocina).",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "salud-021",
+  "cat": "salud",
+  "pt": "Um comprimido de oito em oito horas.",
+  "es": "Una pastilla cada ocho horas.",
+  "pron": "un kon-pri-MI-du dyi OI-tu ein OI-tu O-ras",
+  "nota": "«Comprimido» = pastilla. «De oito em oito horas» = cada ocho horas.",
+  "tags": [
+   "oir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "salud-022",
+  "cat": "salud",
+  "pt": "Me queimei muito no sol.",
+  "es": "Me quemé mucho con el sol.",
+  "pron": "mi kei-MEI MUIN-tu nu sou",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "salud-023",
+  "cat": "salud",
+  "pt": "Eu tenho seguro de viagem.",
+  "es": "Tengo seguro de viaje.",
+  "pron": "eu TE-ñu se-GU-ru dyi vi-A-zhein",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "salud-024",
+  "cat": "salud",
+  "pt": "Você tem alguma alergia?",
+  "es": "¿Tienes alguna alergia?",
+  "pron": "vo-SE tein au-GU-ma a-ler-ZHI-a?",
+  "nota": "",
+  "tags": [
+   "oir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "salud-025",
+  "cat": "salud",
+  "pt": "Estou com dor de garganta.",
+  "es": "Tengo dolor de garganta.",
+  "pron": "es-TOU kon dor dyi gar-GAN-ta",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 3
+ },
+ {
+  "id": "salud-026",
+  "cat": "salud",
+  "pt": "Acho que foi algo que eu comi.",
+  "es": "Creo que fue algo que comí.",
+  "pron": "A-shu ki foi AU-gu ki eu ko-MI",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 3
+ },
+ {
+  "id": "salud-027",
+  "cat": "salud",
+  "pt": "Preciso de um curativo.",
+  "es": "Necesito un ap?sito.",
+  "pron": "pre-SI-zu dyi un ku-ra-CHI-vu",
+  "nota": "?Curativo? puede ser una curita o un vendaje para cubrir una herida.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 3
+ },
+ {
+  "id": "salud-028",
+  "cat": "salud",
+  "pt": "Torci o tornozelo.",
+  "es": "Me torcí el tobillo.",
+  "pron": "tor-SI u tor-no-ZE-lu",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 3
+ },
+ {
+  "id": "salud-029",
+  "cat": "salud",
+  "pt": "Vocês aceitam o meu seguro?",
+  "es": "¿Aceptan mi seguro?",
+  "pron": "vo-SES a-SEI-taun u meu se-GU-ru?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 3
+ },
+ {
+  "id": "salud-030",
+  "cat": "salud",
+  "pt": "Quanto custa a consulta?",
+  "es": "¿Cuánto cuesta la consulta?",
+  "pron": "KUAN-tu KUS-ta a kon-SUU-ta?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 3
+ },
+ {
+  "id": "problemas-001",
+  "cat": "problemas",
+  "pt": "Preciso de ajuda, por favor.",
+  "es": "Necesito ayuda, por favor.",
+  "pron": "pre-SI-zu dyi a-ZHU-da, por fa-VOR",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "problemas-002",
+  "cat": "problemas",
+  "pt": "Socorro!",
+  "es": "¡Auxilio!",
+  "pron": "so-KO-ju!",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "problemas-003",
+  "cat": "problemas",
+  "pt": "Perdi meu celular.",
+  "es": "Perdí mi celular.",
+  "pron": "per-DYI meu se-lu-LAR",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "problemas-004",
+  "cat": "problemas",
+  "pt": "Perdi meu passaporte.",
+  "es": "Perdí mi pasaporte.",
+  "pron": "per-DYI meu pa-sa-POR-chi",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "problemas-005",
+  "cat": "problemas",
+  "pt": "Perdi minha carteira.",
+  "es": "Perdí mi billetera.",
+  "pron": "per-DYI MI-ña kar-TEI-ra",
+  "nota": "«Carteira» = billetera.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "problemas-006",
+  "cat": "problemas",
+  "pt": "Roubaram meu celular.",
+  "es": "Me robaron el celular.",
+  "pron": "jou-BA-raun meu se-lu-LAR",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "problemas-007",
+  "cat": "problemas",
+  "pt": "Quero fazer um boletim de ocorrência.",
+  "es": "Quiero poner una denuncia.",
+  "pron": "KE-ru fa-ZER un bo-le-CHIN dyi o-ko-JEN-sia",
+  "nota": "El ?boletim de ocorr?ncia? o ?B.O.? es el registro de la denuncia policial. El seguro o el consulado pueden ped?rtelo.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "problemas-008",
+  "cat": "problemas",
+  "pt": "Acho que tem um erro na conta.",
+  "es": "Creo que hay un error en la cuenta.",
+  "pron": "A-shu ki tein un E-ju na KON-ta",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "problemas-009",
+  "cat": "problemas",
+  "pt": "Não está funcionando.",
+  "es": "No está funcionando.",
+  "pron": "naun es-TA fun-sio-NAN-du",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "problemas-010",
+  "cat": "problemas",
+  "pt": "Fui roubado.",
+  "es": "Me robaron.",
+  "pron": "fui jou-BA-du",
+  "nota": "Si habla una mujer: roubada.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "problemas-011",
+  "cat": "problemas",
+  "pt": "Onde fica a delegacia?",
+  "es": "¿Dónde queda la comisaría?",
+  "pron": "ON-dyi FI-ka a de-le-ga-SI-a?",
+  "nota": "«Delegacia» = comisaría.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "problemas-012",
+  "cat": "problemas",
+  "pt": "Chama a polícia!",
+  "es": "¡Llama a la policía!",
+  "pron": "SHA-ma a po-LI-sia!",
+  "nota": "El número de la policía es el 190.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "problemas-013",
+  "cat": "problemas",
+  "pt": "Preciso falar com o consulado do Peru.",
+  "es": "Necesito hablar con el consulado de Perú.",
+  "pron": "pre-SI-zu fa-LAR kon u kon-su-LA-du du pe-RU",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "problemas-014",
+  "cat": "problemas",
+  "pt": "Preciso bloquear meu cartão.",
+  "es": "Necesito bloquear mi tarjeta.",
+  "pron": "pre-SI-zu blo-ke-AR meu kar-TAUN",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "problemas-015",
+  "cat": "problemas",
+  "pt": "Vocês me cobraram duas vezes.",
+  "es": "Me cobraron dos veces.",
+  "pron": "vo-SES mi ko-BRA-raun DU-as VE-zis",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "problemas-016",
+  "cat": "problemas",
+  "pt": "Quero fazer uma reclamação.",
+  "es": "Quiero hacer un reclamo.",
+  "pron": "KE-ru fa-ZER U-ma je-kla-ma-SAUN",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "problemas-017",
+  "cat": "problemas",
+  "pt": "Quero falar com o gerente.",
+  "es": "Quiero hablar con el gerente.",
+  "pron": "KE-ru fa-LAR kon u zhe-REN-chi",
+  "nota": "Si la gerente es mujer, di ?Quero falar com a gerente?.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "problemas-018",
+  "cat": "problemas",
+  "pt": "Estou sem internet.",
+  "es": "Estoy sin internet.",
+  "pron": "es-TOU sein in-ter-NE-chi",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "problemas-019",
+  "cat": "problemas",
+  "pt": "Tem alguém que fale espanhol?",
+  "es": "¿Hay alguien que hable español?",
+  "pron": "tein au-GUEIN ki FA-li es-pa-ÑOU?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "problemas-020",
+  "cat": "problemas",
+  "pt": "O que aconteceu?",
+  "es": "¿Qué pasó?",
+  "pron": "u ki a-kon-te-SEU?",
+  "nota": "",
+  "tags": [
+   "oir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "problemas-021",
+  "cat": "problemas",
+  "pt": "Seu documento, por favor.",
+  "es": "Tu documento, por favor.",
+  "pron": "seu do-ku-MEN-tu, por fa-VOR",
+  "nota": "Te piden el pasaporte o una identificación.",
+  "tags": [
+   "oir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "problemas-022",
+  "cat": "problemas",
+  "pt": "Fui assaltado.",
+  "es": "Me asaltaron.",
+  "pron": "fui a-sau-TA-du",
+  "nota": "Si habla una mujer: assaltada. «Assalto» es robo con amenaza; un hurto sin que lo notes es «furto».",
+  "tags": [
+   "decir"
+  ],
+  "pri": 3
+ },
+ {
+  "id": "problemas-023",
+  "cat": "problemas",
+  "pt": "Fiquei sem bateria.",
+  "es": "Me quedé sin batería.",
+  "pron": "fi-KEI sein ba-te-RI-a",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 3
+ },
+ {
+  "id": "problemas-024",
+  "cat": "problemas",
+  "pt": "Esqueci minha mochila no táxi.",
+  "es": "Olvidé mi mochila en el taxi.",
+  "pron": "es-ke-SI MI-ña mo-SHI-la nu TAK-si",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 3
+ },
+ {
+  "id": "problemas-025",
+  "cat": "problemas",
+  "pt": "Calma, vamos resolver.",
+  "es": "Calma, lo vamos a resolver.",
+  "pron": "KAU-ma, VA-mus je-zou-VER",
+  "nota": "",
+  "tags": [
+   "oir"
+  ],
+  "pri": 3
+ },
+ {
+  "id": "numeros-001",
+  "cat": "numeros",
+  "pt": "Zero, um, dois, três, quatro, cinco.",
+  "es": "Cero, uno, dos, tres, cuatro, cinco.",
+  "pron": "ZE-ru, un, dois, tres, KUA-tru, SIN-ku",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "numeros-002",
+  "cat": "numeros",
+  "pt": "Seis, sete, oito, nove, dez.",
+  "es": "Seis, siete, ocho, nueve, diez.",
+  "pron": "seis, SE-chi, OI-tu, NO-vi, des",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "numeros-003",
+  "cat": "numeros",
+  "pt": "Onze, doze, treze, catorze, quinze.",
+  "es": "Once, doce, trece, catorce, quince.",
+  "pron": "ON-zi, DO-zi, TRE-zi, ka-TOR-zi, KIN-zi",
+  "nota": "Catorce también se escribe «quatorze».",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "numeros-004",
+  "cat": "numeros",
+  "pt": "Dezesseis, dezessete, dezoito, dezenove, vinte.",
+  "es": "Dieciséis, diecisiete, dieciocho, diecinueve, veinte.",
+  "pron": "de-ze-SEIS, de-ze-SE-chi, de-ZOI-tu, de-ze-NO-vi, VIN-chi",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "numeros-005",
+  "cat": "numeros",
+  "pt": "Trinta, quarenta, cinquenta.",
+  "es": "Treinta, cuarenta, cincuenta.",
+  "pron": "TRIN-ta, kua-REN-ta, sin-KUEN-ta",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "numeros-006",
+  "cat": "numeros",
+  "pt": "Sessenta, setenta, oitenta, noventa.",
+  "es": "Sesenta, setenta, ochenta, noventa.",
+  "pron": "se-SEN-ta, se-TEN-ta, oi-TEN-ta, no-VEN-ta",
+  "nota": "Ojo: «sessenta» (60) y «setenta» (70) suenan muy parecido.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "numeros-007",
+  "cat": "numeros",
+  "pt": "Cem, duzentos, quinhentos, mil.",
+  "es": "Cien, doscientos, quinientos, mil.",
+  "pron": "sein, du-ZEN-tus, ki-ÑEN-tus, miu",
+  "nota": "100 exacto es «cem»; de 101 a 199 se usa «cento e...».",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "numeros-008",
+  "cat": "numeros",
+  "pt": "Uma cerveja e duas águas.",
+  "es": "Una cerveza y dos aguas.",
+  "pron": "U-ma ser-VE-zha i DU-as A-guas",
+  "nota": "El 1 y el 2 tienen femenino: um, uma; dois, duas.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "numeros-009",
+  "cat": "numeros",
+  "pt": "São vinte e cinco e noventa.",
+  "es": "Son veinticinco con noventa.",
+  "pron": "saun VIN-chi i SIN-ku i no-VEN-ta",
+  "nota": "Así se dicen los precios: reales, «e», centavos.",
+  "tags": [
+   "oir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "numeros-010",
+  "cat": "numeros",
+  "pt": "Que horas são?",
+  "es": "¿Qué hora es?",
+  "pron": "ki O-ras saun?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "numeros-011",
+  "cat": "numeros",
+  "pt": "Hoje, amanhã e ontem.",
+  "es": "Hoy, mañana y ayer.",
+  "pron": "O-zhi, a-ma-ÑAN i ON-tein",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "numeros-012",
+  "cat": "numeros",
+  "pt": "Segunda-feira, terça-feira, quarta-feira.",
+  "es": "Lunes, martes, miércoles.",
+  "pron": "se-GUN-da FEI-ra, TER-sa FEI-ra, KUAR-ta FEI-ra",
+  "nota": "Ojo: «segunda» es lunes, no martes. Al hablar se suele omitir «feira».",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "numeros-013",
+  "cat": "numeros",
+  "pt": "Quinta-feira, sexta-feira, sábado e domingo.",
+  "es": "Jueves, viernes, sábado y domingo.",
+  "pron": "KIN-ta FEI-ra, SES-ta FEI-ra, SA-ba-du i do-MIN-gu",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 1
+ },
+ {
+  "id": "numeros-014",
+  "cat": "numeros",
+  "pt": "Às sete da noite.",
+  "es": "A las siete de la noche.",
+  "pron": "as SE-chi da NOI-chi",
+  "nota": "En horarios oficiales se usa el formato de 24 horas: «às dezenove horas».",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "numeros-015",
+  "cat": "numeros",
+  "pt": "A que horas a gente se encontra?",
+  "es": "¿A qué hora nos encontramos?",
+  "pron": "a ki O-ras a ZHEN-chi si en-KON-tra?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "numeros-016",
+  "cat": "numeros",
+  "pt": "Vinte e um, vinte e dois, vinte e três.",
+  "es": "Veintiuno, veintidós, veintitrés.",
+  "pron": "VIN-chi i un, VIN-chi i dois, VIN-chi i tres",
+  "nota": "Decenas y unidades se unen siempre con «e».",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "numeros-017",
+  "cat": "numeros",
+  "pt": "Um real, dois reais.",
+  "es": "Un real, dos reales.",
+  "pron": "un je-AU, dois je-AIS",
+  "nota": "El plural de «real» es «reais».",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "numeros-018",
+  "cat": "numeros",
+  "pt": "Cento e cinquenta reais.",
+  "es": "Ciento cincuenta reales.",
+  "pron": "SEN-tu i sin-KUEN-ta je-AIS",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "numeros-019",
+  "cat": "numeros",
+  "pt": "O número é nove, meia, quatro, meia, dois.",
+  "es": "El número es nueve, seis, cuatro, seis, dos.",
+  "pron": "u NU-me-ru e NO-vi, MEI-a, KUA-tru, MEI-a, dois",
+  "nota": "Al dictar teléfonos o códigos, el 6 se dice «meia» (de «meia dúzia», media docena) para no confundirlo con «três».",
+  "tags": [
+   "oir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "numeros-020",
+  "cat": "numeros",
+  "pt": "São duas horas.",
+  "es": "Son las dos.",
+  "pron": "saun DU-as O-ras",
+  "nota": "«Hora» es femenino: uma hora, duas horas.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "numeros-021",
+  "cat": "numeros",
+  "pt": "É uma e meia.",
+  "es": "Es la una y media.",
+  "pron": "e U-ma i MEI-a",
+  "nota": "Aquí «meia» es media, no seis.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "numeros-022",
+  "cat": "numeros",
+  "pt": "São três e quinze.",
+  "es": "Son las tres y cuarto.",
+  "pron": "saun tres i KIN-zi",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "numeros-023",
+  "cat": "numeros",
+  "pt": "Meio-dia e meia-noite.",
+  "es": "Mediodía y medianoche.",
+  "pron": "MEI-u DYI-a i MEI-a NOI-chi",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "numeros-024",
+  "cat": "numeros",
+  "pt": "Que horas abre?",
+  "es": "¿A qué hora abre?",
+  "pron": "ki O-ras A-bri?",
+  "nota": "¿A qué hora cierra?: «Que horas fecha?».",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "numeros-025",
+  "cat": "numeros",
+  "pt": "Pode ser às oito?",
+  "es": "¿Puede ser a las ocho?",
+  "pron": "PO-dyi ser as OI-tu?",
+  "nota": "Para proponer una hora de encuentro.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "numeros-026",
+  "cat": "numeros",
+  "pt": "Vou chegar uns dez minutos atrasado.",
+  "es": "Voy a llegar unos diez minutos tarde.",
+  "pron": "vou she-GAR uns des mi-NU-tus a-tra-ZA-du",
+  "nota": "Si habla una mujer: atrasada.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "numeros-027",
+  "cat": "numeros",
+  "pt": "De manhã, de tarde, de noite.",
+  "es": "Por la mañana, por la tarde, por la noche.",
+  "pron": "dyi ma-ÑAN, dyi TAR-dyi, dyi NOI-chi",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "numeros-028",
+  "cat": "numeros",
+  "pt": "Daqui a meia hora.",
+  "es": "Dentro de media hora.",
+  "pron": "da-KI a MEI-a O-ra",
+  "nota": "«Daqui a...» = dentro de...",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "numeros-029",
+  "cat": "numeros",
+  "pt": "Depois de amanhã.",
+  "es": "Pasado mañana.",
+  "pron": "de-POIS dyi a-ma-ÑAN",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "numeros-030",
+  "cat": "numeros",
+  "pt": "Semana que vem.",
+  "es": "La próxima semana.",
+  "pron": "se-MA-na ki vein",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "numeros-031",
+  "cat": "numeros",
+  "pt": "Que dia é hoje?",
+  "es": "¿Qué día es hoy?",
+  "pron": "ki DYI-a e O-zhi?",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "numeros-032",
+  "cat": "numeros",
+  "pt": "Hoje é dia vinte e oito de dezembro.",
+  "es": "Hoy es veintiocho de diciembre.",
+  "pron": "O-zhi e DYI-a VIN-chi i OI-tu dyi de-ZEN-bru",
+  "nota": "Es habitual decir ?dia? antes del n?mero de la fecha.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 2
+ },
+ {
+  "id": "numeros-033",
+  "cat": "numeros",
+  "pt": "São dez para as oito.",
+  "es": "Son diez para las ocho.",
+  "pron": "saun des PA-ra as OI-tu",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 3
+ },
+ {
+  "id": "numeros-034",
+  "cat": "numeros",
+  "pt": "Primeiro de janeiro.",
+  "es": "Primero de enero.",
+  "pron": "pri-MEI-ru dyi zha-NEI-ru",
+  "nota": "Solo el día 1 se dice con ordinal; los demás, con el número normal.",
+  "tags": [
+   "decir"
+  ],
+  "pri": 3
+ },
+ {
+  "id": "numeros-035",
+  "cat": "numeros",
+  "pt": "Dois mil e vinte e sete.",
+  "es": "Dos mil veintisiete.",
+  "pron": "dois miu i VIN-chi i SE-chi",
+  "nota": "",
+  "tags": [
+   "decir"
+  ],
+  "pri": 3
+ }
+]

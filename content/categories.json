@@ -1,0 +1,20 @@
+[
+  {"key": "basico", "titulo": "Básicos de supervivencia", "desc": "Lo mínimo para no quedarte callado"},
+  {"key": "oir", "titulo": "Lo que te van a decir", "desc": "Preguntas y respuestas que vas a escuchar"},
+  {"key": "aeropuerto", "titulo": "Aeropuerto y migración", "desc": "Llegada, equipaje y control"},
+  {"key": "transporte", "titulo": "Transporte", "desc": "Uber, 99, metro, ônibus y taxi"},
+  {"key": "hotel", "titulo": "Hotel y Airbnb", "desc": "Check-in, problemas y pedidos"},
+  {"key": "direcciones", "titulo": "Direcciones y ubicación", "desc": "Preguntar y entender cómo llegar"},
+  {"key": "restaurante", "titulo": "Restaurante, bar y lanchonete", "desc": "Pedir, pagar y entender la carta"},
+  {"key": "compras", "titulo": "Compras y dinero", "desc": "Precios, tarjeta, efectivo y Pix"},
+  {"key": "numeros", "titulo": "Números, horas y fechas", "desc": "Contar, la hora y quedar"},
+  {"key": "conocer", "titulo": "Conocer gente", "desc": "Presentarte y mantener la conversación"},
+  {"key": "amigos", "titulo": "Amigos y familia", "desc": "Trato cercano, visitas y planes"},
+  {"key": "pareja", "titulo": "Pareja y coqueteo", "desc": "Cariño, halagos y citas"},
+  {"key": "noche", "titulo": "Salir de noche", "desc": "Bares, fiestas y boteco"},
+  {"key": "jerga", "titulo": "Jerga y WhatsApp", "desc": "Gírias y abreviaturas del chat"},
+  {"key": "opiniones", "titulo": "Opiniones y sentimientos", "desc": "Decir qué piensas y cómo te sientes"},
+  {"key": "playa", "titulo": "Playa y paseos", "desc": "Playa, tours y entradas"},
+  {"key": "salud", "titulo": "Farmacia, salud y emergencias", "desc": "Síntomas, farmacia y pedir ayuda"},
+  {"key": "problemas", "titulo": "Problemas e imprevistos", "desc": "Pérdidas, robos y reclamos"}
+]
