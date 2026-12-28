@@ -316,9 +316,16 @@
       });
       document.addEventListener("visibilitychange", syncWake);
       App.on("settings", function (k) {
-        if (k === "mode" || k === "pause" || k === "rate") {
+        if (k === "mode" || k === "pause" || k === "rate" || k === "reps") {
           trackCache = {};
-          if (st.playing && k === "mode") Player.jump(st.idx);
+          if (st.playing) { if (k === "mode") Player.jump(st.idx); }
+          else if (alive || curTrack) {
+            /* en pausa: la pista a medias era del ajuste anterior; al reanudar se arma de nuevo */
+            gen++; alive = false; curTrack = null;
+            st.rep = 0; st.cue = ""; st.line = -1;
+            if (A.owner === "player") A.stop();
+            emit();
+          }
         } else if (k === "onlyPri1" || k === "shuffle") {
           if (st.source) Player.load(st.source, true);
         } else if (k === "wake") syncWake();

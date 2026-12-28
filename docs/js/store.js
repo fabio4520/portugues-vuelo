@@ -38,6 +38,83 @@
     sessionSize: 15, exercise: "mixto", oidoSrc: ""
   };
 
+  /* ---------- validación de un progreso importado ---------- */
+  var MAX_IMPORT = 2 * 1024 * 1024;
+  var KEY_RE = /^[A-Za-z0-9_.:\-]{1,80}$/;
+  function goodKey(k) { return KEY_RE.test(k) && k !== "__proto__" && k !== "constructor" && k !== "prototype"; }
+  function num(v, min, max) { return typeof v === "number" && isFinite(v) && v >= min && v <= max; }
+  function plain(v) { return !!v && typeof v === "object" && !Array.isArray(v); }
+  function oneOf(list) { return function (v) { return list.indexOf(v) >= 0; }; }
+  function bool(v) { return typeof v === "boolean"; }
+  var SETTING_OK = {
+    theme: oneOf(["dark", "light"]),
+    rate: function (v) { return num(v, 0.5, 1.5); },
+    pause: function (v) { return v === "auto" || ((typeof v === "string" || typeof v === "number") && num(Number(v), 0.5, 10)); },
+    reps: function (v) { return num(v, 1, 5); },
+    mode: oneOf(["escuchar", "recordar", "shadowing"]),
+    onlyPri1: bool, shuffle: bool, wake: bool, hideText: bool,
+    sessionSize: function (v) { return num(v, 5, 50); },
+    exercise: oneOf(["mixto", "recordar", "elegir", "dictado"]),
+    oidoSrc: function (v) { return typeof v === "string" && v.length <= 100; }
+  };
+  function flags(src, name) {
+    var out = {}, keys = Object.keys(src);
+    if (keys.length > 20000) return name + " tiene demasiadas entradas";
+    for (var i = 0; i < keys.length; i++) {
+      if (!goodKey(keys[i])) return name + " tiene una clave no válida";
+      var v = src[keys[i]];
+      if (v !== 1 && v !== true) return name + " tiene un valor no válido";
+      out[keys[i]] = 1;
+    }
+    return out;
+  }
+  function checkImport(data) {
+    function bad(msg) { return { error: "Archivo no válido: " + msg + "." }; }
+    if (!plain(data) || data.app !== "portugues-offline") return bad("no es un progreso de esta app");
+    var size = 0;
+    try { size = JSON.stringify(data).length; } catch (e) { return bad("no se puede leer"); }
+    if (size > MAX_IMPORT) return bad("es demasiado grande");
+    var parts = ["favs", "srs", "plan", "stats", "settings"], i, k, keys;
+    for (i = 0; i < parts.length; i++) {
+      if (data[parts[i]] != null && !plain(data[parts[i]])) return bad("«" + parts[i] + "» no tiene el formato esperado");
+    }
+    var favs = flags(data.favs || {}, "favoritos");
+    if (typeof favs === "string") return bad(favs);
+    var plan = flags(data.plan || {}, "el plan");
+    if (typeof plan === "string") return bad(plan);
+    var srs = {};
+    keys = Object.keys(data.srs || {});
+    if (keys.length > 20000) return bad("el repaso tiene demasiadas entradas");
+    for (i = 0; i < keys.length; i++) {
+      var r = data.srs[keys[i]];
+      if (!goodKey(keys[i]) || !plain(r)) return bad("el repaso tiene una entrada no válida");
+      if (!num(r.b, 0, 5) || r.b !== Math.floor(r.b) || !num(r.d, 0, 1e14)) return bad("el repaso tiene valores no válidos");
+      if ((r.n != null && !num(r.n, 0, 1e7)) || (r.ok != null && !num(r.ok, 0, 1e7)) || (r.t != null && !num(r.t, 0, 1e14))) return bad("el repaso tiene valores no válidos");
+      srs[keys[i]] = { b: r.b, d: r.d, n: r.n || 0, ok: r.ok || 0, t: r.t || 0 };
+    }
+    var stats = {};
+    if (data.stats && data.stats.days != null) {
+      if (!plain(data.stats.days)) return bad("las estadísticas no tienen el formato esperado");
+      stats.days = {};
+      keys = Object.keys(data.stats.days);
+      if (keys.length > 5000) return bad("las estadísticas tienen demasiadas entradas");
+      for (i = 0; i < keys.length; i++) {
+        var d = data.stats.days[keys[i]];
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(keys[i]) || !plain(d) || !num(d.n, 0, 1e7) || !num(d.ok, 0, 1e7)) return bad("las estadísticas tienen valores no válidos");
+        stats.days[keys[i]] = { n: d.n, ok: d.ok };
+      }
+    }
+    var settings = {};
+    keys = Object.keys(data.settings || {});
+    for (i = 0; i < keys.length; i++) {
+      k = keys[i];
+      if (!Object.prototype.hasOwnProperty.call(SETTING_OK, k)) return bad("ajuste desconocido «" + String(k).slice(0, 30) + "»");
+      if (!SETTING_OK[k](data.settings[k])) return bad("el ajuste «" + k + "» tiene un valor no válido");
+      settings[k] = data.settings[k];
+    }
+    return { favs: favs, srs: srs, plan: plan, stats: stats, settings: settings };
+  }
+
   var Store = {
     persistent: ok,
     get: get, set: set, del: del,
@@ -71,19 +148,23 @@
         settings: this.settings, favs: this.favs, srs: this.srs, plan: this.plan, stats: this.stats
       };
     },
+    /* Devuelve {ok:true} o {ok:false, error}. Si algo no cuadra no se toca el progreso actual. */
     importAll: function (data) {
-      if (!data || typeof data !== "object" || data.app !== "portugues-offline") return false;
-      this.favs = obj(data.favs); this.srs = obj(data.srs);
-      this.plan = obj(data.plan); this.stats = obj(data.stats);
-      this.settings = Object.assign({}, DEFAULTS, obj(data.settings));
+      var v = checkImport(data);
+      if (v.error) return { ok: false, error: v.error };
+      this.favs = v.favs; this.srs = v.srs; this.plan = v.plan; this.stats = v.stats;
+      this.settings = Object.assign({}, DEFAULTS, v.settings);
       set("favs", this.favs); set("srs", this.srs); set("plan", this.plan);
       set("stats", this.stats); this.saveSettings();
-      return true;
+      App.emit("favs");
+      App.emit("progress");
+      return { ok: true };
     },
     clearProgress: function () {
       this.favs = {}; this.srs = {}; this.plan = {}; this.stats = {};
       del("favs"); del("srs"); del("plan"); del("stats");
       App.emit("favs");
+      App.emit("progress");
     }
   };
 

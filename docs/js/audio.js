@@ -237,11 +237,14 @@
           if (res === "blocked") { App.toast("Toca de nuevo para reproducir"); return false; }
         }
       }
-      if (opts.text && this.ttsSupported()) {
+      /* sin audio grabado: voz del teléfono, salvo que conste que no hay voz portuguesa */
+      if (opts.text && this.ttsSupported() && this.voiceStatus() !== "none") {
         this.stop();
-        return this.speak(opts.text, opts.lang || "pt-BR", rate < 1 ? 0.7 : 0.95);
+        if (await this.speak(opts.text, opts.lang || "pt-BR", rate < 1 ? 0.7 : 0.95)) return true;
       }
-      App.toast("Este audio no está disponible sin conexión");
+      App.toast(!opts.text ? "Este audio no está disponible sin conexión"
+        : k && this.has(k) ? "Este audio no está descargado y falta la voz portuguesa del teléfono"
+        : "Sin audio grabado; instala la voz portuguesa del teléfono", 4500);
       return false;
     },
     canPlay: function (key, text) {
@@ -288,7 +291,8 @@
           if (v) u.voice = v;
           u.rate = rate || 1;
           u.onend = function () { end(true); };
-          u.onerror = function () { end(false); };
+          /* interrumpida por otro audio o por una pausa: no es un fallo de voz */
+          u.onerror = function (ev) { end(!!ev && (ev.error === "interrupted" || ev.error === "canceled")); };
           window.speechSynthesis.speak(u);
           setTimeout(function () { end(false); }, 8000 + String(text).length * 150);
         } catch (e) { end(false); }

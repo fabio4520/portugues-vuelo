@@ -718,6 +718,83 @@ textarea.input { resize: vertical; line-height: 1.4; }
     sessionSize: 15, exercise: "mixto", oidoSrc: ""
   };
 
+  /* ---------- validación de un progreso importado ---------- */
+  var MAX_IMPORT = 2 * 1024 * 1024;
+  var KEY_RE = /^[A-Za-z0-9_.:\-]{1,80}$/;
+  function goodKey(k) { return KEY_RE.test(k) && k !== "__proto__" && k !== "constructor" && k !== "prototype"; }
+  function num(v, min, max) { return typeof v === "number" && isFinite(v) && v >= min && v <= max; }
+  function plain(v) { return !!v && typeof v === "object" && !Array.isArray(v); }
+  function oneOf(list) { return function (v) { return list.indexOf(v) >= 0; }; }
+  function bool(v) { return typeof v === "boolean"; }
+  var SETTING_OK = {
+    theme: oneOf(["dark", "light"]),
+    rate: function (v) { return num(v, 0.5, 1.5); },
+    pause: function (v) { return v === "auto" || ((typeof v === "string" || typeof v === "number") && num(Number(v), 0.5, 10)); },
+    reps: function (v) { return num(v, 1, 5); },
+    mode: oneOf(["escuchar", "recordar", "shadowing"]),
+    onlyPri1: bool, shuffle: bool, wake: bool, hideText: bool,
+    sessionSize: function (v) { return num(v, 5, 50); },
+    exercise: oneOf(["mixto", "recordar", "elegir", "dictado"]),
+    oidoSrc: function (v) { return typeof v === "string" && v.length <= 100; }
+  };
+  function flags(src, name) {
+    var out = {}, keys = Object.keys(src);
+    if (keys.length > 20000) return name + " tiene demasiadas entradas";
+    for (var i = 0; i < keys.length; i++) {
+      if (!goodKey(keys[i])) return name + " tiene una clave no válida";
+      var v = src[keys[i]];
+      if (v !== 1 && v !== true) return name + " tiene un valor no válido";
+      out[keys[i]] = 1;
+    }
+    return out;
+  }
+  function checkImport(data) {
+    function bad(msg) { return { error: "Archivo no válido: " + msg + "." }; }
+    if (!plain(data) || data.app !== "portugues-offline") return bad("no es un progreso de esta app");
+    var size = 0;
+    try { size = JSON.stringify(data).length; } catch (e) { return bad("no se puede leer"); }
+    if (size > MAX_IMPORT) return bad("es demasiado grande");
+    var parts = ["favs", "srs", "plan", "stats", "settings"], i, k, keys;
+    for (i = 0; i < parts.length; i++) {
+      if (data[parts[i]] != null && !plain(data[parts[i]])) return bad("«" + parts[i] + "» no tiene el formato esperado");
+    }
+    var favs = flags(data.favs || {}, "favoritos");
+    if (typeof favs === "string") return bad(favs);
+    var plan = flags(data.plan || {}, "el plan");
+    if (typeof plan === "string") return bad(plan);
+    var srs = {};
+    keys = Object.keys(data.srs || {});
+    if (keys.length > 20000) return bad("el repaso tiene demasiadas entradas");
+    for (i = 0; i < keys.length; i++) {
+      var r = data.srs[keys[i]];
+      if (!goodKey(keys[i]) || !plain(r)) return bad("el repaso tiene una entrada no válida");
+      if (!num(r.b, 0, 5) || r.b !== Math.floor(r.b) || !num(r.d, 0, 1e14)) return bad("el repaso tiene valores no válidos");
+      if ((r.n != null && !num(r.n, 0, 1e7)) || (r.ok != null && !num(r.ok, 0, 1e7)) || (r.t != null && !num(r.t, 0, 1e14))) return bad("el repaso tiene valores no válidos");
+      srs[keys[i]] = { b: r.b, d: r.d, n: r.n || 0, ok: r.ok || 0, t: r.t || 0 };
+    }
+    var stats = {};
+    if (data.stats && data.stats.days != null) {
+      if (!plain(data.stats.days)) return bad("las estadísticas no tienen el formato esperado");
+      stats.days = {};
+      keys = Object.keys(data.stats.days);
+      if (keys.length > 5000) return bad("las estadísticas tienen demasiadas entradas");
+      for (i = 0; i < keys.length; i++) {
+        var d = data.stats.days[keys[i]];
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(keys[i]) || !plain(d) || !num(d.n, 0, 1e7) || !num(d.ok, 0, 1e7)) return bad("las estadísticas tienen valores no válidos");
+        stats.days[keys[i]] = { n: d.n, ok: d.ok };
+      }
+    }
+    var settings = {};
+    keys = Object.keys(data.settings || {});
+    for (i = 0; i < keys.length; i++) {
+      k = keys[i];
+      if (!Object.prototype.hasOwnProperty.call(SETTING_OK, k)) return bad("ajuste desconocido «" + String(k).slice(0, 30) + "»");
+      if (!SETTING_OK[k](data.settings[k])) return bad("el ajuste «" + k + "» tiene un valor no válido");
+      settings[k] = data.settings[k];
+    }
+    return { favs: favs, srs: srs, plan: plan, stats: stats, settings: settings };
+  }
+
   var Store = {
     persistent: ok,
     get: get, set: set, del: del,
@@ -751,19 +828,23 @@ textarea.input { resize: vertical; line-height: 1.4; }
         settings: this.settings, favs: this.favs, srs: this.srs, plan: this.plan, stats: this.stats
       };
     },
+    /* Devuelve {ok:true} o {ok:false, error}. Si algo no cuadra no se toca el progreso actual. */
     importAll: function (data) {
-      if (!data || typeof data !== "object" || data.app !== "portugues-offline") return false;
-      this.favs = obj(data.favs); this.srs = obj(data.srs);
-      this.plan = obj(data.plan); this.stats = obj(data.stats);
-      this.settings = Object.assign({}, DEFAULTS, obj(data.settings));
+      var v = checkImport(data);
+      if (v.error) return { ok: false, error: v.error };
+      this.favs = v.favs; this.srs = v.srs; this.plan = v.plan; this.stats = v.stats;
+      this.settings = Object.assign({}, DEFAULTS, v.settings);
       set("favs", this.favs); set("srs", this.srs); set("plan", this.plan);
       set("stats", this.stats); this.saveSettings();
-      return true;
+      App.emit("favs");
+      App.emit("progress");
+      return { ok: true };
     },
     clearProgress: function () {
       this.favs = {}; this.srs = {}; this.plan = {}; this.stats = {};
       del("favs"); del("srs"); del("plan"); del("stats");
       App.emit("favs");
+      App.emit("progress");
     }
   };
 
@@ -1170,11 +1251,14 @@ textarea.input { resize: vertical; line-height: 1.4; }
           if (res === "blocked") { App.toast("Toca de nuevo para reproducir"); return false; }
         }
       }
-      if (opts.text && this.ttsSupported()) {
+      /* sin audio grabado: voz del teléfono, salvo que conste que no hay voz portuguesa */
+      if (opts.text && this.ttsSupported() && this.voiceStatus() !== "none") {
         this.stop();
-        return this.speak(opts.text, opts.lang || "pt-BR", rate < 1 ? 0.7 : 0.95);
+        if (await this.speak(opts.text, opts.lang || "pt-BR", rate < 1 ? 0.7 : 0.95)) return true;
       }
-      App.toast("Este audio no está disponible sin conexión");
+      App.toast(!opts.text ? "Este audio no está disponible sin conexión"
+        : k && this.has(k) ? "Este audio no está descargado y falta la voz portuguesa del teléfono"
+        : "Sin audio grabado; instala la voz portuguesa del teléfono", 4500);
       return false;
     },
     canPlay: function (key, text) {
@@ -1221,7 +1305,8 @@ textarea.input { resize: vertical; line-height: 1.4; }
           if (v) u.voice = v;
           u.rate = rate || 1;
           u.onend = function () { end(true); };
-          u.onerror = function () { end(false); };
+          /* interrumpida por otro audio o por una pausa: no es un fallo de voz */
+          u.onerror = function (ev) { end(!!ev && (ev.error === "interrupted" || ev.error === "canceled")); };
           window.speechSynthesis.speak(u);
           setTimeout(function () { end(false); }, 8000 + String(text).length * 150);
         } catch (e) { end(false); }
@@ -1554,6 +1639,8 @@ textarea.input { resize: vertical; line-height: 1.4; }
     total: 0, loaded: 0, pct: 0, version: "", failed: 0, files: 0, updated: false, msg: ""
   };
   var running = false, lastEmit = 0, emitTimer = 0;
+  /* pasadas automáticas tras una descarga incompleta (vuelve la red o quedaron faltantes) */
+  var again = false, passes = 0, MAX_PASSES = 5;
 
   function emit(force) {
     state.pct = state.total ? Math.min(100, Math.floor(state.loaded * 100 / state.total)) : 0;
@@ -1716,13 +1803,26 @@ textarea.input { resize: vertical; line-height: 1.4; }
   var Offline = {
     state: state,
     supported: supported,
-    start: function (force) {
-      if (running) return Promise.resolve();
-      running = true;
+    start: function (force, auto) {
+      var self = this;
+      if (!auto) passes = 0;
+      /* llega «online» o un reintento mientras corre: se anota para relanzar al terminar */
+      if (running) { again = true; return Promise.resolve(); }
+      running = true; again = false;
       return run(!!force).catch(function (e) {
         console.warn("Descarga offline: " + (e && e.message));
         set("error", "No se pudo completar la descarga");
-      }).then(function () { running = false; });
+      }).then(function () {
+        running = false;
+        if (state.status !== "error" && state.status !== "nomanifest") { passes = 0; return; }
+        if ((again || navigator.onLine !== false) && passes < MAX_PASSES) {
+          var wait = again ? 400 : 1500 * (passes + 1);
+          passes++; again = false;
+          setTimeout(function () {
+            if (!running && state.status !== "done") self.start(false, true);
+          }, wait);
+        }
+      });
     },
     init: function () {
       var self = this;
@@ -2076,9 +2176,16 @@ textarea.input { resize: vertical; line-height: 1.4; }
       });
       document.addEventListener("visibilitychange", syncWake);
       App.on("settings", function (k) {
-        if (k === "mode" || k === "pause" || k === "rate") {
+        if (k === "mode" || k === "pause" || k === "rate" || k === "reps") {
           trackCache = {};
-          if (st.playing && k === "mode") Player.jump(st.idx);
+          if (st.playing) { if (k === "mode") Player.jump(st.idx); }
+          else if (alive || curTrack) {
+            /* en pausa: la pista a medias era del ajuste anterior; al reanudar se arma de nuevo */
+            gen++; alive = false; curTrack = null;
+            st.rep = 0; st.cue = ""; st.line = -1;
+            if (A.owner === "player") A.stop();
+            emit();
+          }
         } else if (k === "onlyPri1" || k === "shuffle") {
           if (st.source) Player.load(st.source, true);
         } else if (k === "wake") syncWake();
@@ -2601,15 +2708,19 @@ textarea.input { resize: vertical; line-height: 1.4; }
     var countEl = h("p", { class: "muted count-line" });
     var stopLazy = null;
 
-    function apply() {
-      if (stopLazy) stopLazy();
-      App.clear(listEl);
+    function visible() {
       var items = base;
       if (key === "_fav") items = D.favPhrases();
       if (cur === "pri") items = items.filter(function (p) { return p.pri === 1; });
       else if (cur === "fav") items = items.filter(function (p) { return App.Store.isFav(p.id); });
-      else if (cur === "digo") items = items.filter(function (p) { return p.tags.indexOf("oir") < 0; });
+      else if (cur === "digo") items = items.filter(function (p) { return p.tags.indexOf("decir") >= 0; });
       else if (cur === "oigo") items = items.filter(function (p) { return p.tags.indexOf("oir") >= 0; });
+      return items;
+    }
+    function apply() {
+      if (stopLazy) stopLazy();
+      App.clear(listEl);
+      var items = visible();
       countEl.textContent = items.length + (items.length === 1 ? " frase" : " frases");
       if (!items.length) {
         listEl.appendChild(UI.empty(cur === "fav" || key === "_fav"
@@ -2628,7 +2739,20 @@ textarea.input { resize: vertical; line-height: 1.4; }
     root.appendChild(countEl);
     root.appendChild(listEl);
     apply();
-    return function () { if (stopLazy) stopLazy(); };
+    /* al quitar una favorita con el filtro Favoritas activo, la tarjeta sale de la lista al momento */
+    var offFavs = App.on("favs", function (id) {
+      if (cur !== "fav" && key !== "_fav") return;
+      var card = null;
+      if (id && !App.Store.isFav(id)) {
+        Array.prototype.forEach.call(listEl.children, function (c) { if (c.dataset && c.dataset.id === id) card = c; });
+      }
+      if (!card) { apply(); return; }
+      card.remove();
+      var n = visible().length;
+      if (!n) apply();
+      else countEl.textContent = n + (n === 1 ? " frase" : " frases");
+    });
+    return function () { offFavs(); if (stopLazy) stopLazy(); };
   }
 
   App.views.frases = {
@@ -2775,7 +2899,8 @@ textarea.input { resize: vertical; line-height: 1.4; }
         ? (mode === "escuchar" ? "Diálogo seguido, línea por línea." : "Diálogo con pausas para que repitas cada línea.")
         : MODES[mode];
       counter.textContent = st.queue.length ? (st.idx + 1) + " / " + st.queue.length + (st.title ? " · " + st.title : "") : "Lista vacía";
-      var key = st.source + "#" + st.idx + "#" + st.queue.length;
+      /* la clave incluye el id: al barajar o filtrar cambia la frase sin cambiar la posición */
+      var key = st.source + "#" + st.idx + "#" + st.queue.length + "#" + (item ? (item.kind === "p" ? item.p.id : item.d.id) : "");
       if (key !== shownKey) {
         shownKey = key; buildLines(item);
         App.clear(tools);
@@ -2832,6 +2957,8 @@ textarea.input { resize: vertical; line-height: 1.4; }
   "use strict";
   var App = window.App, h = App.h, icon = App.icon, UI = App.UI;
   var sess = null;
+  /* progreso borrado o importado: la sesión en curso ya no vale */
+  App.on("progress", function () { sess = null; });
 
   function scopePhrases(scope) {
     var D = App.Data;
@@ -3486,12 +3613,15 @@ textarea.input { resize: vertical; line-height: 1.4; }
     file.addEventListener("change", function () {
       var f = file.files && file.files[0];
       if (!f) return;
+      if (f.size > 2 * 1024 * 1024) { App.toast("Archivo no válido: es demasiado grande.", 4000); file.value = ""; return; }
       var rd = new FileReader();
       rd.onload = function () {
-        var okImp = false;
-        try { okImp = S.importAll(JSON.parse(String(rd.result))); } catch (e) { okImp = false; }
-        App.toast(okImp ? "Progreso importado" : "Ese archivo no es un progreso válido", 3500);
-        if (okImp) { App.applyTheme(); App.rerender(); }
+        var res;
+        try { res = S.importAll(JSON.parse(String(rd.result))); }
+        catch (e) { res = { ok: false, error: "Archivo no válido: no es JSON." }; }
+        App.toast(res.ok ? "Progreso importado" : res.error + " No se cambió nada.", 4500);
+        file.value = "";
+        if (res.ok) { App.applyTheme(); App.rerender(); }
       };
       rd.readAsText(f);
     });

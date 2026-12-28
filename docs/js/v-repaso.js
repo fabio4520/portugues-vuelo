@@ -3,6 +3,8 @@
   "use strict";
   var App = window.App, h = App.h, icon = App.icon, UI = App.UI;
   var sess = null;
+  /* progreso borrado o importado: la sesión en curso ya no vale */
+  App.on("progress", function () { sess = null; });
 
   function scopePhrases(scope) {
     var D = App.Data;

@@ -12,6 +12,8 @@
     total: 0, loaded: 0, pct: 0, version: "", failed: 0, files: 0, updated: false, msg: ""
   };
   var running = false, lastEmit = 0, emitTimer = 0;
+  /* pasadas automáticas tras una descarga incompleta (vuelve la red o quedaron faltantes) */
+  var again = false, passes = 0, MAX_PASSES = 5;
 
   function emit(force) {
     state.pct = state.total ? Math.min(100, Math.floor(state.loaded * 100 / state.total)) : 0;
@@ -174,13 +176,26 @@
   var Offline = {
     state: state,
     supported: supported,
-    start: function (force) {
-      if (running) return Promise.resolve();
-      running = true;
+    start: function (force, auto) {
+      var self = this;
+      if (!auto) passes = 0;
+      /* llega «online» o un reintento mientras corre: se anota para relanzar al terminar */
+      if (running) { again = true; return Promise.resolve(); }
+      running = true; again = false;
       return run(!!force).catch(function (e) {
         console.warn("Descarga offline: " + (e && e.message));
         set("error", "No se pudo completar la descarga");
-      }).then(function () { running = false; });
+      }).then(function () {
+        running = false;
+        if (state.status !== "error" && state.status !== "nomanifest") { passes = 0; return; }
+        if ((again || navigator.onLine !== false) && passes < MAX_PASSES) {
+          var wait = again ? 400 : 1500 * (passes + 1);
+          passes++; again = false;
+          setTimeout(function () {
+            if (!running && state.status !== "done") self.start(false, true);
+          }, wait);
+        }
+      });
     },
     init: function () {
       var self = this;

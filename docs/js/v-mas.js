@@ -103,12 +103,15 @@
     file.addEventListener("change", function () {
       var f = file.files && file.files[0];
       if (!f) return;
+      if (f.size > 2 * 1024 * 1024) { App.toast("Archivo no válido: es demasiado grande.", 4000); file.value = ""; return; }
       var rd = new FileReader();
       rd.onload = function () {
-        var okImp = false;
-        try { okImp = S.importAll(JSON.parse(String(rd.result))); } catch (e) { okImp = false; }
-        App.toast(okImp ? "Progreso importado" : "Ese archivo no es un progreso válido", 3500);
-        if (okImp) { App.applyTheme(); App.rerender(); }
+        var res;
+        try { res = S.importAll(JSON.parse(String(rd.result))); }
+        catch (e) { res = { ok: false, error: "Archivo no válido: no es JSON." }; }
+        App.toast(res.ok ? "Progreso importado" : res.error + " No se cambió nada.", 4500);
+        file.value = "";
+        if (res.ok) { App.applyTheme(); App.rerender(); }
       };
       rd.readAsText(f);
     });

@@ -61,15 +61,19 @@
     var countEl = h("p", { class: "muted count-line" });
     var stopLazy = null;
 
-    function apply() {
-      if (stopLazy) stopLazy();
-      App.clear(listEl);
+    function visible() {
       var items = base;
       if (key === "_fav") items = D.favPhrases();
       if (cur === "pri") items = items.filter(function (p) { return p.pri === 1; });
       else if (cur === "fav") items = items.filter(function (p) { return App.Store.isFav(p.id); });
-      else if (cur === "digo") items = items.filter(function (p) { return p.tags.indexOf("oir") < 0; });
+      else if (cur === "digo") items = items.filter(function (p) { return p.tags.indexOf("decir") >= 0; });
       else if (cur === "oigo") items = items.filter(function (p) { return p.tags.indexOf("oir") >= 0; });
+      return items;
+    }
+    function apply() {
+      if (stopLazy) stopLazy();
+      App.clear(listEl);
+      var items = visible();
       countEl.textContent = items.length + (items.length === 1 ? " frase" : " frases");
       if (!items.length) {
         listEl.appendChild(UI.empty(cur === "fav" || key === "_fav"
@@ -88,7 +92,20 @@
     root.appendChild(countEl);
     root.appendChild(listEl);
     apply();
-    return function () { if (stopLazy) stopLazy(); };
+    /* al quitar una favorita con el filtro Favoritas activo, la tarjeta sale de la lista al momento */
+    var offFavs = App.on("favs", function (id) {
+      if (cur !== "fav" && key !== "_fav") return;
+      var card = null;
+      if (id && !App.Store.isFav(id)) {
+        Array.prototype.forEach.call(listEl.children, function (c) { if (c.dataset && c.dataset.id === id) card = c; });
+      }
+      if (!card) { apply(); return; }
+      card.remove();
+      var n = visible().length;
+      if (!n) apply();
+      else countEl.textContent = n + (n === 1 ? " frase" : " frases");
+    });
+    return function () { offFavs(); if (stopLazy) stopLazy(); };
   }
 
   App.views.frases = {

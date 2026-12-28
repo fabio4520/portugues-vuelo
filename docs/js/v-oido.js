@@ -133,7 +133,8 @@
         ? (mode === "escuchar" ? "Diálogo seguido, línea por línea." : "Diálogo con pausas para que repitas cada línea.")
         : MODES[mode];
       counter.textContent = st.queue.length ? (st.idx + 1) + " / " + st.queue.length + (st.title ? " · " + st.title : "") : "Lista vacía";
-      var key = st.source + "#" + st.idx + "#" + st.queue.length;
+      /* la clave incluye el id: al barajar o filtrar cambia la frase sin cambiar la posición */
+      var key = st.source + "#" + st.idx + "#" + st.queue.length + "#" + (item ? (item.kind === "p" ? item.p.id : item.d.id) : "");
       if (key !== shownKey) {
         shownKey = key; buildLines(item);
         App.clear(tools);

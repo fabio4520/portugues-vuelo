@@ -220,6 +220,134 @@ try {
     await shot("online-repaso-" + ex);
   }
 
+  /* ---------- 7b. defectos corregidos (numeración del informe del tester) ---------- */
+  page.on("dialog", (d) => d.accept());
+  await page.evaluate(() => { App.Audio.stop(); App.Store.clearProgress(); });
+  const countOf = async () => parseInt(await page.locator(".count-line").innerText(), 10);
+  const chip = (text) => page.locator(".filters .chip", { hasText: text });
+
+  /* (3) «Las que digo» = toda frase con «decir»; «Las que oigo» = toda frase con «oir» */
+  const tagInfo = await page.evaluate(() => {
+    const both = (k) => App.Data.byCat[k].filter((x) => x.tags.includes("decir") && x.tags.includes("oir")).length;
+    const cat = Object.keys(App.Data.byCat).sort((x, y) => both(y) - both(x))[0];
+    const l = App.Data.byCat[cat];
+    return { cat, ambas: both(cat), digo: l.filter((x) => x.tags.includes("decir")).length, oigo: l.filter((x) => x.tags.includes("oir")).length };
+  });
+  await go("#/frases/" + tagInfo.cat);
+  await chip("Las que digo").click();
+  const nDigo = await countOf();
+  await chip("Las que oigo").click();
+  const nOigo = await countOf();
+  check("(3) filtros «digo»/«oigo» por etiqueta", nDigo === tagInfo.digo && nOigo === tagInfo.oigo, JSON.stringify({ ...tagInfo, nDigo, nOigo }));
+
+  /* (4) desmarcar una favorita dentro del filtro Favoritas actualiza lista y contador */
+  await chip("Todas").click();
+  await page.locator(".phrase .fav").nth(0).click();
+  await page.locator(".phrase .fav").nth(1).click();
+  await chip("Favoritas").click();
+  const f0 = { n: await countOf(), cards: await page.locator(".phrase").count() };
+  await page.locator(".phrase .fav").first().click();
+  const f1 = { n: await countOf(), cards: await page.locator(".phrase").count() };
+  await page.locator(".phrase .fav").first().click();
+  const f2 = { n: await countOf(), cards: await page.locator(".phrase").count(), vacio: await page.locator(".cards .empty").count() };
+  check("(4) quitar favorita en el filtro Favoritas se refleja al momento",
+    f0.n === 2 && f0.cards === 2 && f1.n === 1 && f1.cards === 1 && f2.n === 0 && f2.cards === 0 && f2.vacio === 1, JSON.stringify({ f0, f1, f2 }));
+  await chip("Todas").click();
+
+  /* (2) con orden aleatorio, la estrella y «mostrar» actúan sobre la frase visible */
+  await page.evaluate(() => {
+    App.Store.clearProgress(); App.Store.setSetting("shuffle", false); App.Store.setSetting("mode", "escuchar");
+    App.Player.load("cat:" + App.Data.phrases[0].cat, true);
+  });
+  await go("#/oido");
+  const firstId = await page.evaluate(() => App.Player.current().p.id);
+  const shuffleSwitch = page.locator(".switch", { hasText: "Orden aleatorio" });
+  let shownId = firstId;
+  for (let i = 0; i < 10 && shownId === firstId; i++) {
+    await shuffleSwitch.click();
+    if (!(await page.evaluate(() => App.Store.settings.shuffle))) await shuffleSwitch.click();
+    shownId = await page.evaluate(() => App.Player.current().p.id);
+  }
+  const shownPt = await page.locator(".np-pt").innerText();
+  await page.locator(".np-tools .fav").click();
+  const favIds = await page.evaluate(() => Object.keys(App.Store.favs));
+  await page.locator(".np-tools .btn[aria-label^='Mostrar']").click();
+  await page.waitForSelector("#show:not([hidden])");
+  const bigPt = await page.locator(".show-pt").innerText();
+  await page.locator(".show-close").click();
+  await page.waitForSelector("#show", { state: "hidden" });
+  const want = await page.evaluate(() => { const x = App.Player.current().p; return { id: x.id, pt: x.pt }; });
+  check("(2) aleatorio: estrella y «mostrar» son de la frase visible",
+    shownId !== firstId && shownPt === want.pt && bigPt === want.pt && favIds.length === 1 && favIds[0] === want.id,
+    JSON.stringify({ primera: firstId, visible: want.id, texto: shownPt, favorito: favIds, enGrande: bigPt }));
+  await page.evaluate(() => { App.Store.setSetting("shuffle", false); App.Store.clearProgress(); });
+
+  /* (5) cambiar de modo en pausa: al reanudar suena la pista del modo nuevo */
+  await page.locator(".play-big").click();
+  await page.waitForFunction(() => App.Player.state.playing && App.Player.debug() && App.Audio.owner === "player" && App.Audio.el.currentTime > 0.3, null, { timeout: 10000 });
+  const partsBefore = await page.evaluate(() => App.Player.debug().parts);
+  await page.locator(".play-big").click();
+  await page.locator(".view-oido .chip", { hasText: "Recordar" }).click();
+  await page.locator(".play-big").click();
+  await page.waitForFunction(() => App.Player.state.playing && App.Player.debug() && !App.Audio.el.paused, null, { timeout: 10000 });
+  const m5 = await page.evaluate(() => ({ parts: App.Player.debug().parts, cue: App.Player.state.cue }));
+  check("(5) cambio de modo en pausa descarta la pista preparada", partsBefore === 4 && m5.parts === 6 && m5.cue === "es", JSON.stringify({ partsBefore, ...m5 }));
+  await page.evaluate(() => { App.Player.pause(); App.Store.setSetting("mode", "escuchar"); });
+
+  /* (6) «Borrar progreso» borra también la sesión de repaso en curso */
+  await page.evaluate(() => App.Store.setSetting("exercise", "recordar"));
+  await go("#/repaso");
+  await page.locator("button.big.primary").click();
+  await page.waitForSelector(".ex");
+  await go("#/repaso");
+  const resumeBefore = await page.locator(".resume").count();
+  await go("#/ajustes");
+  await page.locator("button", { hasText: "Borrar progreso" }).click();
+  await go("#/repaso");
+  const resumeAfter = await page.locator(".resume").count();
+  check("(6) borrar progreso descarta la sesión de repaso", resumeBefore === 1 && resumeAfter === 0, JSON.stringify({ resumeBefore, resumeAfter }));
+
+  /* (7) sin audio grabado y sin voz portuguesa: aviso en vez de silencio (voz simulada) */
+  const t7 = await page.evaluate(async () => {
+    const A = App.Audio, vs = A.voiceStatus, sp = A.speak, toast = document.getElementById("toast"), out = {};
+    A.voiceStatus = () => "none";
+    out.r1 = await A.playKey("", { text: "cachorro" }); out.m1 = toast.hidden ? "" : toast.textContent;
+    toast.hidden = true;
+    A.voiceStatus = () => "unknown"; A.speak = () => Promise.resolve(false);
+    out.r2 = await A.playKey("", { text: "cachorro" }); out.m2 = toast.hidden ? "" : toast.textContent;
+    A.voiceStatus = vs; A.speak = sp; toast.hidden = true;
+    return out;
+  });
+  check("(7) aviso cuando no hay audio grabado ni voz portuguesa", t7.r1 === false && /Sin audio grabado/.test(t7.m1) && t7.r2 === false && /Sin audio grabado/.test(t7.m2), JSON.stringify(t7));
+
+  /* (8) importar progreso: valida y no pisa lo actual si no cuadra */
+  const t8 = await page.evaluate(() => {
+    const S = App.Store;
+    S.toggleFav(App.Data.phrases[0].id);
+    App.Srs.grade(App.Data.phrases[1].id, 2);
+    const good = JSON.parse(JSON.stringify(S.exportAll()));
+    const canon = (v) => v && typeof v === "object" ? Object.keys(v).sort().map((k) => [k, canon(v[k])]) : v;
+    const snap = () => JSON.stringify(canon([S.favs, S.srs, S.plan, S.stats, S.settings]));
+    const before = snap();
+    const bads = {
+      otraApp: { app: "otra" },
+      favsLista: { ...good, favs: [1, 2] },
+      srsRoto: { ...good, srs: { "basico-001": { b: 9, d: "mañana" } } },
+      ajusteDesconocido: { ...good, settings: { ...good.settings, truco: 1 } },
+      ajusteTipo: { ...good, settings: { ...good.settings, rate: "rápido" } },
+      claveProto: { ...good, favs: JSON.parse('{"__proto__": 1}') },
+      enorme: { ...good, srs: Object.fromEntries(Array.from({ length: 19000 }, (_, i) => ["k".repeat(70) + i, { b: 1, d: 1, n: 0, ok: 0, t: 0 }])) }
+    };
+    const res = {};
+    for (const k of Object.keys(bads)) { const r = S.importAll(bads[k]); res[k] = r.ok ? "ACEPTADO" : r.error; }
+    const same = snap() === before;
+    S.clearProgress();
+    const back = S.importAll(good);
+    return { res, same, good: back.ok, restored: snap() === before };
+  });
+  check("(8) importación validada", t8.same && t8.good && t8.restored && Object.values(t8.res).every((e) => e !== "ACEPTADO"), JSON.stringify(t8));
+  await page.evaluate(() => App.Store.clearProgress());
+
   /* ---------- 8. descarga offline ---------- */
   await go("#/plan");
   await page.waitForFunction(() => App.Offline.state.status === "done" || App.Offline.state.status === "error", null, { timeout: 240000 });
@@ -252,6 +380,26 @@ try {
   await page.waitForTimeout(1500);
   const offState = await page.evaluate(() => ({ status: App.Offline.state.status, label: App.Offline.label() }));
   check("offline: estado «Lista para usar sin internet»", offState.status === "done", JSON.stringify(offState));
+
+  /* (1) descarga interrumpida: se corta la red a media descarga, vuelve durante los reintentos y debe completarse sola */
+  {
+    const ctx2 = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+    const p2 = await ctx2.newPage();
+    await ctx2.route(/\/packs\/.*\.bin/, async (route) => { await new Promise((r) => setTimeout(r, 700)); await route.continue().catch(() => {}); });
+    await p2.goto(base);
+    await p2.waitForSelector("body.ready");
+    await p2.waitForFunction(() => App.Offline.state.status === "downloading" && App.Offline.state.pct >= 25, null, { timeout: 60000 });
+    const cutAt = await p2.evaluate(() => App.Offline.state.pct);
+    await ctx2.setOffline(true);
+    await p2.waitForTimeout(6000);
+    const mid = await p2.evaluate(() => App.Offline.state.status + " " + App.Offline.state.pct + " %");
+    await ctx2.setOffline(false);
+    let finished = true;
+    try { await p2.waitForFunction(() => App.Offline.state.status === "done", null, { timeout: 120000 }); } catch { finished = false; }
+    const end = await p2.evaluate(() => ({ status: App.Offline.state.status, pct: App.Offline.state.pct, saved: !!(App.Store.get("offline", null) || {}).done }));
+    check("(1) descarga interrumpida se completa sola al volver la red", finished && end.pct === 100 && end.saved && cutAt < 100, JSON.stringify({ corteEn: cutAt + " %", sinRed: mid, fin: end }));
+    await ctx2.close();
+  }
 
   /* ---------- 10. servidor apagado del todo ---------- */
   phase = "sin-servidor";
