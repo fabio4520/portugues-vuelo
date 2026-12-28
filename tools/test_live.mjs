@@ -45,6 +45,15 @@ const packs = await page.evaluate(async () => {
 const malos = Object.entries(packs).filter(([, v]) => v !== true);
 check("sin red: un audio de cada pack se decodifica", malos.length === 0, Object.keys(packs).length + " packs" + (malos.length ? " · fallan " + JSON.stringify(malos) : ""));
 
+const guia = await page.evaluate(() => {
+  const g = App.Data.guide, t = App.Data.traps, textos = [];
+  g.pronunciacion.forEach((r) => r.ejemplos.forEach((e) => textos.push(e.pt)));
+  g.gramatica.forEach((r) => (r.ejemplos || []).forEach((e) => textos.push(e.pt)));
+  t.errores.forEach((e) => textos.push(e.bien));
+  const sin = textos.filter((x) => x && !App.Audio.has(App.Audio.keyForText(x)));
+  return { total: textos.length, sin: sin.length, ej: sin.slice(0, 5) };
+});
+check("sin red: todos los ejemplos de la guía tienen audio grabado", guia.total > 150 && guia.sin === 0, JSON.stringify(guia));
 for (const h of ["#/frases", "#/oido", "#/repaso", "#/buscar", "#/guia", "#/sos"]) {
   await page.evaluate((x) => { location.hash = x; }, h);
   await page.waitForTimeout(300);

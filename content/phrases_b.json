@@ -161,7 +161,7 @@
   "pt": "O serviço está incluído?",
   "es": "¿El servicio está incluido?",
   "pron": "u ser-VI-su es-TA in-klu-I-du?",
-  "nota": "El ?servi?o? es una propina opcional que suele aparecer en la cuenta. El porcentaje puede variar.",
+  "nota": "El «serviço» es una propina opcional que suele aparecer en la cuenta. El porcentaje puede variar.",
   "tags": [
    "decir"
   ],
@@ -413,7 +413,7 @@
   "pt": "Posso incluir o serviço?",
   "es": "¿Puedo incluir el servicio?",
   "pron": "PO-su in-klu-IR u ser-VI-su?",
-  "nota": "Te preguntan si aceptas la propina sugerida. Para aceptar, di ?Pode, sim?.",
+  "nota": "Te preguntan si aceptas la propina sugerida. Para aceptar, di «Pode, sim».",
   "tags": [
    "oir"
   ],
@@ -459,7 +459,7 @@
   "id": "restaurante-039",
   "cat": "restaurante",
   "pt": "Quanto é o rodízio por pessoa?",
-  "es": "?Cu?nto cuesta el rod?zio por persona?",
+  "es": "¿Cuánto cuesta el rodízio por persona?",
   "pron": "KUAN-tu e u jo-DYI-ziu por pe-SO-a?",
   "nota": "«Rodízio»: precio fijo y te sirven todo lo que quieras (carnes, pizza, sushi).",
   "tags": [
@@ -591,9 +591,9 @@
   "id": "restaurante-050",
   "cat": "restaurante",
   "pt": "Tem prato feito?",
-  "es": "?Tienen plato combinado?",
+  "es": "¿Tienen plato combinado?",
   "pron": "tein PRA-tu FEI-tu?",
-  "nota": "El ?prato feito? o ?PF? suele llevar arroz, frijoles, carne y ensalada en un solo plato.",
+  "nota": "El «prato feito» o «PF» suele llevar arroz, frijoles, carne y ensalada en un solo plato.",
   "tags": [
    "decir"
   ],
@@ -737,7 +737,7 @@
   "pt": "Não tenho Pix, sou estrangeiro.",
   "es": "No tengo Pix, soy extranjero.",
   "pron": "naun TE-ñu piks, sou es-tran-ZHEI-ru",
-  "nota": "Si habla una mujer: estrangeira. Pix es un sistema brasile?o de pagos instant?neos. Si no lo usas, ofrece tarjeta o efectivo.",
+  "nota": "Si habla una mujer: estrangeira. Pix es un sistema brasileño de pagos instantáneos. Si no lo usas, ofrece tarjeta o efectivo.",
   "tags": [
    "decir"
   ],
@@ -761,7 +761,7 @@
   "pt": "Onde tem um caixa eletrônico?",
   "es": "¿Dónde hay un cajero automático?",
   "pron": "ON-dyi tein un KAI-sha e-le-TRO-ni-ku?",
-  "nota": "En los cajeros ?Banco24Horas?, verifica si aceptan la red de tu tarjeta.",
+  "nota": "En los cajeros «Banco24Horas», verifica si aceptan la red de tu tarjeta.",
   "tags": [
    "decir"
   ],
@@ -821,7 +821,7 @@
   "pt": "Tem no tamanho médio?",
   "es": "¿Lo tienes en talla mediana?",
   "pron": "tein nu ta-MA-ñu ME-dyiu?",
-  "nota": "Tallas en portugu?s: P (pequeno), M (m?dio), G (grande), GG (extragrande).",
+  "nota": "Tallas en portugués: P (pequeno), M (médio), G (grande), GG (extragrande).",
   "tags": [
    "decir"
   ],
@@ -832,7 +832,7 @@
   "cat": "compras",
   "pt": "Tem um tamanho maior?",
   "es": "¿Tienes una talla más grande?",
-  "pron": "tein un ta-MA-?u ma-IOR?",
+  "pron": "tein un ta-MA-ñu ma-IOR?",
   "nota": "Más pequeña: «menor».",
   "tags": [
    "decir"
@@ -857,7 +857,7 @@
   "pt": "Ficou apertado.",
   "es": "Me quedó apretado.",
   "pron": "fi-KOU a-per-TA-du",
-  "nota": "Con una prenda femenina, como ?a camisa?, di ?ficou apertada?. Si te qued? grande, di ?ficou grande?.",
+  "nota": "Con una prenda femenina, como «a camisa», di «ficou apertada». Si te quedó grande, di «ficou grande».",
   "tags": [
    "decir"
   ],
@@ -951,7 +951,7 @@
   "id": "compras-030",
   "cat": "compras",
   "pt": "Você tem troco para cem?",
-  "es": "?Tienes vuelto para un billete de cien?",
+  "es": "¿Tienes vuelto para un billete de cien?",
   "pron": "vo-SE tein TRO-ku PA-ra sein?",
   "nota": "«Troco» = vuelto.",
   "tags": [
@@ -1359,9 +1359,9 @@
   "id": "playa-024",
   "cat": "playa",
   "pt": "Quanto é o queijo coalho?",
-  "es": "?Cu?nto cuesta el queso coalho?",
+  "es": "¿Cuánto cuesta el queso coalho?",
   "pron": "KUAN-tu e u KEI-zhu ko-A-lyu?",
-  "nota": "El ?queijo coalho? es un tipo de queso que en la playa suelen asar en un palito.",
+  "nota": "El «queijo coalho» es un tipo de queso que en la playa suelen asar en un palito.",
   "tags": [
    "decir"
   ],
@@ -1469,7 +1469,7 @@
   "pt": "Preciso de um médico.",
   "es": "Necesito un médico.",
   "pron": "pre-SI-zu dyi un ME-dyi-ku",
-  "nota": "Para decir que necesitas algo, usa ?precisar de? seguido del sustantivo.",
+  "nota": "Para decir que necesitas algo, usa «precisar de» seguido del sustantivo.",
   "tags": [
    "decir"
   ],
@@ -1695,9 +1695,9 @@
   "id": "salud-027",
   "cat": "salud",
   "pt": "Preciso de um curativo.",
-  "es": "Necesito un ap?sito.",
+  "es": "Necesito un apósito.",
   "pron": "pre-SI-zu dyi un ku-ra-CHI-vu",
-  "nota": "?Curativo? puede ser una curita o un vendaje para cubrir una herida.",
+  "nota": "«Curativo» puede ser una curita o un vendaje para cubrir una herida.",
   "tags": [
    "decir"
   ],
@@ -1817,7 +1817,7 @@
   "pt": "Quero fazer um boletim de ocorrência.",
   "es": "Quiero poner una denuncia.",
   "pron": "KE-ru fa-ZER un bo-le-CHIN dyi o-ko-JEN-sia",
-  "nota": "El ?boletim de ocorr?ncia? o ?B.O.? es el registro de la denuncia policial. El seguro o el consulado pueden ped?rtelo.",
+  "nota": "El «boletim de ocorrência» o «B.O.» es el registro de la denuncia policial. El seguro o el consulado pueden pedírtelo.",
   "tags": [
    "decir"
   ],
@@ -1937,7 +1937,7 @@
   "pt": "Quero falar com o gerente.",
   "es": "Quiero hablar con el gerente.",
   "pron": "KE-ru fa-LAR kon u zhe-REN-chi",
-  "nota": "Si la gerente es mujer, di ?Quero falar com a gerente?.",
+  "nota": "Si la gerente es mujer, di «Quero falar com a gerente».",
   "tags": [
    "decir"
   ],
@@ -2417,7 +2417,7 @@
   "pt": "Hoje é dia vinte e oito de dezembro.",
   "es": "Hoy es veintiocho de diciembre.",
   "pron": "O-zhi e DYI-a VIN-chi i OI-tu dyi de-ZEN-bru",
-  "nota": "Es habitual decir ?dia? antes del n?mero de la fecha.",
+  "nota": "Es habitual decir «dia» antes del número de la fecha.",
   "tags": [
    "decir"
   ],

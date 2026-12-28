@@ -116,6 +116,26 @@ def load():
     return data, problems
 
 
+def extras(data):
+    """Textos en portugués sin id propio (ejemplos de la guía, correcciones de errores) → [(clave, texto)]."""
+    import hashlib
+    textos = []
+    for regla in data["guide"].get("pronunciacion", []):
+        textos += [e.get("pt", "") for e in regla.get("ejemplos", [])]
+    for ficha in data["guide"].get("gramatica", []):
+        textos += [e.get("pt", "") for e in ficha.get("ejemplos", [])]
+    textos += [e.get("bien", "") for e in data["traps"].get("errores", [])]
+    textos += [fa.get("pt", "") for fa in data["traps"].get("falsos_amigos", [])]
+    out, vistos = [], set()
+    for t in textos:
+        t = t.strip()
+        if not t or t.lower() in vistos:
+            continue
+        vistos.add(t.lower())
+        out.append(("x-" + hashlib.sha1(t.encode("utf-8")).hexdigest()[:10], t))
+    return out
+
+
 if __name__ == "__main__":
     data, problems = load()
     for k, v in data.items():

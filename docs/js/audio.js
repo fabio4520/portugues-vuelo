@@ -155,7 +155,7 @@
         .then(function (r) { return r.ok ? r.json() : null; })
         .then(function (j) {
           if (j && j.items && typeof j.items === "object") {
-            index = { version: String(j.version || ""), packs: j.packs || {}, items: j.items };
+            index = { version: String(j.version || ""), packs: j.packs || {}, items: j.items, extra: Array.isArray(j.extra) ? j.extra : [] };
             packBlobs.clear();
             App.emit("audioindex");
           }
@@ -300,6 +300,8 @@
       if (!textIndex) {
         textIndex = {};
         var D = App.Data, self = this;
+        /* textos sueltos con audio grabado: ejemplos de la guía y correcciones */
+        ((index.extra && index.extra.length ? index.extra : (window.__EMBED__ && window.__EMBED__.extra)) || []).forEach(function (x) { if (x && self.has(String(x[1]))) textIndex[App.norm(x[0])] = String(x[1]); });
         D.dictionary.forEach(function (e) { if (self.has(e[0])) textIndex[App.norm(e[2])] = e[0]; });
         D.dialogs.forEach(function (d) {
           d.lineas.forEach(function (l, i) {

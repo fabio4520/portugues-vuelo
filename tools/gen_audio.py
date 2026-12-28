@@ -6,11 +6,12 @@ Envía únicamente el texto de las frases al servicio de voz.
 import asyncio
 import hashlib
 import json
+import re
 import sys
 
 import edge_tts
 
-from common import AUDIO, load
+from common import AUDIO, extras, load
 
 VOZ_F = "pt-BR-FranciscaNeural"
 VOZ_M = "pt-BR-AntonioNeural"
@@ -36,6 +37,8 @@ def jobs(data):
         out.append((did, pt, VOZ_F, "-10%"))
     for fa in data["traps"].get("falsos_amigos", []):
         out.append((fa["id"], fa["ejemplo_pt"], VOZ_M, "+0%"))
+    for clave, texto in extras(data):
+        out.append((clave, re.sub(r"\s*\([^)]*\)", "", texto).replace("/", ", "), VOZ_F, "-10%"))
     return out
 
 

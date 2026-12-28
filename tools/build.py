@@ -9,7 +9,7 @@ import re
 import sys
 from datetime import datetime
 
-from common import AUDIO, DIST, DOCS, load
+from common import AUDIO, DIST, DOCS, extras, load
 
 DICT_POR_PACK = 400
 
@@ -34,6 +34,8 @@ def plan_packs(data):
         packs.setdefault(f"dict-{i // DICT_POR_PACK + 1}.bin", []).append(entry[0])
     for fa in data["traps"].get("falsos_amigos", []):
         packs.setdefault("fa.bin", []).append(fa["id"])
+    for clave, _texto in extras(data):
+        packs.setdefault("x.bin", []).append(clave)
     return packs
 
 
@@ -41,7 +43,7 @@ def main():
     data, problems = load()
     for p in problems:
         print("PROBLEMA:", p)
-    version = datetime.now().strftime("%Y%m%d-%H%M")
+    version = datetime.now().strftime("%Y%m%d-%H%M%S")
 
     # 1. datos
     out = DOCS / "data"
@@ -67,7 +69,8 @@ def main():
         if blob:
             (pdir / name).write_bytes(blob)
             sizes[name] = len(blob)
-    (pdir / "index.json").write_text(dump({"version": version, "packs": sizes, "items": items}), encoding="utf-8")
+    (pdir / "index.json").write_text(dump({"version": version, "packs": sizes, "items": items,
+                                              "extra": [[t, k] for k, t in extras(data) if k in items]}), encoding="utf-8")
 
     # 3. versión en sw.js
     sw = DOCS / "sw.js"
@@ -110,7 +113,7 @@ def single(data, items):
         if clave.endswith(("_slow", "_es")) or re.fullmatch(r"d\d{4}", clave):
             continue
         audio[clave] = base64.b64encode(audio_bytes(clave)).decode("ascii")
-    embed = "<script>window.__EMBED__=" + dump({"data": data, "audio": audio}).replace("</", "<\\/") + ";</script>"
+    embed = "<script>window.__EMBED__=" + dump({"data": data, "audio": audio, "extra": [[t, k] for k, t in extras(data) if k in audio]}).replace("</", "<\\/") + ";</script>"
 
     def css(m):
         p = DOCS / m.group(1)
